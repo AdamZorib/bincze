@@ -16,7 +16,7 @@ one('#close').onclick=()=>modal.close();
 modal.onclick=e=>{if(e.target===modal){let r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}};
 one('#credit').onclick=()=>show('O ilustracji','<p>Pejzaż powstał z pomocą AI na podstawie fotografii kościoła w Bińczu autorstwa Dawida Ożana z 2006 roku. Otoczenie i układ zabudowań są wyobrażone. Ilustracja nie odtwarza wsi z konkretnej epoki.</p><a href="#doc-kosciol">Zobacz fotografię kościoła</a>');
 const filters=all('[data-filter]'),sources=all('#zrodla li');
-function filter(by){sources.forEach(li=>li.hidden=by!=='ALL'&&li.dataset.type!==by);filters.forEach(b=>b.setAttribute('aria-pressed',String(by===b.dataset.filter)))}
+function filter(by){sources.forEach(li=>li.hidden=by!=='ALL'&&li.dataset.type!==by&&li.dataset.check!==by);filters.forEach(b=>b.setAttribute('aria-pressed',String(by===b.dataset.filter)))}
 filters.forEach(b=>b.onclick=()=>filter(b.dataset.filter));
 const figures=all('figure');
 let docIndex=0;

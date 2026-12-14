@@ -1,6 +1,6 @@
 # Kronika Bińcza
 
-Strona w języku polskim o Bińczu, gm. Czarne, pow. człuchowski. Obejmuje sześć rozdziałów, mapę schematyczną, kalendarium, indeks osób, streszczenie niemieckie, 19 materiałów w czytelni i bibliografię. Działa bez instalowania pakietów. Do czytania lokalnego otwórz plik `index.html` w przeglądarce. Połączenie z internetem jest potrzebne tylko do otwierania zewnętrznych źródeł.
+Strona w języku polskim o Bińczu, gm. Czarne, pow. człuchowski. Obejmuje sześć rozdziałów, mapę schematyczną, kalendarium, indeks osób, streszczenie niemieckie, 30 materiałów w czytelni, listę tropów do sprawdzenia i bibliografię ze 125 pozycjami. Działa bez instalowania pakietów. Do czytania lokalnego otwórz plik `index.html` w przeglądarce. Połączenie z internetem jest potrzebne tylko do otwierania zewnętrznych źródeł.
 
 ## Publikacja na GitHub Pages
 
@@ -15,11 +15,13 @@ Strona w języku polskim o Bińczu, gm. Czarne, pow. człuchowski. Obejmuje sze�
 
 - Główna treść i przypisy znajdują się w `index.html`. Każdy rozdział ma własny element `article` z identyfikatorem. Zachowuj identyfikatory źródeł przy korektach. Odesłania w tekście mają atrybut `data-ref`.
 - Wyszukiwarka, mapa i przeglądarka skanów działają w `script.js`. Wygląd na telefonach, komputerach i wydrukach reguluje `style.css`.
-- Dołączono kopię tekstu w pliku `Kronika.md` oraz spis źródeł w `Zrodla.csv` z separatorem średnikowym i kodowaniem UTF-8. To materiały redakcyjne. Zmiany w nich trzeba też wprowadzić w HTML.
-- Rok 1342 znamy wyłącznie z późniejszych relacji. Dokument z 1376 roku wymienia Byntsche. Nadanie z 1397 roku dotyczy Hoginwalde. Przy przeredagowywaniu tekstu warto zachować rozróżnienie między tymi datami.
+- Dołączono kopię tekstu w pliku `Kronika.md` oraz spis źródeł w `Zrodla.csv` z separatorem średnikowym i kodowaniem UTF-8. Oba pliki powstają z `index.html`: po każdej zmianie strony uruchom w katalogu głównym `python3 narzedzia/eksport.py`. Nie poprawiaj ich ręcznie.
+- Każda pozycja bibliografii ma znacznik sprawdzenia (`span.chk`). Zielony mówi, jak źródło odczytano: na obrazie strony, ze strony internetowej albo z tekstu rozpoznanego maszynowo. Pomarańczowy oznacza, że źródła nie udało się otworzyć albo że znamy tylko jego opis. Numery pozycji 1–50 pochodzą z pierwszego wydania i nie powinny się zmieniać. Nowe źródła dopisuj na końcu.
+- Zasady redakcyjne: każde twierdzenie ma przypis, wniosek własny jest nazwany wnioskiem, rozbieżności między źródłami pokazujemy w tekście, a nazwisk żyjących osób prywatnych nie podajemy.
+- Rok 1342 znamy wyłącznie z późniejszych relacji. Dokument z 1376 roku, zachowany w późniejszym odpisie, wymienia Byntsche. Nadanie z 1397 roku dotyczy Hoginwalde i 74 włók. Przy przeredagowywaniu tekstu warto zachować rozróżnienie między tymi datami.
 - Przy pozycjach oznaczonych „AKTA” sprawdzono opisy katalogowe. Wskazane teczki i zespół archiwalny to materiał do dalszych badań.
 - Podstronę o Biernatce przywołano w bibliografii oraz na mapie. Nie trzeba zmieniać ustawień obecnej strony. Aby odesłać z niej do kroniki Bińcza, po publikacji osobnego repozytorium `bincze` można dodać w jej nawigacji odnośnik `<a href="../bincze/">Kronika Bińcza</a>`.
 - Ilustracja z kościołem jest współczesną wizją wykonaną z użyciem AI. Mapa jest schematem. Pod każdym skanem umieszczono odesłanie do publikacji źródłowej. Zachowaj te podpisy przy dalszej redakcji.
 - Pliki krojów Cormorant Garamond, Lora i DM Sans są dostarczane z odpowiednimi licencjami OFL w katalogu `assets`.
 
-Wersja z grudnia 2026 r.
+Wydanie drugie, grudzień 2026 r.
