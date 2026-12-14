@@ -187,7 +187,10 @@ class Export:
 
     def markdown(self):
         r = self.root
-        out = ["# Bińcze. Historia wsi od średniowiecza do 2026 roku", ""]
+        import re as _re
+        _m = _re.search(r"<title>\s*([^<—|]+?)\s*[—|]", (ROOT / "index.html").read_text(encoding="utf8"))
+        _wies = _m.group(1) if _m else "Kronika"
+        out = ["# %s. Historia wsi od średniowiecza do 2026 roku" % _wies, ""]
         notes = r.find(lambda n: n.tag == "div" and "notes" in n.cls())
         out += ["Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.", ""]
         for art in r.find_all(lambda n: n.tag == "article"):
