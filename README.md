@@ -23,5 +23,6 @@ Strona w języku polskim o Bińczu, gm. Czarne, pow. człuchowski. Obejmuje sze�
 - Podstronę o Biernatce przywołano w bibliografii oraz na mapie. Nie trzeba zmieniać ustawień obecnej strony. Aby odesłać z niej do kroniki Bińcza, po publikacji osobnego repozytorium `bincze` można dodać w jej nawigacji odnośnik `<a href="../bincze/">Kronika Bińcza</a>`.
 - Ilustracja z kościołem jest współczesną wizją wykonaną z użyciem AI. Mapa jest schematem. Pod każdym skanem umieszczono odesłanie do publikacji źródłowej. Zachowaj te podpisy przy dalszej redakcji.
 - Pliki krojów Cormorant Garamond, Lora i DM Sans są dostarczane z odpowiednimi licencjami OFL w katalogu `assets`.
+- `opowiesc.html` to narracyjna wersja kroniki do czytania ciągiem. Powtarza fakty z `index.html` i odsyła do jego przypisów (`index.html#ref-…`) i skanów (`index.html#doc-…`). Po każdej poprawce merytorycznej w kronice sprawdź, czy nie trzeba poprawić także opowieści.
 
 Wydanie drugie, grudzień 2026 r.
