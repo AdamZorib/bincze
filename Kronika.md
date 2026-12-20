@@ -526,7 +526,7 @@ Były wśród nich ciężarówka GAZ 53 A, kosiarka rotacyjna RŻS 160, dwurzęd
 
 W 1985 roku mieszkańcy wspólnie utwardzili Wiśniową Aleję. Rolnicy zyskali wygodny dojazd do drogi wojewódzkiej. Samą pracę, bez materiałów, wyceniono na 2,2 miliona ówczesnych złotych. W czasie jesiennych i zimowych roztopów ciężkie pojazdy tak rozjeździły drogę, że miejscami trudno było nią przejechać. W lutym 1986 roku „Głos Pomorza” opisał zebranie kółka rolniczego. Zebrani postanowili wystąpić do drogowców o trwałą nawierzchnię. [131](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8)
 
-Na tym samym zebraniu poruszono sprawę zimowych dojazdów do szkoły. W Bińczu były cztery klasy, starsi uczniowie jeździli do Wyczechów. Postanowiono usprawnić dowóz i zadeklarowano sto tysięcy złotych na pomoc szkole. Jak wyglądała szkoła piętnaście lat później, widać na zdjęciu z września 2001 roku. [131](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8) [139](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2)
+Na tym samym zebraniu poruszono sprawę zimowych dojazdów do szkoły. W Bińczu były cztery klasy, starsi uczniowie jeździli do Wyczech. Postanowiono usprawnić dowóz i zadeklarowano sto tysięcy złotych na pomoc szkole. Jak wyglądała szkoła piętnaście lat później, widać na zdjęciu z września 2001 roku. [131](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8) [139](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2)
 
 ### Od świetlicy na boisko Skry
 
@@ -1450,7 +1450,7 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
    Ogłoszenie PGR Wyczechy o sprzedaży części zamiennych. Adres warsztatu i telefon w Bińczu, wykaz maszyn. Bałtycka Biblioteka Cyfrowa. — Odczyt tekstu cyfrowego · XII 2026
 
 131. [„Głos Pomorza”, 13 II 1986, s. 8](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8) · PL  
-   Trwają zebrania sprawozdawcze w kółkach. Relacja z Bińcza o drodze, szkole i dojazdach do Wyczechów. Kwoty w ówczesnych złotych. — Odczyt tekstu cyfrowego · XII 2026
+   Trwają zebrania sprawozdawcze w kółkach. Relacja z Bińcza o drodze, szkole i dojazdach do Wyczech. Kwoty w ówczesnych złotych. — Odczyt tekstu cyfrowego · XII 2026
 
 132. [„Głos Pomorza”, 5 IX 1986, s. 8](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8) · PL  
    Korespondencja z gminnych dożynek w Bińczu. Korowód, starostowie, występy i stoiska poszczególnych wsi. — Odczyt tekstu cyfrowego · XII 2026
