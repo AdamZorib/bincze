@@ -40,3 +40,63 @@ dialog{background:var(--paper);width:min(620px,93vw);max-height:88dvh;max-width:
 @media print{.cal{grid-template-columns:1fr}.cal>div,.people a,.families li{break-inside:avoid}.cal>div{padding:4px 0}.subnav{display:none}.idx>p{font-size:11pt}.cal a{font-size:13pt}.idx h3{break-after:avoid}.inline{text-decoration:none}.people b{font-size:13pt}}
 .chk{display:inline-block;margin-left:.25em;padding:1px 8px;border-radius:3px;font:700 .74rem/1.7 DM,sans-serif;letter-spacing:.02em;white-space:normal}.chk.ok{background:#e3ead8;color:#2c5140}.chk.no{background:#f3dfc4;color:#7a4312}
 @media print{.chk{border:1px solid #999;background:none!important;color:black!important}}
+
+/* Wydanie III. Skróty, karta arkusza Ruthenberg i wyszukiwanie w bibliografii. */
+.trails{background:#f5efdf;border-bottom:1px solid var(--line);font-size:.98rem;color:var(--dark)}
+.trails .wrap{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 26px;padding:17px 0}
+.trails b{color:var(--gold);font-size:.76rem;letter-spacing:.13em;text-transform:uppercase}
+.trails a{padding:5px 0;text-decoration:underline;text-decoration-color:#9c906f88;text-underline-offset:5px}
+.trails a:hover{color:var(--gold)}
+.route{margin-top:60px;border-top:1px solid #fff4;padding-top:45px}
+.route>p{margin:0 0 25px;color:#edebdf;font-size:1.04rem;line-height:1.55}
+.routegrid{display:grid;grid-template-columns:1.62fr 1fr;gap:5%;align-items:start}
+.sheet{position:relative;box-shadow:0 6px 22px #02191057}
+.sheet img{display:block;width:100%;height:auto}
+.spot{display:none;align-items:center;justify-content:center;width:37px;height:37px;position:absolute;transform:translate(-50%,-50%);border-radius:50%;background:#193e33;border:2px solid #fff3da;box-shadow:0 1px 5px #34250b66;color:white;font:700 1rem DM,sans-serif}
+.enhanced .spot{display:flex}
+.spot[aria-pressed=true],.spot:hover{background:#98421c;box-shadow:0 0 0 7px #b0552145,0 1px 5px #34250b66}
+.spot:focus-visible,.stop summary:focus-visible,.legend button:focus-visible{outline:3px solid #ffd09b;outline-offset:3px}
+.legend{margin-top:12px;display:flex;gap:10px 15px;justify-content:space-between;font-size:.87rem;flex-wrap:wrap;color:#edebdf}
+.legend button{font:inherit;text-decoration:underline;text-underline-offset:4px;color:#f8d9a8}
+.stop{border-top:1px solid #fbf8ef4a}
+.stop:last-child{border-bottom:1px solid #fbf8ef4a}
+.stop summary{display:flex;position:relative;align-items:center;gap:18px;font:700 1.65rem var(--serif);cursor:pointer;padding:13px 0;list-style:none}
+.stop summary::-webkit-details-marker{display:none}
+.stop summary span{color:#ebc797;font:700 .88rem DM,sans-serif;letter-spacing:.09em}
+.stop summary:after{content:'+';font:400 1.25rem DM,sans-serif;position:absolute;right:5px}
+.stop[open] summary:after{content:'−'}
+.stop[open] summary{color:#f9d6a5}
+.stop div{margin:0 0 20px 37px}
+.stop div em{font:italic 1.06rem var(--text)}
+.stop p{font:1.02rem/1.6 var(--text);margin:9px 0 14px}
+.stop a{font-size:.92rem;text-decoration:underline;text-underline-offset:4px}
+.scan img[hidden]{display:none}
+.tableclip .rowpreview{display:block;width:100%;height:auto}
+.zoomed.big.reg img{width:100%;max-width:none}
+.zoomed.big{max-height:58dvh;overscroll-behavior:contain}
+.filtertext{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:30px;align-items:center}
+.filtertext label{font-weight:700;color:var(--dark)}
+.filtertext input{font:inherit;border:1px solid #b6a384;color:var(--ink);border-radius:4px;padding:11px 15px;max-width:100%;flex:1 1 270px;background:#fffdf7;min-width:0}
+.filtertext output{color:var(--dark);font-size:.94rem;min-width:107px}
+.filtertext+#filters{margin-top:18px}
+#zrodla li[hidden]{display:none}
+@media (max-width:850px){.routegrid{grid-template-columns:1fr;gap:24px}.route{margin-top:38px;padding-top:30px}.trails .wrap{gap:6px 18px}.trails b{width:100%;text-align:center}.spot{width:33px;height:33px}.stop div{margin-left:0}.legend{font-size:.82rem}.stop summary{font-size:1.5rem}.filtertext{gap:10px}.filtertext label{width:100%}.filtertext input{flex-basis:100%}}
+@media print{.trails,.filtertext,.legend button,.spot{display:none!important}.routegrid{display:block}.routegrid img{width:70%;margin:auto}.route *{color:black!important}.route details>*{display:block!important}}
+
+#doc-szkola-1927 .scan span,#doc-szkola-1887 .scan span,#doc-priebe-1886 .scan span{inset:5px 5px auto auto}
+#doc-priebe-1886 .scan,#doc-szkola-1887 .scan{padding-right:52px}
+#doc-szkola-1927 .scan{padding-right:52px}
+.modal-note,.sourcememo{font-size:.96rem;line-height:1.55}
+#inner strong:first-child{display:block;margin-bottom:5px}
+#inner .src-head{display:block}
+.dtools{flex-wrap:wrap}
+.zoomed.reg{position:relative}
+.zoomed.reg .pageframe{position:relative;width:100%}
+.zoomed.reg img{width:100%;margin:0}
+.zoomed.big.reg .pageframe{width:clamp(1950px,235%,3400px);max-width:none}
+.zoomed.reg .pageframe:after{content:'';position:absolute;left:6.4%;right:2%;top:49.02%;height:1.51%;box-sizing:border-box;border-block:1px solid #8e3f19a8;background:#ffca3b25;pointer-events:none;transform:rotate(-.13deg)}
+@media(max-width:735px){#doc-priebe-1886 .scan,#doc-szkola-1887 .scan,#doc-szkola-1927 .scan{padding-right:38px}#inner .dtools button{padding:9px 10px}}
+
+#doc-plan-s15 .scan span,#doc-plan-s16 .scan span{inset:5px 5px auto auto}
+#doc-plan-s15 .scan,#doc-plan-s16 .scan{padding-right:52px}
+@media(max-width:735px){#doc-plan-s15 .scan,#doc-plan-s16 .scan{padding-right:38px}}

@@ -305,25 +305,54 @@ Toruńska gazeta z 30 maja 1900 roku podała o pożarze przy przystanku Bärenwa
 
 Die Presse z 18 sierpnia 1911 roku. Ostatnie wiersze zawierają przypuszczenie, że ogień widać już w lesie gminnym Biskupnicy. [24](https://kpbc.umk.pl/Content/166291/PDF/KM_01427_1911_II_193.pdf#page=6)
 
-### Dwie szkoły, po jednym nauczycielu
+### Czego szukał nauczyciel z Bińcza?
 
-W gdańskim almanachu szkolnym na rok 1911 wydrukowano obok siebie nazwy Bärenwalde i Bärenwalderhütte. Obie szkoły znalazły się w rubryce *Schulen mit einer Lehrkraft*. Jedna osoba odpowiadała za naukę dzieci z różnych roczników. Nazwisk nauczycieli almanach nie podaje. [25](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
+W 1884 roku nauczyciel Priebe z Bińcza pisał o zaginionym przywileju. Dwa lata później w Dreźnie wyszła książka, która pomaga zrozumieć, dlaczego akurat on zainteresował się starym dokumentem. Redaktor zebrał nazwiska ludzi badających poszczególne okolice Europy Środkowej. Na stronie 66 obok imienia i nazwiska **Paul Priebe** podał zawód, miejscowość i teren badań. Nauczyciel z Bärenwalde zajmował się ludoznawstwem zachodniej części powiatu człuchowskiego. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [126](https://archive.org/details/verzeichnisvonfo00richuoft/page/n75/mode/1up)
+
+![Paul Priebe wśród badaczy, 1886](assets/priebe-1886.jpg)
+
+Pierwszy wpis na stronie 66. Skrót *Volksk.* znaczy *Volkskunde*. W drugiej części książki, pod miejscowością Bärenwalde, jest jeszcze *Orts-Gesch.*, czyli historia miejscowa. [126](https://archive.org/details/verzeichnisvonfo00richuoft/page/n75/mode/1up)
+
+Skorowidz geograficzny tej samej książki dopowiada rzecz ważną dla kroniki. Przy nazwisku Priebego obok ludoznawstwa wymienia historię miejscową. W wykazie szkół z następnego roku znajdujemy już pełną datę urodzenia nauczyciela, 21 lipca 1856 roku. Egzamin w seminarium nauczycielskim w Debrznie zdał w 1876 roku. Gdy ukazał się tekst o przywileju, Paul miał 27 lub 28 lat. [126](https://archive.org/details/verzeichnisvonfo00richuoft/page/n75/mode/1up) [127](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF%20czarno-bia%C5%82y/34856_cz-b_300.pdf#page=131) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+![Jedna klasa, stu uczniów](assets/szkola-1887.jpg)
+
+Pierwsza z 49 szkół podlegających inspektorowi w Człuchowie. Skrót *Pr. Friedland* oznacza dzisiejsze Debrzno. Liczba 1876 przy nazwie seminarium to rok egzaminu. [127](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF%20czarno-bia%C5%82y/34856_cz-b_300.pdf#page=131)
+
+Jedna klasa i stu uczniów. Jak pogodzić tę liczbę z wielkością wsi? W 1887 roku do bińczeńskiej gminy szkolnej należała jeszcze osada po dawnej hucie szkła. Dopiero w 1896 roku władze ją wydzieliły i nakazały urządzić tam osobną izbę szkolną. Nie wiemy, ile spośród stu dzieci przychodziło od strony dzisiejszej Biernatki. [127](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF%20czarno-bia%C5%82y/34856_cz-b_300.pdf#page=131) [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_188_257751)
+
+Almanach na 1911 rok wymienia już dwie osobne szkoły. Bärenwalde i Bärenwalderhütte trafiły do tej samej rubryki *Schulen mit einer Lehrkraft*. W każdej pracowała jedna osoba. [25](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
 ![Bińcze i huta w almanachu szkolnym](assets/szkola.webp)
 
 W pierwszej linii po nazwie Altbraa występują obie miejscowości. Na tej samej liście są Domisław, Olszanowo i Raciniewo. Łoża i Uniechów stoją niżej, wśród szkół z dwoma nauczycielami. [25](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
-11 lutego 1914 roku toruńska „Die Presse” doniosła, że emerytowany nauczyciel Priebe z Bińcza otrzymał Orła Kawalerów Królewskiego Orderu Domowego Hohenzollernów. Imienia gazeta nie podała. To samo nazwisko nosił autor tekstu o początkach wsi, na który powołał się Panske. Atlas dziedzictwa ewangelickiego podaje za szkolnym schematyzmem z 1887 roku, że w jednoklasowej szkole w Bińczu stu uczniów uczył wtedy Paul Priebe. [26](https://kpbc.umk.pl/Content/168587/PDF/KM_01427_1914_035.pdf#page=6) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
+### Priebe na konferencji i wśród pszczelarzy
 
-Trzy wzmianki układają się w jeden życiorys: nauczyciel, który w latach osiemdziesiątych prowadził szkołę i pisał o przeszłości wsi, a po trzydziestu latach doczekał się na emeryturze odznaczenia. To najpewniej jeden człowiek, ale żadne z tych źródeł nie mówi tego wprost. W rozstrzygnięciu mogłaby pomóc teczka nauczycieli z lat 1845–1919 zachowana w Pile. [27](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=117&_Seria_delta=20&_Seria_id_serii=486204&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+Posada w Bińczu wakowała od 1 lipca 1877 roku i ponownie od 1 kwietnia 1881 roku. Ogłoszenia nie podają, komu ją powierzono. W programie konferencji nauczycieli na 31 sierpnia 1887 roku w Debrznie widnieje referat nauczyciela Priebego z Bärenwalde. W styczniu 1893 roku osoba o tym samym nazwisku i zawodzie stanęła na czele towarzystwa pszczelarskiego w Barkowie. [64](https://archive.org/details/pbc.gda.pl.Nr_18_75193) [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280) [76](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689620) [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.018.10605978)
 
-Prasa dodaje do tego życiorysu trzy drobiazgi. 31 sierpnia 1887 roku „Lehrer Priebe-Bärenwalde” miał referat na konferencji nauczycieli w seminarium w Debrznie. W styczniu 1893 roku nauczyciel Priebe z Bińcza został przewodniczącym towarzystwa pszczelarskiego założonego w Barkowie. W marcu 1916 roku toruńska gazeta wymieniła wśród odznaczonych Krzyżem Żelaznym nauczyciela o nazwisku wydrukowanym jako „Georg Priede-Bärenwalde”. Czy to literówka i czy chodzi o krewnego emeryta, nie wiemy. [76](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689620) [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.018.10605978) [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_075_169684)
-
-Dziennik urzędowy pozwala cofnąć się jeszcze dalej. Posada nauczyciela w Bińczu była wolna od 1 lipca 1877 roku i ponownie od 1 kwietnia 1881 roku. Priebe objął ją więc najwcześniej wiosną 1881 roku. W 1896 roku władze wydzieliły dawną hutę z gminy szkolnej Bärenwalde i nakazały urządzić tam osobną izbę szkolną. Stąd dwie szkoły w almanachu z 1911 roku. [64](https://archive.org/details/pbc.gda.pl.Nr_18_75193) [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280) [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_188_257751) [25](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
+11 lutego 1914 roku toruńska „Die Presse” doniosła o przyznaniu emerytowanemu nauczycielowi Priebemu z Bińcza Orła Kawalerów Królewskiego Orderu Domowego Hohenzollernów. Czy wszystkie te wiadomości dotyczą Paula? Zgodność miejsca, zawodu i zainteresowań przemawia za połączeniem zwłaszcza wzmianek z lat 1884–1887. W notatce o odznaczeniu brakuje imienia. Jeszcze ostrożniej trzeba czytać wiadomość z 1916 roku. Podano w niej inne imię i inną pisownię nazwiska, „Georg Priede-Bärenwalde”. [26](https://kpbc.umk.pl/Content/168587/PDF/KM_01427_1914_035.pdf#page=6) [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_075_169684) [126](https://archive.org/details/verzeichnisvonfo00richuoft/page/n75/mode/1up) [127](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF%20czarno-bia%C5%82y/34856_cz-b_300.pdf#page=131)
 
 ![Odznaczenie dla nauczyciela, luty 1914 roku](assets/priebe.webp)
 
 Die Presse, nr 35, rubryka wiadomości miejscowych. „Dem Lehrer a. D. Priebe zu Bärenwalde im Kreise Schlochau”. Skrót a. D. oznacza osobę w stanie spoczynku. [26](https://kpbc.umk.pl/Content/168587/PDF/KM_01427_1914_035.pdf#page=6)
+
+### Które dzieci policzono w 1927 roku?
+
+1 maja 1927 roku szkoła w Bińczu miała dwie klasy i dwoje nauczycieli. Wykaz wymienia 28 chłopców i 36 dziewcząt. Z 64 uczniów 57 było wyznania ewangelickiego, siedmioro katolickiego. Te ostatnie liczby to suma wpisów dokonanych oddzielnie dla chłopców i dziewcząt. [128](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+![Bińcze w spisie szkół z 1 maja 1927 roku](assets/szkola-1927.jpg)
+
+Powyżej zestawiono nagłówek i wiersz 21 z lewej części strony 70. W kolumnach liczby uczniów poszukaj ciągu 28, 36, 64. Otwórz całą tabelę w oryginalnym rozmiarze. [128](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+*Dwie szkoły w jednym spisie, 1 maja 1927 roku [128](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)*
+
+| Miejscowość | Klasy | Nauczyciele | Uczniowie |
+|---|---|---|---|
+| Bińcze | 2 | 2 | 64 |
+| Biernatka | 2 | 1 | 56 |
+
+Wystarczy przerzucić trzy strony, by znaleźć szkołę przy dawnej hucie. Obie szkoły miały razem 120 dzieci. Zestawienie samych liczb 100 i 64 sugerowałoby spadek o ponad jedną trzecią. W ciągu tych czterdziestu lat zmieniły się jednak granice gminy szkolnej. Oba spisy liczyły uczniów, więc z tej różnicy nie sposób wyliczyć, jak zmieniła się liczba mieszkańców. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_188_257751) [127](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF%20czarno-bia%C5%82y/34856_cz-b_300.pdf#page=131) [128](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
 > **W archiwum szkolnym**  
 > W zespole 55/907/0, w części 2.1.2.5, szukaj kolejno teczek 5350 o budynku, 5351 i 5352 o nauczycielach, 5353 o płacach oraz 5354 o prywatnej *Rektoratsschule* z lat 1932–1938. Znamy zakresy dat i tytuły tych teczek. Treść akt pozostaje do zbadania. [27](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=117&_Seria_delta=20&_Seria_id_serii=486204&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
@@ -355,7 +384,11 @@ Obok nazwy wsi stoi mała piątka. Wyjaśnienie znajduje się pod tabelą. W obr
 
 ### Od folwarku do gospodarstw
 
-Kto po rotmistrzu von Willisenie? Atlas dziedzictwa ewangelickiego podaje kolejno: 1906 Willisen, 1909 bank ziemski, 1913 von Koch. Druki z epoki układają się nieco inaczej. Wykaz pruskich nobilitacji z 1908 roku wymienia pod datą 30 października Rudolpha Kocha, radcę handlowego z Berlina, „właściciela dóbr Bärenwalde w powiecie człuchowskim”. Koch miał więc majątek najpóźniej jesienią 1908 roku. Daty i ceny kupna nie znaleźliśmy. Księga rodów mieszczańskich z 1913 roku dodaje, że urodził się w 1847 roku w Gandersheim, należał do dyrekcji Banku Rzeszy i był „panem dziedzicznym na Bärenwalde”. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [94](https://archive.org/details/archivfurstammun10rheu) [106](https://archive.org/details/deutschesgeschle241koer)
+Kto po rotmistrzu von Willisenie? Atlas dziedzictwa ewangelickiego podaje kolejno: 1906 Willisen, 1909 bank ziemski, 1913 von Koch. Druki z epoki układają się nieco inaczej. Wykaz pruskich nobilitacji z 1908 roku wymienia pod datą 30 października Rudolpha Kocha, radcę handlowego z Berlina, „właściciela dóbr Bärenwalde w powiecie człuchowskim”. Koch miał więc majątek najpóźniej jesienią 1908 roku. Daty i ceny kupna nie znaleźliśmy. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [94](https://archive.org/details/archivfurstammun10rheu)
+
+Kim był nowy właściciel? Urodził się w 1847 roku w Gandersheim. W księdze rodów z 1913 roku widnieje jako dziedzic Bärenwalde i członek dyrekcji Banku Rzeszy. Tu trzeba sprostować księgę. Według biografa Manfreda Pohla Koch w latach 1878–1909 zasiadał w zarządzie **Deutsche Banku**. W Banku Rzeszy należał do komitetu centralnego. W 1914 roku stanął na czele rady nadzorczej Deutsche Banku. [106](https://archive.org/details/deutschesgeschle241koer) [129](https://www.deutsche-biographie.de/gnd136109608.html)
+
+Biogram wyjaśnia też zagadkę pewnego śniadania. Berlin znał Kocha jako bankiera, czytelnicy miejscowej gazety jako konsula. Przez dziesięć lat kierował tureckim konsulatem generalnym, po czym otrzymał godność honorowego konsula generalnego. Jego dobra obejmowały także sąsiednie Adelig Rutenberg i Neuberge. [129](https://www.deutsche-biographie.de/gnd136109608.html) [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_213_166711)
 
 We wrześniu 1912 roku pod Czarnem odbywały się manewry. W sobotę rano następca tronu wstąpił na krótko do dóbr Bärenwalde, „należących do konsula generalnego Kocha”, i zjadł tam śniadanie z kwaterującym we dworze generałem. Trzy lata później majątkiem kierował „v. Koch’sche Hauptverwaltung”, zarząd główny z własnym urzędem rentowym, który przez gazetę szukał pracownicy znającej rachunkowość, stenografię i maszynę do pisania. W 1918 roku Rudolf von Koch występuje jako „Fideikommißherr”, pan ordynacji. Książka telefoniczna z 1914 roku pokazuje to od strony technicznej. Bińcze miało własną sieć z jedenastoma numerami. Numer 1 należał do von Kocha, siódemka do zarządu dóbr, jedenastka do leśnictwa, dziesiątka do folwarku Neubergen. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_213_166711) [98](https://archive.org/details/dlibra.bibliotekaelblaska.pl.234.17880584) [100](https://archive.org/details/deutsche-forst-zeitung-33) [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610)
 
@@ -371,7 +404,7 @@ W 1930 roku, według gminnej kroniki, majątek w Bińczu rozparcelowano i powsta
 
 Skutki widać na mapie z lat 1934–1935. Przy drogach wychodzących ze wsi na północny wschód i południowy zachód oraz na jej południowym krańcu stoją rzędy jednakowych zagród. Tak zwykle wyglądają na mapach gospodarstwa osadnicze. W Szczecinie zachowały się opisy dwóch tomów akt dotyczących gospodarstw rentowych, z lat 1927–1937 oraz 1937–1942. Mogą pomóc w ustaleniu, komu przypadły poszczególne działki. [34](http://igrek.amzp.pl/details.php?id=7233) [32](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=12&_Seria_delta=60&_Seria_id_serii=382736&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
-Dwa ogłoszenia z tygodnika „Ostland” pokazują wieś w chwili podziału. 8 grudnia 1929 roku założono w Baerenwalde koło Deutscher Ostbund, organizacji Niemców z ziem utraconych po 1918 roku. Wstąpiło trzynaście osób, a przewodniczącym został zarządca gorzelni. Gorzelnia zatem jeszcze pracowała. We wrześniu 1930 roku wystawiono na sprzedaż działkę młyńską: dwa domki, stajnię, młyn elektryczny ze stacją transformatorową, dwie i pół morgi roli i pół morgi łąki, za 18 000 marek. Młyn wodny, który w 1789 roku napędzała rzeczka, zastąpił więc silnik. [101](https://archive.org/details/dlibra.bibliotekaelblaska.pl.03.11288304) [102](https://archive.org/details/dlibra.bibliotekaelblaska.pl.38.13753026) [12](https://archive.org/details/10000859bsb/page/n159/mode/1up)
+Dwa ogłoszenia z tygodnika „Ostland” pokazują wieś w chwili podziału. 8 grudnia 1929 roku założono w Baerenwalde koło Deutscher Ostbund, organizacji Niemców z ziem utraconych po 1918 roku. Wstąpiło trzynaście osób, a przewodniczącym został zarządca gorzelni. Gorzelnia zatem jeszcze pracowała. We wrześniu 1930 roku wystawiono na sprzedaż działkę młyńską: dwa domki, stajnię, młyn elektryczny ze stacją transformatorową, dwie i pół morgi roli i pół morgi łąki, za 18 000 marek. W 1789 roku Goldbeck zanotował tu młyn wodny. Nie wiadomo, czy oba opisy dotyczą tego samego budynku. [101](https://archive.org/details/dlibra.bibliotekaelblaska.pl.03.11288304) [102](https://archive.org/details/dlibra.bibliotekaelblaska.pl.38.13753026) [12](https://archive.org/details/10000859bsb/page/n159/mode/1up)
 
 Co powstało w miejsce jednego gospodarstwa dworskiego, pokazuje księga adresowa z 1939 roku. W wykazie spółdzielni powiatu pięć ma siedzibę w Bärenwalde: zaopatrzenia i zbytu, gorzelnicza, elektryczna, wodociągowa oraz płatkarnia ziemniaczana dla całego powiatu. Gorzelnię i wodociąg, które kiedyś należały do dworu, prowadzili teraz wspólnie gospodarze. [110](https://archive.org/details/PommerschesAdressbuecher)
 
@@ -423,7 +456,7 @@ Szczeciński Dziennik Wojewódzki z 5 sierpnia 1948 roku, s. 181. W prawej kolum
 
 Monitor Polski z 1947 roku, nr 37, poz. 297. Wiersz Bińcza znajduje się między Niedźwiedziem a Smolnicą. [37](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=1)
 
-To powrót do zapisu bliskiego średniowiecznemu *Byntsche*. Dzieli je 571 lat. Wystarczy porównać opis granic z 1376 roku z pierwszą stroną powojennego rozporządzenia. [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [37](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=1)
+W opisie granicy z 1376 roku widnieje *Byntsche*, a 571 lat później w polskim rozporządzeniu *Bińcze*. Oba zapisy zestawiają też językoznawcy. Pierwszy wyznaczał punkt na granicy Olszanowa. Samo podobieństwo nie rozstrzyga, jak brzmiała potoczna nazwa wsi przez wszystkie te stulecia ani do jakiego dokumentu sięgnęli po wojnie urzędnicy. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl) [37](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=1)
 
 ### Kościół we wsi, kaplica w pałacu
 
@@ -483,6 +516,29 @@ Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie z 15 lipca 1960 rok
 
 Wygląd świątyni zmieniały kolejne remonty. W latach siedemdziesiątych otynkowano pola między belkami. W 1983 roku dobudowano prezbiterium i zakrystię, a półkoliście zamknięte okna zastąpiono prostokątnymi. Około 1990 roku obok stanęła wolnostojąca dzwonnica. [10](https://zabytek.pl/pl/obiekty/bincze-kosciol-par-pw-swietej-rodziny)
 
+### Bińcze 96. Telefon do warsztatu
+
+W kwietniu 1983 roku ktoś, komu zabrakło części do sadzarki, mógł przez miesiąc kupić ją po cenie z 1980 roku. Ogłoszenie dało Państwowe Gospodarstwo Rolne w Wyczechach. Po odbiór trzeba było przyjechać do Warsztatu Naprawczego w Bińczu. Na końcu krótkiej listy maszyn wydrukowano telefon „Bińcze 96”. [130](https://bibliotekacyfrowa.eu/Content/3801/Image001.pdf#page=7)
+
+Były wśród nich ciężarówka GAZ 53 A, kosiarka rotacyjna RŻS 160, dwurzędowa sadzarka, sieczkarnia E-87 i prasa K 442. Po części mogli się zgłaszać także gospodarze indywidualni, spółdzielnie i rzemieślnicy. [130](https://bibliotekacyfrowa.eu/Content/3801/Image001.pdf#page=7)
+
+### Pierwsza zima na Wiśniowej Alei
+
+W 1985 roku mieszkańcy wspólnie utwardzili Wiśniową Aleję. Rolnicy zyskali wygodny dojazd do drogi wojewódzkiej. Samą pracę, bez materiałów, wyceniono na 2,2 miliona ówczesnych złotych. W czasie jesiennych i zimowych roztopów ciężkie pojazdy tak rozjeździły drogę, że miejscami trudno było nią przejechać. W lutym 1986 roku „Głos Pomorza” opisał zebranie kółka rolniczego. Zebrani postanowili wystąpić do drogowców o trwałą nawierzchnię. [131](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8)
+
+Na tym samym zebraniu poruszono sprawę zimowych dojazdów do szkoły. W Bińczu były cztery klasy, starsi uczniowie jeździli do Wyczechów. Postanowiono usprawnić dowóz i zadeklarowano sto tysięcy złotych na pomoc szkole. Jak wyglądała szkoła piętnaście lat później, widać na zdjęciu z września 2001 roku. [131](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8) [139](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2)
+
+### Od świetlicy na boisko Skry
+
+We wrześniu 1986 roku gazeta opisała gminne dożynki w Bińczu. Przed świetlicą ustawiono stoły. Gospodynie rozłożyły na nich serwetki, haftowane obrusy, swetry, warzywa i owoce. Ze świetlicy wyszedł korowód z zespołem „Pomorzanki”. Chleb nieśli wspólnie rolniczka z Sierpowa i brygadzista Zakładu Rolnego w Bińczu. Za wieniec pierwszą nagrodę dostał Domisław. W zawodach wygrało Sokole. [132](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
+
+Dwa lata później na boisku Skry spotkało się dziewięć wsi. Do gospodarzy przyjechały Biernatka, Domisław, Krzemieniewo, Nadziejewo, Raciniewo, Sierpowo, Sokole i Wyczechy. Młodzież z Bińcza odmalowała przystanki i krawężniki. W dwa tygodnie stanęła szatnia, na którą materiały przekazały rada sołecka i urząd. Ostatnie porządki skończono w noc przed turniejem. [133](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
+
+Sołtysi zaczęli od rzutu lotką. Na koniec zostawiono linę i piłowanie grubych bali. W klasyfikacji ogólnej Bińcze zajęło trzecie miejsce za Krzemieniewem i Wyczechami. Strażacy z Bińcza zajęli drugie miejsce, za OSP Wyczechy. Rok później w Sokolu drużyna z Bińcza wygrała przeciąganie liny, a cały turniej wygrali gospodarze. [133](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8) [134](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
+
+> **Kto stoi przed bramką?**  
+> Na [ósmej stronie gazety z 1 sierpnia 1988 roku](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8) jest zdjęcie zespołu pod napisem LZS „Skra”. Umieszczony obok tytuł o zwycięstwie Krzemieniewa dotyczy wyników turnieju dziewięciu wsi. Przy rozpoznawaniu zawodników warto zapisać osobno oba rzędy, od lewej strony zdjęcia. [133](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
+
 ## 1990–2026 · Co pozostało w Bińczu
 
 Na fotografii z 2006 roku niemal cały kadr zajmują drzewo, drewniana wieża i ciemne belki ściany. To widok kościoła od północnego zachodu. [40](https://commons.wikimedia.org/wiki/File:Church_in_Bi%C5%84cze_(view_from_north_-_west).jpg)
@@ -507,6 +563,46 @@ Oba pola z krzyżami widać na mapie z lat trzydziestych, przy drodze wychodząc
 
 W rodzinnej opowieści informacja „pochowany w Bińczu” może więc wskazywać kilka miejsc. Pomagają rok zgonu, wyznanie i zachowany opis drogi. Warto zapisać nawet to, czy krewni wspominali las, wieżę kościoła lub wzniesienie. [41](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze-gliniana-gora-cmentarz.html) [42](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze-cmentarz-2.html) [51](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze-cmentarz.html)
 
+### Co widać zza szlabanu?
+
+Jeszcze w październiku 1990 roku nazwy Bińcze i Wyczechy występują obok siebie w kronice wypadków. Na strychu obory w Bińczu wybuchł pożar. Według gazety spłonęła trzecia część budynku i sto ton siana. Obora należała do Zakładu Rolnego w Wyczechach. [135](https://bibliotekacyfrowa.eu/Content/15985/PDF/5156-0001.pdf#page=2)
+
+W kwietniu 1999 roku czytelnik jadący codziennie z Czarnego do Człuchowa opisał postój przed przejazdem w Bińczu. Według jego zegarka szlaban opuszczano pięć minut przed nadejściem pociągu, a podnoszono dopiero po odjeździe ze stacji. Razem około dziesięciu minut. Łatwiej zrozumieć jego skargę, gdy zajrzy się na dawną mapę stacji. Droga przecina tory tuż przy zabudowaniach kolejowych. Czasy postoju znamy z relacji kierowcy. [136](https://bibliotekacyfrowa.eu/Content/13616/8182-0001.pdf#page=19) [34](http://igrek.amzp.pl/details.php?id=7233)
+
+### Znalezisko przy szkole
+
+W kwietniu 2000 roku „Głos Pomorza” podał, że przy urządzaniu ogródka zabaw dla dzieci odkopano głaz ze swastyką, napisem „Hitler Eiche” i datą 30 I 1933. Niemieckie *Eiche* oznacza dąb. W numerze z 13 kwietnia dziennikarz przytoczył wspomnienie 88-letniego wówczas Antoniego Słowikowskiego, pierwszego powojennego naczelnika miejscowej poczty. Nie przypominał sobie, by po wojnie widział gdzieś ten kamień. [137](https://www.bibliotekacyfrowa.eu/Content/15469/PDF/8577-0001.pdf#page=1)
+
+Znamy odczyt napisu i okoliczności odkrycia. Zasugerowane w artykule istnienie pamiątkowego drzewa i moment ukrycia głazu pozostają domysłami. Nie znaleźliśmy też wiadomości o tym, gdzie kamień trafił po odkryciu. [137](https://www.bibliotekacyfrowa.eu/Content/15469/PDF/8577-0001.pdf#page=1)
+
+### Szkoła bez liczydła
+
+W maju 2001 roku w Bińczu działała czteroklasowa filia szkoły w Wyczechach. Zmiana prowadzącego oznaczała dla nauczycieli niepewność zatrudnienia. Trwały rozmowy, czy z godzin kilku przedmiotów uda się w Wyczechach ułożyć choć jeden etat. [138](https://bibliotekacyfrowa.eu/Content/7498/Image001.pdf#page=8)
+
+We wrześniu w „Dzienniku Człuchowskim” ukazał się reportaż [„Szkoła mała, ale cała”](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2) ze zdjęciem z lekcji. Po wizycie w podobnej szkole w Domatówku prowadzenie placówki podjęło Społeczne Towarzystwo Oświatowe w Czarnem. W wakacje mieszkańcy pomagali w remoncie. Gdy zaczynano, według dyrektorki brakowało nawet liczydła. Niektóre książki w bibliotece miały po pół wieku. [139](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2)
+
+W Bińczu zostało 26 dzieci. Zerówka uczyła się z klasą pierwszą, druga z trzecią. Liczba pracowników zmalała z siedmiu do trzech, a dwie nauczycielki były tuż po studiach. Na zdjęciu Piotra Furtaka widać najmłodszych przy wspólnych stołach. W planach były dwa lub trzy komputery i lekcje języka niemieckiego. [139](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2)
+
+### Bińcze i Wygonki. Kogo objęła tabela?
+
+Plan odnowy miejscowości z 2009 roku podaje, że do szkoły w Bińczu chodziły dzieci z dwóch miejscowości. Drugą były **Wygonki**, dawny folwark Zehnruthen. Ustalenie liczby dzieci jest trudniejsze. Wystarczy przewrócić stronę, żeby w tym samym dokumencie znaleźć dwa różne zestawienia. [122](https://bip.czarne.pl/dokumenty/1609) [112](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
+
+![W opisie szkoły zapisano 23 dzieci](assets/plan-s15.jpg)
+
+Punkt 2.2.7, ostatni akapit przed tabelą. W tekście wymieniono też jednego pracownika obsługi i administracji. [Strona 15 planu](https://bip.czarne.pl/pobierz/1545#page=16). [122](https://bip.czarne.pl/dokumenty/1609)
+
+![Tabela podaje 18 dzieci](assets/plan-s16.jpg)
+
+Tabela nr 6 i początek objaśnienia. Szkoła prowadziła klasy I–III oraz oddział przedszkolny. [Strona 16 planu](https://bip.czarne.pl/pobierz/1545#page=17). [122](https://bip.czarne.pl/dokumenty/1609)
+
+Zmienia się również liczba oddziałów z trzech na cztery i pracowników pedagogicznych z czterech na pięciu. Przy obu zestawieniach brakuje daty, na którą policzono dzieci. Nie da się więc powiedzieć, czy różnica pięciorga dzieci odpowiada liczebności oddziału przedszkolnego, czy też liczby pochodzą z różnych okresów. Pomogłyby arkusze organizacyjne szkoły. [122](https://bip.czarne.pl/dokumenty/1609)
+
+### Prawie czterdzieści podpisów
+
+W styczniu 2020 roku w szkole było pięcioro uczniów i piętnaścioro przedszkolaków. Na wrzesień przewidywano dwoje uczniów i osiemnaścioro przedszkolaków. W obu rachunkach wychodzi dwadzieścioro dzieci. Prawie czterdzieści osób podpisało petycję, żeby w razie zamknięcia szkoły gmina zachowała w Bińczu przynajmniej oddział przedszkolny jako filię szkoły w Wyczechach. [140](https://weekendfm.pl/?n=82314&slug=gmina_czarne-czy_szkola_w_binczu_w_gminie_czarne_zostanie_zamknieta)
+
+Uchwałę nr 3/III/2020 zarząd Samodzielnego Koła Terenowego nr 201 Społecznego Towarzystwa Oświatowego podjął 3 marca. Publiczną Szkołę Podstawową STO w Bińczu zlikwidowano **31 sierpnia 2020 roku**. Obie daty znajdują się w sprawozdaniu gminy z wykonania budżetu. Zapis o szkole nie przesądza o dalszych losach oddziału przedszkolnego. [141](https://bip.czarne.pl/dokumenty/6023)
+
 ### Dzwony Bińcza i kościół w Raciniewie
 
 22 grudnia 2024 roku, w ostatnią niedzielę adwentu, biskup senior Edward Dajczak pobłogosławił w Bińczu nową dzwonnicę z dwoma dzwonami. Zastąpiła zniszczoną poprzedniczkę, która według relacji liczyła blisko cztery dekady. Parafia zapłaciła za nią z własnych środków. Tego samego dnia biskup poświęcił odnowiony kościół w Raciniewie. [43](https://koszalin.gosc.pl/doc/9091172.Odnowiony-kosciol-w-Raciniewie-nowa-dzwonnica-w-Binczu)
@@ -525,15 +621,15 @@ Plan z 2009 roku opisuje też ziemię. Obręb liczył 2019 hektarów, z czego 12
 
 W 1925 roku spisano 422 osoby, dokładnie tyle, ile figuruje w tabeli za 2021 rok. W pierwszym przypadku obszar obejmował pięć miejsc zamieszkanych, w drugim mamy współczesny stan meldunkowy. Tych liczb nie można traktować jako dowodu, że przez blisko sto lat wieś się nie zmieniła. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [44](https://bip.czarne.pl/dokumenty/8533)
 
-Raport gminy pokazuje też codzienność, której nie widać w spisach. Szkoły we wsi nie ma. Jeszcze w 2009 roku działała tu publiczna szkoła podstawowa z klasami od pierwszej do trzeciej i oddziałem przedszkolnym, razem dwadzieścioro troje dzieci. Jesienią 2025 roku dwadzieścioro dwoje dzieci z Bińcza dowożono do szkoły podstawowej w Wyczechach. Jest za to świetlica wiejska, klub seniora, koło gospodyń, klub sportowy „Skra” i ochotnicza straż pożarna. Straż liczy 27 osób i należy do krajowego systemu ratowniczo-gaśniczego. W 2025 roku wyjeżdżała do siedmiu pożarów i 34 innych zdarzeń. [45](https://bip.czarne.pl/dokumenty/8768) [44](https://bip.czarne.pl/dokumenty/8533)
+Jesienią 2025 roku do szkoły w Wyczechach dowożono z Bińcza 22 dzieci. We wsi działały świetlica, klub seniora, koło gospodyń, klub sportowy „Skra” i ochotnicza straż pożarna. Według raportu gminy jednostka liczyła 27 osób i należała do krajowego systemu ratowniczo-gaśniczego. W 2025 roku strażacy wyjeżdżali do siedmiu pożarów i 34 innych zdarzeń. [45](https://bip.czarne.pl/dokumenty/8768)
 
 ### Dożynki, grota i latarnia
 
-30 sierpnia 2025 roku Bińcze gościło gminne dożynki. Dwa miesiące wcześniej, 29 czerwca, w parku przy grocie Matki Bożej z Lourdes odbył się piąty Festiwal Pieśni i Piosenki Maryjnej. Raport gminy nazywa go oddolną inicjatywą mieszkańców. Dawny park dworski występuje w dokumentach jako Park Historyczny. [45](https://bip.czarne.pl/dokumenty/8768)
+30 sierpnia 2025 roku Bińcze gościło [gminne dożynki](https://cckczarne.pl/dozynki-gminy-czarne-bincze-2025%2C770%2Cpl). Dwa miesiące wcześniej, 29 czerwca, w parku przy grocie Matki Bożej z Lourdes odbył się piąty Festiwal Pieśni i Piosenki Maryjnej. Raport gminy nazywa go oddolną inicjatywą mieszkańców. Dawny park dworski występuje w dokumentach jako Park Historyczny. [45](https://bip.czarne.pl/dokumenty/8768) [143](https://cckczarne.pl/dozynki-gminy-czarne-bincze-2025%2C770%2Cpl)
 
-W planie funduszu sołeckiego na 2026 rok pojawiły się miejsca doskonale znane mieszkańcom. Wśród wydatków znalazły się latarnia hybrydowa w kierunku cmentarza, urządzenie i dwie ławki na plac zabaw przy blokach, zieleń na skwer przy przystanku oraz remont balustrady i daszku nad amboną przy grocie. Łączna kwota dla sołectwa wyniosła 41 404,48 zł. Plan nie przesądza o wykonaniu wszystkich prac. [46](https://czarne.pl/aktualnosci/gmina-czarne-fundusz-solecki-w-gminie-czarne-w-2026-roku.html)
+W planie funduszu sołeckiego po zmianach z 4 grudnia 2026 roku dla Bińcza przewidziano łącznie 41 404,48 zł. Ile miała kosztować latarnia hybrydowa w kierunku cmentarza? Jej nazwę wydrukowano dwa razy w dwóch pozycjach budżetowych. Kwoty 7382,70 zł i 2117,30 zł dają razem **9500 zł na jedną latarnię**. Na wyposażenie placu zabaw i dwie ławki przy blokach przeznaczono 2177,10 zł, na remont przy ambonie obok groty 1476 zł. To kwoty planowane. Do ustalenia rzeczywistych wydatków potrzebne będzie sprawozdanie z wykonania budżetu. [46](https://czarne.pl/aktualnosci/gmina-czarne-fundusz-solecki-w-gminie-czarne-w-2026-roku.html) [142](https://bip.czarne.pl/pobierz/14108#page=6)
 
-W tych samych dokumentach wracają nazwy, które znamy ze starych map i ksiąg. Sieć wodociągową trzeba wymienić między innymi na Glinianej Górze, a zabudowania przy Wiśniowej Alei i Glinianej Górze nie mają kanalizacji. [45](https://bip.czarne.pl/dokumenty/8768)
+W raporcie za 2025 rok wraca Wiśniowa Aleja. Czterdzieści lat wcześniej mieszkańcy utwardzali tam drogę. Teraz nazwa pojawia się obok Glinianej Góry w wykazie zabudowań bez kanalizacji. [45](https://bip.czarne.pl/dokumenty/8768) [131](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8)
 
 Sześć i pół wieku po tym, jak ktoś zanotował Byntsche na drodze wzdłuż granicy Olszanowa, wieś znowu daje się odczytać z opisu drogi. Zamiast wzgórza i jezior w zapisie z 2026 roku punktem odniesienia jest przystanek, przy którym mają rosnąć nowe rośliny. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [46](https://czarne.pl/aktualnosci/gmina-czarne-fundusz-solecki-w-gminie-czarne-w-2026-roku.html)
 
@@ -589,6 +685,10 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **15 XII 1885** — Agencja pocztowa we wsi. W styczniu 1886 roku telegraf. [72](https://archive.org/details/pbc.gda.pl.Nr_51_75649) [73](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_020_138963)
 
+**1886** — Paula Priebego wymieniono wśród badaczy historii miejscowej i kultury ludowej. [126](https://archive.org/details/verzeichnisvonfo00richuoft/page/n75/mode/1up)
+
+**1887** — Jeden nauczyciel, jedna klasa, stu uczniów. [127](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF%20czarno-bia%C5%82y/34856_cz-b_300.pdf#page=131)
+
 **VII 1887** — W stawie znaleziono beczkę z cynowymi dzbanami i mosiężną misą. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72202791)
 
 **17–24 VIII 1887** — Botanik Robert Caspary mieszka w Bińczu u właściciela dóbr Wilckensa. [20](https://archive.org/details/schriftenderphys29phys/page/n102/mode/1up)
@@ -614,6 +714,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **11 II 1914** — Gazeta ogłasza odznaczenie emerytowanego nauczyciela Priebego. [26](https://kpbc.umk.pl/Content/168587/PDF/KM_01427_1914_035.pdf#page=6)
 
 **16 VI 1925** — Spis ludności: 422 osoby w pięciu miejscach obszaru dworskiego. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+**1 V 1927** — W szkole w Bińczu jest 64 uczniów, w szkole przy dawnej hucie 56. [128](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
 **1930** — Parcelacja dóbr według historii sołectwa. [4](https://czarne.pl/solectwo-bincze.html)
 
@@ -646,6 +748,30 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1973 i 1981** — Pożar, a następnie rozbiórka pałacu, według katalogu rezydencji. [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze)
 
 **25 I 1974** — Erygowanie parafii Świętej Rodziny. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze)
+
+**IV 1983** — Wyprzedaż części w warsztacie PGR. Telefon Bińcze 96. [130](https://bibliotekacyfrowa.eu/Content/3801/Image001.pdf#page=7)
+
+**1985–1986** — Mieszkańcy utwardzają Wiśniową Aleję. Pierwsze roztopy niszczą nawierzchnię. [131](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8)
+
+**1986** — Korowód dożynkowy wyrusza sprzed świetlicy. [132](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
+
+**1988** — Dziewięć wsi na boisku Skry. Powstaje szatnia. [133](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
+
+**1989** — W Sokolu drużyna Bińcza wygrywa przeciąganie liny. [134](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
+
+**X 1990** — Pożar obory Zakładu Rolnego w Wyczechach. [135](https://bibliotekacyfrowa.eu/Content/15985/PDF/5156-0001.pdf#page=2)
+
+**IV 1999** — Gazeta opisuje oczekiwanie kierowcy przed szlabanem. [136](https://bibliotekacyfrowa.eu/Content/13616/8182-0001.pdf#page=19)
+
+**IV 2000** — Relacja prasowa o odkopaniu kamienia z datą 30 I 1933. [137](https://www.bibliotekacyfrowa.eu/Content/15469/PDF/8577-0001.pdf#page=1)
+
+**IX 2001** — Społeczne Towarzystwo Oświatowe prowadzi szkołę dla 26 dzieci. [139](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2)
+
+**2009** — Gminny plan wymienia dzieci z Bińcza i Wygonek. Opis szkoły i tabela podają różne liczby. [122](https://bip.czarne.pl/dokumenty/1609)
+
+**I 2020** — Petycja mieszkańców w sprawie oddziału przedszkolnego. [140](https://weekendfm.pl/?n=82314&slug=gmina_czarne-czy_szkola_w_binczu_w_gminie_czarne_zostanie_zamknieta)
+
+**31 VIII 2020** — Likwidacja Publicznej Szkoły Podstawowej STO w Bińczu. [141](https://bip.czarne.pl/dokumenty/6023)
 
 **22 XII 2024** — Poświęcenie nowej dzwonnicy w Bińczu. [43](https://koszalin.gosc.pl/doc/9091172.Odnowiony-kosciol-w-Raciniewie-nowa-dzwonnica-w-Binczu)
 
@@ -736,7 +862,7 @@ Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 
 
 **Kaul** — Nadinspektor dóbr, 1894.
 
-**Koch, Rudolph (od 1908 von)** — Radca handlowy z Berlina, właściciel dóbr najpóźniej od 1908 roku.
+**Koch, Rudolph (od 1908 von)** — Członek zarządu Deutsche Banku, konsul i właściciel dóbr najpóźniej od 1908 roku.
 
 **Krause** — Zarządca nowo zbudowanej gorzelni, 1898.
 
@@ -752,7 +878,9 @@ Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 
 
 **Pfefferkorn, Joachim** — Pastor z Pasewalku, w Bińczu około 1600 roku.
 
-**Priebe** — Nauczyciel. W 1884 roku pisał o zaginionym przywileju, w 1914 roku został odznaczony.
+**Priebe, Paul** — Ur. 21 VII 1856. Nauczyciel i badacz historii miejscowej. Prawdopodobny autor notatki z 1884 roku.
+
+**Słowikowski, Antoni** — Pierwszy powojenny naczelnik poczty w Bińczu. W kwietniu 2000 roku wypowiadał się o znalezisku przy szkole.
 
 **Somnitz, Franz von** — W 1774 roku wykazany jako pan Bińcza i ośmiu innych dóbr.
 
@@ -815,7 +943,7 @@ Przy pierwszym kontakcie z archiwum podaj nazwisko w znanych wariantach, imię, 
 
 ### Tropy do sprawdzenia
 
-Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda wymaga wizyty w archiwum lub bibliotece.
+Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Pomóc mogą akta, dawne gazety i zbiory rodzinne.
 
 1. Indeks tomu Panskego, s. 228. Przy Hohenwalde stoi liczba włók i rok, których tekst rozpoznany maszynowo nie oddaje. Trzeba obejrzeć obraz strony. Może wyjaśnić, skąd w gminnym opisie 84 włóki. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
@@ -829,7 +957,7 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda
 
 6. Rękopis katastru z lat 1772–1773. Przy każdym gospodarzu ma siedem rubryk, których indeks nie podaje. [11](https://www.odessa3.org/collections/land/wprussia/)
 
-7. Kiedy i za ile majątek przeszedł z rotmistrza von Willisena na Rudolpha Kocha. Wiemy tylko, że między wrześniem 1899 a październikiem 1908 roku. Atlas wymienia po drodze bank ziemski. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_207_160978) [94](https://archive.org/details/archivfurstammun10rheu) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
+7. Data, cena i kolejni uczestnicy sprzedaży dóbr. W 1903 roku w księdze adresowej figuruje von Willissen, w październiku 1908 roku właścicielem jest już Koch. Atlas wymienia po drodze bank ziemski. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_207_160978) [94](https://archive.org/details/archivfurstammun10rheu) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
 8. Akta gospodarstw rentowych z lat 1927–1942 w Szczecinie i teczka nauczycieli z lat 1845–1919 w Pile. Znamy tylko ich opisy. [32](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=12&_Seria_delta=60&_Seria_id_serii=382736&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [27](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=117&_Seria_delta=20&_Seria_id_serii=486204&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
@@ -850,6 +978,10 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda
 16. Akt kupna dworu przez Misjonarzy Świętej Rodziny. Źródła podają 1930 albo 1938 rok. [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze) [4](https://czarne.pl/solectwo-bincze.html) [121](https://archive.org/details/rtb-1-aach-berlichingen)
 
 17. Wyładunek transportów akcji „Wisła” na stacji Bińcze w maju 1947 roku. Znamy tylko urywki wydawnictwa źródłowego z 1993 roku. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
+
+18. Kronika szkolna i fotografie z lat 1985–2020. Kiedy wykonano pierwsze zdjęcie po remoncie w 2001 roku? Które sale zajmowały klasy łączone? Pomóc może porównanie rodzinnych odbitek z prasową fotografią zerówki i pierwszej klasy. [131](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8) [139](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2) [141](https://bip.czarne.pl/dokumenty/6023)
+
+19. Szatnia Skry, boisko i pomalowane przystanki. Na odwrocie zdjęć z turnieju warto szukać nazwy miejscowości. W 1988 roku gospodarzem było Bińcze, rok później Sokole. [133](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8) [134](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
 
 ## Mapa okolicy
 
@@ -881,6 +1013,26 @@ Obszar dworski Domisław zajmuje w spisie z 1925 roku pozycję 77, zaraz po Biń
 
 W dokumencie tej wsi z 1376 roku występuje nazwa Byntsche. Od połowy XIX wieku do parafii w Olszanowie należeli ewangelicy z Bińcza, a w latach 1954–1959 wieś wchodziła w skład gromady Bińcze. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
 
+## Z dworu na stację
+
+Wybierz numer na mapie albo nazwę miejsca. Punkty dodano do fragmentu dawnego arkusza. [34](http://igrek.amzp.pl/details.php?id=7233) [28](https://www.meyersgaz.org/place/10108074) [65](https://archive.org/details/pbc.gda.pl.Nr_04_74352) [112](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
+
+### Dwór (Gut Bärenwalde)
+
+W prawym dolnym rogu są dworskie zabudowania. W stronę stacji biegnie ukośna droga. Przy wylocie ze wsi widać zagrody, dalej po jednej stronie drogi zaczyna się las.
+
+### Stacja (Bf. Bärenwalde)
+
+Bf. to skrót od Bahnhof. Tuż obok stacji droga przecina tory. Kto w 1878 roku wysiadł na przystanku Bärenwalde, do samej wsi miał jeszcze około półtora do dwóch kilometrów.
+
+### Leśniczówka (F. Bärenwalde)
+
+Za torami, po prawej stronie arkusza, kartograf zmieścił pod drzewami jeszcze jedno Bärenwalde. Litera F. oznacza leśniczówkę. W powojennym wykazie otrzymała nazwę Trzciniec.
+
+### Biernatka (Gut Bärenhütte)
+
+Jeśli od przejazdu podążysz drogą ku lewemu górnemu narożnikowi, dojdziesz do majątku przy dawnej hucie. Mapa pokazuje zabudowania z lat trzydziestych XX wieku. Miejsca pieca nie zaznacza.
+
 ## Bärenwalde im Kreis Schlochau
 
 Bińcze, früher Bärenwalde im Kreis Schlochau, gehört heute zur Gemeinde Czarne in der polnischen Woiwodschaft Pommern. In der Grenzbeschreibung für Elsenau von 1376, die nur in einer späteren Abschrift erhalten ist, erscheint zweimal „der Byntsche“. Das polnische Ortsnamenbuch bezieht diese Form auf das Dorf. Der deutsche Name ist seit 1405 als Berewalt belegt. Eine Handfeste von 1342 war nach Lehrer Priebe (1884) noch wenige Jahre zuvor im Ort in Privatbesitz und ist seitdem verschollen. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
@@ -889,7 +1041,7 @@ Die Urkunde vom 25. Juli 1397 betrifft das Lehngut Hoginwalde mit 74 Hufen (lxxi
 
 Im 18. Jahrhundert gehörte Bärenwalde den Familien von Weiher, von Somnitz und seit 1781 von Brunn. Das Kontributionskataster von 1772/73 nennt 38 Haushaltsvorstände, Goldbeck 1789 zählt 38 Feuerstellen. Ein Eintrag vom 9. März 1765 hält die Taufe des Pfarrersohnes Johann Gottlieb Maske fest, der sich 1785 in Halle zum Theologiestudium einschrieb. Für den Fachwerkbau der Kirche nennen die Quellen vier Jahre: 1499 nach einer 1907 gedruckten Überlieferung, 1592 auf der Wetterfahne, 1761 im polnischen Denkmalverzeichnis, 1829 bei Harnoch. [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114) [11](https://www.odessa3.org/collections/land/wprussia/) [12](https://archive.org/details/10000859bsb/page/n159/mode/1up) [9](https://kpbc.umk.pl/Content/236255/1693_Neustettin_programm_1909_001.pdf#page=18) [93](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181) [10](https://zabytek.pl/pl/obiekty/bincze-kosciol-par-pw-swietej-rodziny) [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
-Durch die Heirat der Pauline von Brunn kam das Gut 1830 an Ernst von Zitzewitz († 1861). Ende 1883 wurde das Gut bei der alten Glashütte vom Gutsbezirk abgetrennt und zu Ruthenberg gelegt. Seit spätestens 1881 gehörte das Hauptgut Wilkens. Hans Wilckens starb am 23. Mai 1891, seine Witwe Emmy geb. Langner heiratete 1893 Paul Freiherr von der Goltz. Am 31. August 1899 meldete die Thorner Presse den Verkauf durch die Baronin an Rittmeister von Willisen für 525 000 Mark. Spätestens 1908 war Kommerzienrat Rudolph Koch in Berlin Besitzer. Die Bahnstrecke Schlochau–Hammerstein wurde am 16. Januar 1878 eröffnet. Der Bahnhof liegt nordwestlich des Dorfes am Waldrand. [57](https://archive.org/details/gothaischesgenea1919goth) [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248) [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280) [82](https://archive.org/details/pbc.gda.pl.Nr_03_75094) [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_207_160978) [94](https://archive.org/details/archivfurstammun10rheu) [17](https://www.bahnstatistik.de/Direktionen/RBD_Danzig.htm)
+Durch die Heirat der Pauline von Brunn kam das Gut 1830 an Ernst von Zitzewitz († 1861). Ende 1883 wurde das Gut bei der alten Glashütte vom Gutsbezirk abgetrennt und zu Ruthenberg gelegt. Seit spätestens 1881 gehörte das Hauptgut Wilkens. Hans Wilckens starb am 23. Mai 1891, seine Witwe Emmy geb. Langner heiratete 1893 Paul Freiherr von der Goltz. Am 31. August 1899 meldete die Thorner Presse den Verkauf durch die Baronin an Rittmeister von Willisen für 525 000 Mark. Spätestens 1908 war Kommerzienrat Rudolph Koch in Berlin Besitzer. Von 1878 bis 1909 gehörte Koch dem Vorstand der Deutschen Bank an. Bei der Reichsbank war er Mitglied des Zentralausschusses. [129](https://www.deutsche-biographie.de/gnd136109608.html) Die Bahnstrecke Schlochau–Hammerstein wurde am 16. Januar 1878 eröffnet. Der Bahnhof liegt nordwestlich des Dorfes am Waldrand. [57](https://archive.org/details/gothaischesgenea1919goth) [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248) [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280) [82](https://archive.org/details/pbc.gda.pl.Nr_03_75094) [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_207_160978) [94](https://archive.org/details/archivfurstammun10rheu) [17](https://www.bahnstatistik.de/Direktionen/RBD_Danzig.htm)
 
 Die Volkszählung vom 16. Juni 1925 ergab für den Gutsbezirk Bärenwalde 422 Einwohner in 80 Haushalten. Zum Bezirk gehörten auch der Bahnhof, das Forsthaus, Neubergen und Zehnruthen. Am 1. Januar 1931 wurde der Gutsbezirk in eine Landgemeinde umgewandelt. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [53](http://www.territorial.de/pommern/schlocha/loosen.htm)
 
@@ -897,9 +1049,15 @@ Für die Familienforschung sind die evangelische Gemeinde Elsenau, zwischen etwa
 
 Nach dem Zweiten Weltkrieg kam der Ort zu Polen. 1946 wurde die ehemalige evangelische Kirche für den katholischen Gottesdienst geweiht. Von 1958 bis 1961 unterhielten die Missionare von der Heiligen Familie im früheren Gutshaus ein Kleines Seminar für Erwachsene, das die Behörden im August 1961 schließen ließen. Das Gutshaus brannte nach einem Katalog der Herrenhäuser 1973 ab und wurde 1981 abgetragen. Die Pfarrgemeinde zur Heiligen Familie besteht seit 1974. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436) [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze)
 
+1886 führte Paul Emil Richter den Lehrer Paul Priebe in Bärenwalde als Kenner der Ortsgeschichte und Volkskunde. Das Schulverzeichnis von 1887 nennt sein Geburtsdatum, den 21. Juli 1856. Damals hatte die einklassige Schule 100 Kinder. 1896 wurde die Hütte aus dem Schulverband ausgegliedert. Am 1. Mai 1927 besuchten 28 Jungen und 36 Mädchen die Schule in Bärenwalde. [126](https://archive.org/details/verzeichnisvonfo00richuoft/page/n75/mode/1up) [127](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF%20czarno-bia%C5%82y/34856_cz-b_300.pdf#page=131) [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_188_257751) [128](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+Im September 2001 konnten 26 Kinder in Bińcze bleiben. Eine Bildungsgesellschaft übernahm die kleine Schule, in der jeweils zwei Jahrgänge gemeinsam unterrichtet wurden. Die Grundschule wurde zum 31. August 2020 aufgelöst. [139](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2) [141](https://bip.czarne.pl/dokumenty/6023)
+
 ## Źródła i opracowania
 
-Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznaczonych „Akta” znamy ich opisy katalogowe. Treści teczek wymagają jeszcze sprawdzenia w archiwach. W grudniu 2026 roku każdą pozycję otwarto ponownie i porównano z tekstem kroniki. Zielony znacznik oznacza, że źródło odczytano, i mówi, w jaki sposób. Pomarańczowy oznacza, że źródła nie udało się wtedy otworzyć albo że znamy tylko jego opis.
+Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznaczonych „Akta” znamy ich opisy katalogowe. Treści teczek wymagają jeszcze sprawdzenia w archiwach. W wydaniu trzecim dodaliśmy pozycje 126–143 i zachowaliśmy numery oraz oznaczenia weryfikacji wcześniejszych źródeł. W przypadku gazet podajemy datę wydania numeru. Zielony znacznik oznacza, że źródło odczytano, i mówi, w jaki sposób. Pomarańczowy oznacza, że źródła nie udało się wtedy otworzyć albo że znamy tylko jego opis.
+
+Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i datę wydania w [Bałtyckiej Bibliotece Cyfrowej](https://bibliotekacyfrowa.eu/). Numer strony podajemy według druku. Reportaż o szkole z 14 września 2001 roku ukazał się w dodatku „Dziennik Człuchowski” do „Dziennika Bałtyckiego”.
 
 1. [Paul Panske, Handfesten der Komturei Schlochau](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) · DE  
    Quellen und Darstellungen zur Geschichte Westpreussens 10, Danzig 1921. Nr 13 na s. 24, nr 116 na s. 130, nr 154 na s. 162. Te trzy miejsca porównano z obrazem strony na wycinkach w czytelni. Komentarz wydawcy na s. XV i 131, notę o Stephanie von Götzendorf na s. 119 oraz indeks znamy tylko z warstwy tekstowej skanu. Obrazów tych stron nie udało się otworzyć. — Trzy dokumenty sprawdzono na obrazie strony · pozostałe strony: tekst rozpoznany maszynowo · XII 2026
@@ -1217,7 +1375,7 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
    S. 1039, obraz 1007 skanu. Maximilian, ur. 27 VI 1861 r. w Halberstadt, rotmistrz w stanie spoczynku. Syn Joachim Wilhelm urodzony w Bärenwalde 31 I 1900 r. Rocznik tomu znamy tylko z opisu skanu. — Sprawdzono na obrazie strony · XII 2026
 
 106. [Deutsches Geschlechterbuch, t. 24](https://archive.org/details/deutschesgeschle241koer) · DE  
-   1913, obraz 499 skanu. Rudolf v. Koch, ur. 24 XI 1847 r. w Gandersheim, radca handlowy, członek dyrekcji Banku Rzeszy w Berlinie, „Erbherr auf Bärenwalde”. — Sprawdzono na obrazie strony · XII 2026
+   1913, obraz 499 skanu. Rudolf v. Koch, ur. 24 XI 1847 r. w Gandersheim, radca handlowy, „Erbherr auf Bärenwalde”. Podana w księdze funkcja w dyrekcji Banku Rzeszy jest sprzeczna z biogramem w poz. 129. — Sprawdzono na obrazie strony · XII 2026
 
 107. [Gesamt-Verzeichnis der Teilnehmer an den Fernsprechnetzen, 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610) · DE  
    Obraz 50 skanu. Sieć „Bärenwalde, Westpr.”, jedenastu abonentów, w tym von Koch, zarząd dóbr, leśnictwo, ekspedycja towarowa i Gut Neuberge. — Sprawdzono na obrazie strony · XII 2026
@@ -1231,7 +1389,7 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 110. [Landwirtschaftliches Adreßbuch der Provinz Pommern, 1939](https://archive.org/details/PommerschesAdressbuecher) · DE  
    S. XXXIV, wykaz spółdzielni powiatu człuchowskiego. Pięć ma siedzibę w Bärenwalde: zaopatrzenia i zbytu, gorzelnicza, elektryczna, wodociągowa i płatkarnia. — Sprawdzono na obrazie strony · XII 2026
 
-111. [A. S. Zawjałow, T. J. Kaladin, Wostoczno-Pomieranskaja nastupatielnaja opieracyja sowietskich wojsk](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · PL  
+111. [A. S. Zawjałow, T. J. Kaladin, Wostoczno-Pomieranskaja nastupatielnaja opieracyja sowietskich wojsk](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · RU  
    Moskwa 1960, rozdział 4, s. 113–121. Studium sztabowe w języku rosyjskim. Stacja występuje jako „Беренвальде”, wieś jako „Баренвальде”. Źródło strony zwycięskiej, bez liczb strat i bez słowa o ludności cywilnej. — Sprawdzono ze źródłem · XII 2026
 
 112. [Szczeciński Dziennik Wojewódzki, 1947, nr 7, poz. 41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) · PL  
@@ -1265,7 +1423,7 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
    Obraz 424 skanu, centrala Barkenfelde: Missionshaus-Cor Jesu, mleczarnia, ekspedycja towarowa kolei, leśniczówka i gospoda w Bärenwalde. — Sprawdzono na obrazie strony · XII 2026
 
 122. [Plan Odnowy Miejscowości Bińcze na lata 2009–2016](https://bip.czarne.pl/dokumenty/1609) · PL  
-   Załącznik do uchwały Rady Miejskiej w Czarnem nr XXX/201/09 z 9 VI 2009 r. Skan. Tabelę statystyczną ze s. 11 i opis wód ze s. 21 czytaliśmy na obrazie, resztę jako tekst rozpoznany maszynowo. Część historyczna zawiera błędy, na przykład pałac „z końca XX wieku”. — Dwie strony na obrazie · reszta: tekst rozpoznany maszynowo
+   Załącznik do uchwały Rady Miejskiej w Czarnem nr XXX/201/09 z 9 VI 2009 r. Skan. Na skanach sprawdzono s. 11, 15–16 i 21. W punkcie 2.2.7 i w tabeli 6 są rozbieżne dane o szkole. Część historyczna zawiera błędy, na przykład pałac „z końca XX wieku”. — S. 11, 15–16 i 21 na obrazie · reszta w odczycie maszynowym
 
 123. [Uchwała nr 0007.35.2022 Rady Miejskiej w Czarnem](https://bip.czarne.pl/dokumenty/6586) · PL  
    20 VI 2022, w sprawie petycji o usunięcie pomnika w Bińczu. Skan, czytany jako tekst rozpoznany maszynowo. — Odczytano XII 2026 · tekst rozpoznany maszynowo, bez porównania z obrazem strony
@@ -1276,6 +1434,60 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 125. [Wykaz urzędowych nazw miejscowości i ich części](https://dziennikustaw.gov.pl/D2013000020001.pdf) · PL  
    Dziennik Ustaw 2013, poz. 200. Bińcze: wieś, dopełniacz -cza, przymiotnik bińczeński. Wygonki: kolonia. Warstwa tekstowa pliku. — Sprawdzono ze źródłem · XII 2026
 
+126. [P. E. Richter, Verzeichnis von Forschern in wissenschaftlicher Landes- und Volkskunde Mittel-Europas](https://archive.org/details/verzeichnisvonfo00richuoft/page/n75/mode/1up) · DE  
+   Drezno 1886. S. 66 (obraz 76), Paul Priebe i zakres jego zainteresowań. Zob. też s. 115 (obraz 125), Westpreussen, Bärenwalde. Egzemplarz University of Toronto, Biodiversity Heritage Library. — Sprawdzono na obrazie strony · XII 2026
+
+127. [Bernhard Pompei, Schul-Schematismus der Provinz Westpreußen](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF%20czarno-bia%C5%82y/34856_cz-b_300.pdf#page=131) · DE  
+   Gdańsk 1887, s. 123 (obraz 131). XXI. Kreisschulinspektion Schlochau, poz. 1. Dane nauczyciela, klasy, uczniowie i nadzór. Znaczenie dat przy nazwie seminarium podaje karta tytułowa. Biblioteka Elbląska. — Sprawdzono na obrazie strony · XII 2026
+
+128. [Die öffentlichen Volksschulen in Preußen nach dem Stande vom 1. Mai 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up) · DE  
+   Cz. 2, Langensalza 1928, rejencja pilska, s. 70, wiersz 21, Bärenwalde, Kr. Schlochau. Por. s. 73, wiersz 168, Hütte Bärwalde. Biblioteka Elbląska, kopia w Internet Archive. — Sprawdzono na obrazie strony · XII 2026
+
+129. [Manfred Pohl, Koch, Rudolph von, Neue Deutsche Biographie](https://www.deutsche-biographie.de/gnd136109608.html) · DE  
+   Biogram bankiera. Oddziela jego funkcje w Deutsche Banku i Reichsbanku, wymienia turecki konsulat generalny, Bärenwalde w powiecie Schlochau oraz Adelig Rutenberg i Neuberge. Por. poz. 94, 96 i 106. — Sprawdzono na stronie · XII 2026
+
+130. [„Głos Pomorza”, 14 IV 1983, nr 87, s. 7](https://bibliotekacyfrowa.eu/Content/3801/Image001.pdf#page=7) · PL  
+   Ogłoszenie PGR Wyczechy o sprzedaży części zamiennych. Adres warsztatu i telefon w Bińczu, wykaz maszyn. Bałtycka Biblioteka Cyfrowa. — Odczyt tekstu cyfrowego · XII 2026
+
+131. [„Głos Pomorza”, 13 II 1986, s. 8](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8) · PL  
+   Trwają zebrania sprawozdawcze w kółkach. Relacja z Bińcza o drodze, szkole i dojazdach do Wyczechów. Kwoty w ówczesnych złotych. — Odczyt tekstu cyfrowego · XII 2026
+
+132. [„Głos Pomorza”, 5 IX 1986, s. 8](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8) · PL  
+   Korespondencja z gminnych dożynek w Bińczu. Korowód, starostowie, występy i stoiska poszczególnych wsi. — Odczyt tekstu cyfrowego · XII 2026
+
+133. [„Głos Pomorza”, 1 VIII 1988, s. 8](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8) · PL  
+   Turniej dziewięciu wsi w Bińczu. Przygotowania, konkurencje i wyniki. Na stronie również fotografia drużyny Skry. Data wydania gazety. — Odczyt tekstu cyfrowego · XII 2026
+
+134. [„Głos Pomorza”, 31 VII 1989, s. 7](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7) · PL  
+   Turniej wsi w Sokolu. Osobno wynik przeciągania liny i klasyfikacja całej imprezy. — Odczyt tekstu cyfrowego · XII 2026
+
+135. [„Głos Pomorza”, 26 X 1990, s. 2](https://bibliotekacyfrowa.eu/Content/15985/PDF/5156-0001.pdf#page=2) · PL  
+   Kronika zdarzeń. Pożar na strychu obory w Bińczu należącej do Zakładu Rolnego w Wyczechach. — Odczyt tekstu cyfrowego · XII 2026
+
+136. [„Głos Pomorza”, 10–11 IV 1999, s. 19](https://bibliotekacyfrowa.eu/Content/13616/8182-0001.pdf#page=19) · PL  
+   Pod szlabanem. Głos kierowcy o postoju przy przejeździe w Bińczu. Podane czasy to szacunek rozmówcy. — Odczyt tekstu cyfrowego · XII 2026
+
+137. [„Głos Pomorza”, 13 IV 2000, nr 88, s. 1](https://www.bibliotekacyfrowa.eu/Content/15469/PDF/8577-0001.pdf#page=1) · PL  
+   Hitler przy dzieciach. Kamień z inskrypcją znaleziony przy szkole w Bińczu. Wypowiedź pierwszego powojennego naczelnika poczty. — Odczyt tekstu cyfrowego · XII 2026
+
+138. [„Głos Pomorza”, 23 V 2001, s. 8](https://bibliotekacyfrowa.eu/Content/7498/Image001.pdf#page=8) · PL  
+   Wiosenne rozmowy o losach filii szkoły w Wyczechach i o zatrudnieniu po zmianie prowadzącego. — Odczyt tekstu cyfrowego · XII 2026
+
+139. [„Dziennik Człuchowski”, Szkoła mała, ale cała, 14 IX 2001, nr 37 (150)](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2) · PL  
+   Reportaż (pjf) i fotografia Piotra Furtaka. Klasy łączone, liczba dzieci, prace rodziców i rozmowy z uczniami. Dział „Z powiatu”, s. 2, Bałtycka Biblioteka Cyfrowa. — Odczyt tekstu cyfrowego · XII 2026
+
+140. [Weekend FM, Czy szkoła w Bińczu, w gminie Czarne, zostanie zamknięta?](https://weekendfm.pl/?n=82314&slug=gmina_czarne-czy_szkola_w_binczu_w_gminie_czarne_zostanie_zamknieta) · PL  
+   29 I 2020. Petycja rodziców i wypowiedź burmistrza. Rozróżnienie stanu ze stycznia i prognozy na rok 2020/2021. — Sprawdzono na stronie · XII 2026
+
+141. [BIP Gminy Czarne, sprawozdanie z wykonania budżetu za 2020 rok](https://bip.czarne.pl/dokumenty/6023) · PL  
+   Załącznik do zarządzenia nr 0050.52.2021 z 29 III 2021. Tekst można przeszukać według numeru uchwały 3/III/2020. Podaje zarówno dzień decyzji, jak i dzień likwidacji szkoły. — Sprawdzono na stronie · XII 2026
+
+142. [Burmistrz Czarnego, zarządzenie nr 0050.141.2026 z 4 XII 2026](https://bip.czarne.pl/pobierz/14108#page=6) · PL  
+   Fundusz sołecki, część III, Bińcze, obrazy 6–7 pliku. Kwoty planowane po zmianach, w tym dwie pozycje dotyczące jednej latarni. — Sprawdzono na obrazie strony · XII 2026
+
+143. [Czarneńskie Centrum Kultury, Dożynki Gminy Czarne – Bińcze 2025](https://cckczarne.pl/dozynki-gminy-czarne-bincze-2025%2C770%2Cpl) · PL  
+   Fotorelacja z gminnego święta plonów w Bińczu, 30 VIII 2025. Zob. również raport gminy w poz. 45. — Sprawdzono na stronie · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie drugie, grudzień 2026 To niezależna kronika lokalna. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. W wydaniu drugim każde źródło otwarto ponownie i porównano z tekstem, a wynik zapisano przy pozycji w bibliografii. Poprawiono między innymi przypisanie nadania z 1397 roku, opis wiadomości o przywileju z 1342 roku, daty pobytu botanika Caspary’ego i szczegóły hasła z leksykonu Meyersa. Tam, gdzie źródła się różnią, pokazujemy obie wersje. Nazwisk żyjących osób prywatnych nie podajemy. Pejzaż z kościołem jest ilustracją wykonaną z pomocą AI na podstawie fotografii Dawida Ożana. Rozmieszczenie zabudowań na ilustracji jest wyobrażone. Schemat okolicy opracowano na podstawie dawnej mapy. W czytelni zamieszczono wycinki dawnych druków, mapy i fotografię. Szczegóły pochodzenia podano w bibliografii.
+**O opracowaniu** · Wydanie trzecie, 20 grudnia 2026 To niezależna kronika lokalna. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. W wydaniu trzecim dodano pięć skanów i osiemnaście pozycji bibliograficznych, uzupełniono dzieje szkoły i powojennej wsi oraz sprostowano biogram Rudolpha von Kocha. Dla pozycji 1–125 zachowano wcześniejsze informacje o weryfikacji, uzupełniając m.in. opis planu z 2009 roku. Poprawiono między innymi przypisanie nadania z 1397 roku, opis wiadomości o przywileju z 1342 roku, daty pobytu botanika Caspary’ego i szczegóły hasła z leksykonu Meyersa. Tam, gdzie źródła się różnią, pokazujemy obie wersje. Nazwisk żyjących osób prywatnych nie podajemy. Pejzaż z kościołem jest ilustracją wykonaną z pomocą AI na podstawie fotografii Dawida Ożana. Rozmieszczenie zabudowań na ilustracji jest wyobrażone. Schemat okolicy opracowano na podstawie dawnej mapy. W czytelni zamieszczono wycinki dawnych druków, mapy i fotografię. Szczegóły pochodzenia podano w bibliografii.

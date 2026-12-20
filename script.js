@@ -16,35 +16,72 @@ one('#close').onclick=()=>modal.close();
 modal.onclick=e=>{if(e.target===modal){let r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}};
 one('#credit').onclick=()=>show('O ilustracji','<p>Pejzaż powstał z pomocą AI na podstawie fotografii kościoła w Bińczu autorstwa Dawida Ożana z 2006 roku. Otoczenie i układ zabudowań są wyobrażone. Ilustracja nie odtwarza wsi z konkretnej epoki.</p><a href="#doc-kosciol">Zobacz fotografię kościoła</a>');
 const filters=all('[data-filter]'),sources=all('#zrodla li');
-function filter(by){sources.forEach(li=>li.hidden=by!=='ALL'&&li.dataset.type!==by&&li.dataset.check!==by);filters.forEach(b=>b.setAttribute('aria-pressed',String(by===b.dataset.filter)))}
+const refsearch=one('#refsearch'),matches=one('#matches');
+let category='ALL';
+function filter(by,clear=false){
+ category=by;
+ if(clear) refsearch.value='';
+ const term=norm(refsearch.value);
+ let n=0;
+ sources.forEach(li=>{
+  const num=Number(one('label',li).textContent.split('/')[0]);
+  const exact=/^#?\d{1,3}$/.test(term);
+  li.hidden=(by!=='ALL'&&li.dataset.type!==by&&li.dataset.check!==by)||(exact?num!==Number(term.replace('#','')):!norm(li.textContent).includes(term));
+  if(!li.hidden)n++;
+ });
+ matches.textContent=n?'Widoczne '+n+' z '+sources.length:'Brak wyników';
+ filters.forEach(b=>b.setAttribute('aria-pressed',String(by===b.dataset.filter)));
+}
+refsearch.addEventListener('input',()=>filter(category));
 filters.forEach(b=>b.onclick=()=>filter(b.dataset.filter));
 const figures=all('figure');
 let docIndex=0;
 function documentView(i){
  docIndex=(i+figures.length)%figures.length;
  const f=figures[docIndex],key=one('[data-ref]',f).dataset.ref,link=one('#ref-'+key+' a');
- show(one('strong',f).innerText,'<div class="zoomed"><img alt="Materiał z czytelni" src="'+one('img',f).getAttribute('src')+'"></div><div class="dtools"><button id="enlarge">Powiększ</button><button id="prev">Poprzedni</button><button id="next">Następny</button></div><p>'+one('figcaption',f).innerHTML+'</p><a href="'+link.getAttribute('href')+'" target="_blank" rel="noopener noreferrer">Przejdź do źródła</a>',true);
- const z=one('.zoomed'),b=one('#enlarge');
- one('img',z).onclick=b.onclick=()=>{b.innerText=z.classList.toggle('big')?'Pomniejsz':'Powiększ';z.scrollLeft=(z.scrollWidth-z.clientWidth)/2};
+ show(one('strong',f).innerText,'<div class="zoomed"><img alt="Materiał z czytelni" src="'+one('img',f).getAttribute('src')+'"></div><div class="dtools"><button id="enlarge">Powiększ</button><button id="prev">Poprzedni</button><button id="next">Następny</button></div><p>'+one('figcaption',f).innerHTML.replace(/<strong>.*?<\/strong>/,'')+'</p><a href="'+link.getAttribute('href')+'" target="_blank" rel="noopener noreferrer">Przejdź do źródła</a>',true);
+ const z=one('.zoomed'),b=one('#enlarge'),img=one('img',z);
+ img.alt=one('img',f).alt;
+ const school=f.id==='doc-szkola-1927';
+ z.classList.toggle('reg',school);
+ function frame(){
+  z.scrollLeft=school?z.scrollWidth*.064:(z.scrollWidth-z.clientWidth)/2;
+  z.scrollTop=school?z.scrollHeight*.498-z.clientHeight/2:0;
+ }
+ let atNumbers=false;
+ if(school){
+  const box=document.createElement('div');box.className='pageframe';z.append(box);box.append(img);
+  const number=document.createElement('button');number.type='button';number.textContent='Pokaż liczby';
+  number.onclick=()=>{
+   atNumbers=!atNumbers;
+   z.classList.add('big');b.textContent='Pomniejsz';
+   frame();
+   if(atNumbers)z.scrollLeft=z.scrollWidth*.443-z.clientWidth/2;
+   number.textContent=atNumbers?'Pokaż nazwę':'Pokaż liczby';
+  };
+  one('.dtools').append(number);
+  z.classList.add('big');b.textContent='Pomniejsz';img.onload=frame;if(img.complete)frame();}
+ one('img',z).onclick=b.onclick=()=>{if(school){const reset=one('.dtools button:last-child');reset.textContent='Pokaż liczby';atNumbers=false;}b.innerText=z.classList.toggle('big')?'Pomniejsz':'Powiększ';frame()};
  one('#prev').onclick=()=>{documentView(docIndex-1);one('#prev').focus()};
  one('#next').onclick=()=>{documentView(docIndex+1);one('#next').focus()};
 }
 modal.addEventListener('keydown',e=>{if(modal.classList.contains('wide')&&['ArrowRight','ArrowLeft'].includes(e.key))documentView(docIndex+(e.key==='ArrowRight'?1:-1))});
 all('[data-doc]').forEach(b=>b.onclick=()=>documentView(figures.findIndex(f=>f.id==='doc-'+b.dataset.doc)));
 function setPlace(i){all('.pin').forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));all('.place').forEach((d,j)=>d.hidden=i!==j)}
-setPlace(0);all('.pin').forEach((b,i)=>b.onclick=()=>setPlace(i));
+setPlace(0);all('.pin').forEach((b,i)=>b.onclick=()=>{setPlace(i);history.replaceState(null,'','#place'+i)});
 one('#lang').onclick=e=>{const b=e.currentTarget,de=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(de));b.innerText=de?'Nazwy polskie':'Nazwy niemieckie';all('.pin span').forEach(n=>n.textContent=n.dataset[de?'de':'pl'])};
 document.addEventListener('click',e=>{
  const a=e.target.closest('a');if(!a)return;
  if(a.dataset.ref){e.preventDefault();const li=one('#ref-'+a.dataset.ref);show('Źródło '+one('label',li).textContent,one('div',li).innerHTML+'<br><a href="#'+li.id+'">Pokaż w bibliografii</a>');return}
  if(a.hash&&a.getAttribute('href').startsWith('#')){
-  if(modal.open)modal.close();if(a.hash.startsWith('#ref-'))filter('ALL');
+  if(modal.open)modal.close();if(a.hash.startsWith('#ref-'))filter('ALL',true);
+  if(a.hash.startsWith('#punkt-'))point(Number(a.hash.slice(7))-1);
   if(a.hash.startsWith('#place'))setPlace(Number(a.hash.slice(6)));
-  if(a.hash==='#zrodla')filter('ALL');
+  if(a.hash==='#zrodla')filter('ALL',true);
  }
 });
 const norm=s=>s.toLowerCase().replace(/ł/g,'l').replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
-const index=all('.prose>p,.prose>h2,.prose>h3,.prose>aside,figcaption,.prose>blockquote,.place,#zrodla li,.prose>.table,.prose>.stat,.cal>div,.people>a,.families li,.idx>p,.idx tr').map((el,i)=>{
+const index=all('.prose>p,.prose>h2,.prose>h3,.prose>aside,figcaption,.prose>blockquote,.place,#zrodla li,.prose>.table,.prose>.stat,.cal>div,.people>a,.families li,.idx>p,.idx tr,.stop').map((el,i)=>{
  if(!el.id)el.id='tekst-'+i;
  const text=(el.matches('tr,.cal>div,.people>a')?Array.from(el.children,n=>n.textContent).join(' '):el.textContent).replace(/\[\d+\]/g,'').replace(/\s+/g,' ').trim();
  return {text,el,key:norm(text),title:el.closest('article')?.dataset.label||el.closest('section')?.querySelector('h2')?.textContent||(el.classList.contains('place')?'Mapa okolicy':'Źródła')};
@@ -61,8 +98,31 @@ function search(){
  };input.oninput();
 }
 one('#search').onclick=search;
+const stops=all('.stop'), spots=all('.spot');
+function point(i,remember=false){
+ if(!stops[i])return;
+ stops.forEach((s,j)=>{s.open=i===j;spots[j].setAttribute('aria-pressed',String(i===j));});
+ if(remember)history.replaceState(null,'','#punkt-'+(i+1));
+}
+function syncSpot(){
+ const m=location.hash.match(/^#punkt-([1-4])$/);
+ if(m)point(Number(m[1])-1);
+}
+spots.forEach((spot,i)=>{
+ spot.onclick=()=>{point(i,true);if(innerWidth<=850)stops[i].scrollIntoView({block:'nearest'});};
+ one('summary',stops[i]).onclick=e=>{
+  e.preventDefault();
+  if(stops[i].open){stops[i].open=false;spot.setAttribute('aria-pressed','false');history.replaceState(null,'','#trakt');}
+  else point(i,true);
+ };
+});
+one('.sheet').classList.add('enhanced');
+point(0);syncSpot();filter('ALL');
+window.addEventListener('hashchange',syncSpot);
+window.addEventListener('beforeprint',()=>{stops.forEach(d=>d.open=true)});
+window.addEventListener('afterprint',()=>{point(0);syncSpot()});
 const items=all('nav a'),sections=['kronika','kalendarium','indeks','mapa','czytelnia','deutsch','zrodla'].map(id=>document.getElementById(id));
 function active(){let j=sections.reduce((j,n,i)=>n.getBoundingClientRect().top<=120?i:j,-1);items.forEach((a,i)=>a.classList.toggle('active',i===j))}
 window.addEventListener('scroll',active,{passive:true});active();
-function hashChanged(){let h=location.hash;if(h.startsWith('#ref-'))filter('ALL');if(/^#place[0-6]$/.test(h))setPlace(Number(h.slice(6)))}
+function hashChanged(){let h=location.hash;if(h.startsWith('#ref-'))filter('ALL',true);if(/^#place[0-6]$/.test(h))setPlace(Number(h.slice(6)))}
 window.addEventListener('hashchange',hashChanged);hashChanged();

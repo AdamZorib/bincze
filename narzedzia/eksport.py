@@ -179,6 +179,12 @@ class Export:
             out += ["### %s (%s)" % (self.inline(h), self.inline(em)), ""]
             for p in n.children("p"):
                 out += [self.inline(p), ""]
+        elif n.tag == "details" and "stop" in c:
+            label=n.find(lambda x: x.tag=="summary")
+            de=n.find(lambda x: x.tag=="em")
+            out += ["### %s (%s)" % (self.inline(label, skip=tuple(label.children("span"))), self.inline(de)), ""]
+            for p in n.find_all(lambda x: x.tag=="p"):
+                out += [self.inline(p), ""]
         elif n.tag in ("div", "section", "article", "details", "main"):
             if {"subnav", "gallery", "map", "mfoot", "period", "toc", "notes"} & set(c) or n.attrs.get("id") == "filters":
                 return
