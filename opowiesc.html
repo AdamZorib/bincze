@@ -65,6 +65,22 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:30px 0;color:var
 @media(max-width:720px){.top nav a:not(.full){display:inline-block}.top nav{gap:14px;font-size:.92rem}.top .full{font-size:.9rem;padding:.45rem .7rem}.expand-label{display:none}.top .wrap{gap:6px}.top .brand span{display:none}.top .brand svg{display:block;width:34px}}
 @media(max-width:365px){.top .wrap{width:94%}.top nav{gap:9px}.top .full{padding:.4rem .5rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+.sluchaj{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.6rem;border:0;cursor:pointer;color:#fff;background:var(--dark);border-radius:999px;padding:.8rem 1.5rem .8rem 1.1rem;font:700 1rem/1 DM,Arial,sans-serif}.sluchaj:hover{background:#2c5745}.sluchaj svg,.chplay svg{width:1.1em;height:1.1em;fill:currentColor;flex:none}
+.sluchaj small{font-weight:400;opacity:.8;font-size:.86rem}
+.chplay{display:inline-flex;align-items:center;gap:.45rem;margin-top:1.1rem;cursor:pointer;background:none;border:1px solid #b9a682;border-radius:999px;color:var(--dark);padding:.42rem .95rem .42rem .75rem;font:700 .86rem/1 DM,Arial,sans-serif}.chplay:hover,.chplay.on{background:var(--dark);border-color:var(--dark);color:#fff}
+#lektor{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--dark);color:#f4efe2;box-shadow:0 -4px 18px #0003;padding:.6rem 0 calc(.6rem + env(safe-area-inset-bottom));font:.9rem/1.3 DM,Arial,sans-serif}
+#lektor[hidden]{display:none}
+#lektor .wrap{display:flex;align-items:center;gap:.5rem .9rem;flex-wrap:wrap}
+#lektor button{background:none;border:0;color:inherit;cursor:pointer;border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none;font:700 .82rem/1 DM,Arial,sans-serif}#lektor button:hover{background:#ffffff1f}#lektor button:disabled{opacity:.35;cursor:default;background:none}
+#lektor svg{width:20px;height:20px;fill:currentColor}
+#lektor #lk-play{background:#f4efe2;color:var(--dark);width:44px;height:44px}#lektor #lk-play:hover{background:#fff}
+#lk-info{flex:1 1 200px;min-width:0}#lk-tyt{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#lk-row{display:flex;align-items:center;gap:.6rem;font-size:.78rem;font-variant-numeric:tabular-nums;color:#cfd8cf}
+#lk-seek{flex:1;min-width:60px;accent-color:#d9a25f;height:18px;margin:0}
+#lektor #lk-speed{width:auto;border-radius:999px;padding:0 .7rem;border:1px solid #ffffff55}
+body.lektor-on{padding-bottom:84px}
+@media(max-width:720px){#lk-info{order:-1;flex-basis:100%}#lektor .wrap{justify-content:center}body.lektor-on{padding-bottom:124px}}
+@media print{#lektor,.sluchaj,.chplay{display:none!important}}
 </style></head>
 <body id="poczatek">
 <div class="top"><div class="wrap"><a class="brand" href="index.html" title="Pełna kronika"><svg aria-hidden="true" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
@@ -334,6 +350,55 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:30px 0;color:var
 <footer><div class="wrap"><a href="index.html"><b>Kronika Bińcza</b> · pełne opracowanie, skany, mapy i źródła</a><span style="font-size:.91rem">Pomysł i wykonanie: Adam Birosz + AI</span><a href="#poczatek">Wróć na początek</a></div></footer>
 <script>
 (function(){var b=document.getElementById('bar');function u(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.width=(m>0?h.scrollTop/m*100:0)+'%'}addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u()})();
+</script>
+<div id="lektor" hidden role="region" aria-label="Lektor – odtwarzacz opowieści"><div class="wrap">
+<button id="lk-prev" type="button" aria-label="Poprzedni rozdział"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+<button id="lk-play" type="button" aria-label="Odtwórz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>
+<button id="lk-next" type="button" aria-label="Następny rozdział"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+<div id="lk-info"><div id="lk-tyt" aria-live="polite"></div><div id="lk-row"><span id="lk-cur">0:00</span><input id="lk-seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Pozycja w nagraniu"><span id="lk-dur">0:00</span></div></div>
+<button id="lk-speed" type="button" aria-label="Szybkość odtwarzania">1×</button>
+<button id="lk-close" type="button" aria-label="Zamknij odtwarzacz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6l5.6-5.6L5 6.4z"/></svg></button>
+</div><audio id="lk-audio" preload="none"></audio></div>
+<script>
+(function(){
+/* Lektor: nagrania rozdziałów w katalogu audio/. Dopisz identyfikator sekcji i plik, gdy przybędzie nagranie. */
+var PLIKI=[["prolog", "00-prolog.m4a"], ["r1", "01-r1.m4a"], ["r2", "02-r2.m4a"], ["r3", "03-r3.m4a"], ["r4", "04-r4.m4a"], ["r5", "05-r5.m4a"], ["r6", "06-r6.m4a"], ["r7", "07-r7.m4a"], ["r8", "08-r8.m4a"], ["r9", "09-r9.m4a"], ["r10", "10-r10.m4a"], ["r11", "11-r11.m4a"], ["r12", "12-r12.m4a"], ["r13", "13-r13.m4a"], ["wisniowa", "14-wisniowa.m4a"], ["liczydlo", "15-liczydlo.m4a"], ["r14", "16-r14.m4a"], ["epilog", "17-epilog.m4a"]];
+var PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>',PAUSE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
+var lista=[];PLIKI.forEach(function(p){var s=document.getElementById(p[0]);if(!s)return;var h=s.querySelector('.chh'),n=s.querySelector('.no'),t=s.querySelector('h2');
+var nr=n&&!/orn/.test(n.className)?n.textContent.trim()+'. ':'';lista.push({id:p[0],src:'audio/'+p[1],tyt:nr+t.textContent.trim(),sec:s,h:h})});
+if(!lista.length||!document.createElement('audio').canPlayType)return;
+var $=function(i){return document.getElementById(i)},box=$('lektor'),a=$('lk-audio'),bp=$('lk-play'),seek=$('lk-seek'),cur=-1,drag=false,SP=[1,1.25,1.5,0.85],sp=0;
+function fmt(x){if(!isFinite(x))return'0:00';x=Math.floor(x);return Math.floor(x/60)+':'+('0'+x%60).slice(-2)}
+function zapisz(){try{localStorage.setItem('lektor-bincze',JSON.stringify({id:lista[cur].id,t:a.currentTime,sp:sp}))}catch(e){}}
+function stan(){var gra=!a.paused;bp.innerHTML=gra?PAUSE:PLAY;bp.setAttribute('aria-label',gra?'Wstrzymaj':'Odtwórz');
+lista.forEach(function(r,i){var on=i===cur&&gra;r.btn.classList.toggle('on',on);r.btn.innerHTML=(on?PAUSE:PLAY)+'<span>'+(on?'Wstrzymaj':'Posłuchaj rozdziału')+'</span>'})}
+function wczytaj(i,t,przewin){cur=i;var r=lista[i];a.src=r.src;a.playbackRate=SP[sp];if(t)a.addEventListener('loadedmetadata',function f(){a.removeEventListener('loadedmetadata',f);a.currentTime=t});
+$('lk-tyt').textContent=r.tyt;$('lk-prev').disabled=i===0;$('lk-next').disabled=i===lista.length-1;seek.value=0;$('lk-cur').textContent='0:00';$('lk-dur').textContent='0:00';
+box.hidden=false;document.body.classList.add('lektor-on');
+if('mediaSession' in navigator){try{navigator.mediaSession.metadata=new MediaMetadata({title:r.tyt,artist:'Bińcze. Opowieść',album:'Kronika Bińcza'})}catch(e){}}
+if(przewin)r.sec.scrollIntoView()}
+function graj(i,t,przewin){if(i!==cur)wczytaj(i,t,przewin);var p=a.play();if(p&&p.catch)p.catch(function(){});}
+function przelacz(i){if(i===cur){a.paused?graj(i):a.pause()}else graj(i,0,false)}
+lista.forEach(function(r,i){var b=document.createElement('button');b.type='button';b.className='chplay';r.btn=b;b.addEventListener('click',function(){przelacz(i)});r.h.appendChild(b)});
+var hero=document.querySelector('.hero .meta');if(hero){var hb=document.createElement('button');hb.type='button';hb.className='sluchaj';var wsz=document.querySelectorAll('main section.ch').length,on=lista[lista.length-1].sec.querySelector('.no'),dok=lista.length<wsz&&on&&!/orn/.test(on.className)?' · na razie do rozdziału '+on.textContent.trim():'';hb.innerHTML=PLAY+'<span>Posłuchaj opowieści</span><small>czyta lektor'+dok+'</small>';
+hb.addEventListener('click',function(){var z=null;try{z=JSON.parse(localStorage.getItem('lektor-bincze'))}catch(e){}var i=0,t=0;if(z){lista.forEach(function(r,k){if(r.id===z.id){i=k;t=z.t||0}})}
+if(cur<0)graj(i,t,true);else if(a.paused)graj(cur)});var d=document.createElement('div');d.appendChild(hb);hero.parentNode.insertBefore(d,hero.nextSibling)}
+try{var z0=JSON.parse(localStorage.getItem('lektor-bincze'));if(z0&&z0.sp>=0&&z0.sp<SP.length)sp=z0.sp}catch(e){}
+function etyk(){$('lk-speed').textContent=String(SP[sp]).replace('.',',')+'×'}etyk();
+bp.addEventListener('click',function(){przelacz(cur)});
+$('lk-prev').addEventListener('click',function(){if(cur>0)graj(cur-1,0,true)});
+$('lk-next').addEventListener('click',function(){if(cur<lista.length-1)graj(cur+1,0,true)});
+$('lk-speed').addEventListener('click',function(){sp=(sp+1)%SP.length;a.playbackRate=SP[sp];etyk();zapisz()});
+$('lk-close').addEventListener('click',function(){a.pause();zapisz();box.hidden=true;document.body.classList.remove('lektor-on')});
+seek.addEventListener('input',function(){drag=true;if(a.duration)$('lk-cur').textContent=fmt(seek.value/1000*a.duration)});
+seek.addEventListener('change',function(){if(a.duration)a.currentTime=seek.value/1000*a.duration;drag=false});
+var ost=0;a.addEventListener('timeupdate',function(){if(!drag&&a.duration){seek.value=a.currentTime/a.duration*1000;$('lk-cur').textContent=fmt(a.currentTime)}if(Math.abs(a.currentTime-ost)>5){ost=a.currentTime;zapisz()}});
+a.addEventListener('loadedmetadata',function(){$('lk-dur').textContent=fmt(a.duration);a.playbackRate=SP[sp]});
+a.addEventListener('play',stan);a.addEventListener('pause',function(){stan();if(cur>=0)zapisz()});
+a.addEventListener('ended',function(){if(cur<lista.length-1)graj(cur+1,0,true);else{a.currentTime=0;zapisz()}});
+if('mediaSession' in navigator){try{navigator.mediaSession.setActionHandler('previoustrack',function(){if(cur>0)graj(cur-1,0,true)});navigator.mediaSession.setActionHandler('nexttrack',function(){if(cur<lista.length-1)graj(cur+1,0,true)})}catch(e){}}
+stan();
+})();
 </script>
 <script data-goatcounter="https://ziemiaczarne.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>

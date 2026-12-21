@@ -3,7 +3,7 @@
 Kronika miejscowości w gminie Czarne, powiat człuchowski. Wydanie trzecie z 20 grudnia 2026 roku.
 
 - [Kronika](index.html) zawiera sześć części, kalendarium, indeks osób i nazw, wskazówki do poszukiwań rodzinnych, mapy, czytelnię z 35 materiałami, niemieckie streszczenie i 143 źródła.
-- [Opowieść](opowiesc.html) ma prolog, 16 rozdziałów i epilog. Około 6800 słów tekstu głównego daje 31–34 minuty przy tempie 200–220 słów na minutę. Odsyłacze prowadzą do dokumentów w kronice.
+- [Opowieść](opowiesc.html) ma prolog, 16 rozdziałów i epilog. Około 6800 słów tekstu głównego daje 31–34 minuty przy tempie 200–220 słów na minutę. Odsyłacze prowadzą do dokumentów w kronice. Opowieści można też posłuchać: odtwarzacz na stronie czyta nagrania z katalogu `audio/` (18 plików, ok. 60 minut); po zmianie tekstu rozdziału jego nagranie trzeba wykonać ponownie.
 - [Kronika.md](Kronika.md) i [Zrodla.csv](Zrodla.csv) to kopie redakcyjne tworzone na podstawie strony głównej. CSV jest zapisany w UTF-8 z separatorem średnikowym.
 
 Strona jest statyczna. Do lokalnego czytania wystarczy otworzyć plik `index.html`. Połączenia z internetem wymagają zewnętrzne źródła i sąsiednie kroniki. Do testów w przeglądarce można uruchomić `python3 -m http.server 8000` z katalogu strony i otworzyć [podgląd lokalny](http://localhost:8000/).
