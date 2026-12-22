@@ -167,6 +167,8 @@ Kataster z lat 1772–1773 jest pierwszym źródłem, które wymienia mieszkańc
 
 W indeksie trzeba wybrać *Berenwalde*, a przy nim *Hammerstein* i *Schlochau*. Znajdujemy wtedy **38 pozycji**, między innymi Andreasa Benfke, Frantza Bruna i Petera Hassa. Przy dwóch Andreasach Drat dopisano „Sr.” i „Jr.”, co pozwala odróżnić starszego od młodszego. Imię zapisane jako „Michat” to najpewniej źle odczytany Michael albo Michel. [11](https://www.odessa3.org/collections/land/wprussia/)
 
+Ile osób mieszkało wtedy we wsi? Georg Dabinnus policzył je z odpisów tego samego katastru, razem z rodzinami i służbą. W Bińczu wyszło 185 osób na 25 włókach. Jako właściciela wpisał Franza von Somnitz, dawnego polskiego majora, najpewniej męża Franziski Albertine. Wieś miała jeden z dziewięciu ewangelickich kościołów, które kataster wymienia na Pomorzu Gdańskim poza miastami. Działała też ewangelicka szkoła. [229](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138)
+
 Najczęstsze nazwisko to Zimerman. Na osiem jego wystąpień cztery to identyczne wpisy „Zimerman, Michat”. Po cztery razy występują Brun i Raytz. Ile konkretnych osób oznaczają powtórzone wpisy, pokaże dopiero porównanie z rękopisem. Dwa wpisy wymagają osobnej uwagi. „Maskke” bez imienia to być może pastor Johann Maske. Chłopskich Brunów nie należy mylić z baronem von Brunn, który figuruje jako właściciel dopiero od 1781 roku. Zestawienie nazwisk znajdziesz w indeksie osobowym. [11](https://www.odessa3.org/collections/land/wprussia/) [9](https://kpbc.umk.pl/Content/236255/1693_Neustettin_programm_1909_001.pdf#page=18) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
 
 ### Co oznacza 38 u Goldbecka?
@@ -1088,6 +1090,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 | Rok | Liczba | Co policzono |
 |---|---|---|
+| 1772 | 185 | Bärenwalde, cała wieś z dworem. Policzone z odpisów katastru. [229](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) |
 | 1772–1773 | 38 | Gospodarze w katastrze, nie wszyscy mieszkańcy. [11](https://www.odessa3.org/collections/land/wprussia/) |
 | 1789 | 38 | Dymy, czyli domy z paleniskiem. [12](https://archive.org/details/10000859bsb/page/n159/mode/1up) |
 | 1818 | 154 | Główny majątek, 21 dymów. Przy hucie osobno 130 osób. Za atlasem. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) |
@@ -2089,6 +2092,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 228. [Königlich privilegirte Berlinische Zeitung, 1 IV 1848](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=17) · DE  
    Odezwa z powiatu człuchowskiego z 26 III 1848 r., podpisy właścicieli dóbr i mieszczan. — Odczyt ze skanu · XII 2026
+
+229. [Georg Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) · DE  
+   S. 128, poz. 460: „Bärenwalde”, właściciel „F. v. Somnitz”, 25 włók, 185 mieszkańców. S. 15 i 25–26: kościół, szkoła i właściciel. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
