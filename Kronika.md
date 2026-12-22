@@ -746,7 +746,7 @@ Dwa dzwony wymieniał już inwentarz ogłoszony w czasie II wojny światowej. Sa
 
 ### Ile osób mieszka we wsi?
 
-W opisie sołectwa widnieje 538 mieszkańców z datą 2008. Plan odnowy miejscowości, oparty na danych urzędu z końca tego samego roku, podaje 547: 270 kobiet i 277 mężczyzn, w tym 150 osób przed osiemnastym rokiem życia. Najmniej, 521 osób, wieś liczyła według planu w 2003 roku. Spis powszechny z 2021 roku wykazał 423 mieszkańców. Nowsze zestawienia gminy podają liczbę osób zameldowanych na stałe i czasowo. Między końcem 2021 a końcem 2025 roku liczba ta zmniejszyła się o 13. Cała gmina straciła od końca 2021 roku do września 2025 roku sześć procent mieszkańców. [4](https://czarne.pl/solectwo-bincze.html) [122](https://bip.czarne.pl/dokumenty/1609) [124](https://bdl.stat.gov.pl/bdl/start) [44](https://bip.czarne.pl/dokumenty/8533) [45](https://bip.czarne.pl/dokumenty/8768)
+W opisie sołectwa widnieje 538 mieszkańców z datą 2008. Plan odnowy miejscowości, oparty na danych urzędu z końca tego samego roku, podaje 547: 270 kobiet i 277 mężczyzn, w tym 150 osób przed osiemnastym rokiem życia. Najmniej, 521 osób, wieś liczyła według planu w 2003 roku. Spis powszechny z marca 2011 roku wykazał 486 mieszkańców [185](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx), a spis z 2021 roku 423. Nowsze zestawienia gminy podają liczbę osób zameldowanych na stałe i czasowo. Między końcem 2021 a końcem 2025 roku liczba ta zmniejszyła się o 13. Cała gmina straciła od końca 2021 roku do września 2025 roku sześć procent mieszkańców. [4](https://czarne.pl/solectwo-bincze.html) [122](https://bip.czarne.pl/dokumenty/1609) [124](https://bdl.stat.gov.pl/bdl/start) [44](https://bip.czarne.pl/dokumenty/8533) [45](https://bip.czarne.pl/dokumenty/8768)
 
 Plan z 2009 roku opisuje też ziemię. Obręb liczył 2019 hektarów, z czego 1216 zajmowały lasy, a 629 role. Dwanaście hektarów przypadało na tereny kolejowe. Było 57 gospodarstw, w tym 23 większe niż pięćdziesiąt hektarów. Przez obręb płyną dwa cieki, zapisane w planie jako rzeka Bińcze, długości 3,87 kilometra, i Szczyra. Jest też bezimienne jezioro o powierzchni około pięciu hektarów. Czy „rzeka Bińcze” to dawna Zahne albo Zierfließ ze starych map, plan nie mówi. [122](https://bip.czarne.pl/dokumenty/1609) [12](https://archive.org/details/10000859bsb/page/n159/mode/1up) [34](http://igrek.amzp.pl/details.php?id=7233)
 
@@ -1827,6 +1827,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 184. [Geschichte der Organisation der Landwehr in Pommern und Westpreußen im Jahre 1813](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up) · DE  
    Beiheft zum Militair-Wochenblatt, Berlin 1858. S. 87, 92, 105, 143 i 162–163, powiat chojnicki. — Odczyt ze skanu · XII 2026
+
+185. [Ludność w miejscowościach statystycznych, spis powszechny 2011](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) · PL  
+   Arkusz GUS, stan na 31 III 2011 r. Bińcze, symbol 0742486: 486 osób, w tym 249 mężczyzn i 237 kobiet. — Odczyt danych · XII 2026
 
 ## O opracowaniu
 
