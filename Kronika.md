@@ -85,6 +85,8 @@ Gmina pisze, że po reformacji szlachta i chłopi przyjęli naukę Lutra, a pier
 
 O następnym półwieczu druki prawie milczą. Atlas przytacza pierwszą wzmiankę o kościele z akt synodu w 1628 roku i wizytację z 1653 roku, według której świątynię mieli „innowiercy”. W 1654 roku pastorem został Johann Fabricius z Chojnic. W latach 1656–1660 pastor Schmidt z Bińcza odprawiał nabożeństwa w kaplicy zamkowej w Człuchowie. Nie zgadza się to z wykazem duchownych, w którym na te lata przypada Fabricius. Od 1660 roku aż do śmierci w 1697 roku urzędował tu Jacob Stephani z Białogardu, a po nim, do 1730 roku, Joachim Gottfried Hoffmann. Wszystkie te dane atlas bierze z dawnych wykazów duchownych, których sami nie czytaliśmy. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
+Ernst Bahr, który w 1938 roku odtwarzał granice dekanatów, miał z Bińczem kłopot. Wśród kościołów przydzielonych w 1617 roku do Czarnego Bärenwalde nie ma. W wizytacji z 1653 roku kościół stoi tylko na liście świątyń protestanckich. Bahr uznał więc, że dekanatu nie da się ustalić. W rejestrze podatkowym z 1682 roku znalazł Bärenwalde wśród wsi szlacheckich. [175](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+
 Z XVII wieku pochodziły dwa dzwony z brązu, opisane jeszcze w niemieckim inwentarzu ogłoszonym w 1942 roku. Starszy odlał Jochim Carstede w 1610 roku. Zostawił na nim dolnoniemieckie słowa *Godt der Here schop mi*, „Bóg, Pan, stworzył mnie”. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
 Młodszy odlał Franz Dubois w 1643 roku. Łaciński napis to wers psalmu: *Laudate Dominum in cimbalis bene sonantibus*, chwalcie Pana na cymbałach dźwięcznych. Obok znalazły się trzy nazwiska: Adam Wedelstede, Michael Becker i Andreas Wentzke. Opis dzwonu nie wyjaśnia, jaką rolę odegrał każdy z nich. O tym, co wiadomo o dzwonach po 1945 roku, piszemy w ostatnim rozdziale. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
@@ -767,6 +769,10 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1610 i 1643** — Carstede i Dubois odlewają dzwony opisane w inwentarzu z 1942 roku. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
 **VI 1612** — Zasadzka chłopów na zaciężnych nad Kamionką, według gminnej historii. [4](https://czarne.pl/solectwo-bincze.html)
+
+**1653** — Wizytacja wymienia kościół w Bińczu tylko na liście świątyń protestanckich. [175](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+
+**1682** — Bärenwalde wśród wsi szlacheckich w rejestrze podatkowym. [175](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
 **31 V 1735** — W kościele zostaje pochowany Franciszek Teodor Wejher. [4](https://czarne.pl/solectwo-bincze.html)
 
@@ -1755,6 +1761,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 174. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1857](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up) · DE  
    S. 22–23, wykaz ze stycznia 1857 roku: ewangeliccy nauczyciele, którzy mogą przygotowywać kandydatów do seminarium. Nr 16: „Neumann in Bärenwalde, Kirchspiels Schlochau”. — Odczyt ze skanu · XII 2026
+
+175. [Ernst Bahr, Die Verwaltungsgebiete Königlich-Preußens, s. 101 i 157–158](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) · DE  
+   „Zeitschrift des Westpreußischen Geschichtsvereins”, z. 74, 1938. S. 157: kościół w Bärenwalde tylko na liście świątyń protestanckich z 1653 roku. S. 101: Bärenwalde wśród wsi szlacheckich w rejestrze z 1682 roku. Samych rejestrów i wizytacji nie oglądaliśmy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
