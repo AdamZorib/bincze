@@ -337,9 +337,9 @@ Niecałe dwa tygodnie po tej wiadomości zapaliło się znowu. 23 maja 1900 roku
 
 Z tych lat jest też wiadomość o śmierci na drodze. 18 stycznia 1893 roku na szosie między Barkowem a Bińczem zginął robotnik Nitz ze Strzeczony. Zsiadał z wozu, gdy w plecy uderzył go dyszel wozu jadącego za nim. Według gazety zmarł na miejscu. [164](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77411268/page/n0/mode/1up)
 
-W maju 1889 roku w jeziorze koło Schönwerder, dziś Skowarnek, znaleziono ciało robotnika Bösego z Krzemieniewa. Zimą pracował w lesie należącym do Bärenwalde i nagle zniknął. Gazeta podejrzewała zbrodnię. Wyniku śledztwa nie znamy. [166](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72208823/page/n1/mode/1up)
+W maju 1889 roku w jeziorze koło Schönwerder, dziś Skowarnek, znaleziono ciało robotnika Bösego z Krzemieniewa. Zimą pracował w lesie bärenwaldzkim i nagle zniknął. Gazeta podejrzewała zbrodnię. Wyniku śledztwa nie znamy. [166](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72208823/page/n1/mode/1up)
 
-W Bińczu była już wtedy sikawka strażacka. 19 lutego 1896 roku wieczorem paliła się wielka stodoła w Biskupnicy. Na pomoc przyjechały sikawki z Chrząstowa i z Bińcza. Czy we wsi działała straż, gazeta nie mówi. [167](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up)
+Najpóźniej w 1896 roku Bińcze miało sikawkę strażacką. 19 lutego 1896 roku wieczorem paliła się wielka stodoła w Biskupnicy. Na pomoc przyjechały sikawki z Chrząstowa i z Bińcza. Czy we wsi działała straż, gazeta nie mówi. [167](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up)
 
 ![Wiadomość dopisywana w trakcie pożaru](assets/pozar.webp)
 
