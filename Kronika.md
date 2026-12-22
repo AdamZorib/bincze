@@ -200,6 +200,8 @@ Rok później zagadkę rozwiązał von Hagenow z Loitz. Jego zdaniem znaki są 
 
 Powiat człuchowski, *Kreis Schlochau*, powstał 1 kwietnia 1818 roku. Od tej daty akt Bińcza trzeba szukać pod Człuchowem, a nie pod Chojnicami. Miejscowa wspólnota luterańska miała własną historię podziałów. Według atlasu w 1816 roku była samodzielną parafią z filiami w Stołcznie i Klausfelde, czyli Jaromierzu. W 1826 roku połączono ją z Człuchowem i odtąd oba kościoły obsługiwał pastor Otto Gustav Wilde. [13](https://www.his-data.de/objekt/1/2/8/5/schlochau%2Ckrs%2Crahmen.htm) [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
+Dla tych trzech kościołów, w Bärenwalde, Stolzenfelde i Clausfelde, rejencja w Kwidzynie wydała 26 lipca 1821 roku dekret parafialny. Ukazał się w dzienniku urzędowym nr 33, na stronie 292. Znamy go na razie ze skorowidza. Taki dekret powinien wymieniać miejscowości należące do kościołów. [173](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n43/mode/1up)
+
 W połowie stulecia przyszła następna zmiana, a jej data jest sporna. Harnoch pisze, że Bińcze było filią Człuchowa w latach 1826–1852, a od 1852 roku należało do Olszanowa. Przy haśle Człuchów ten sam autor ma rok 1853. Serwis z wykazem ksiąg metrykalnych podaje lata 1830–1853. Atlas przytacza królewiecką gazetę z maja 1853 roku: w dzień Wniebowstąpienia ordynowano Gustava Adolpha Schepkego na administratora gminy filialnej Bärenwalde, należącej jeszcze do Człuchowa. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [47](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=600) [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
 Gdańska gazeta z sierpnia 1853 roku tłumaczy, skąd wziął się ten etat. Ustanowienie administratora parafii w Bärenwalde opłacono z powszechnej kolekty kościelnej za 1852 rok. W grudniu ta sama gazeta doniosła, że z dobrowolnych datków gminy odmalowano obraz ołtarzowy, a ołtarz ze stopniami obito czerwonym suknem. Poszczególni parafianie podarowali dwa żeliwne lichtarze z białymi świecami, czarne nakrycia ołtarza i ambony ze srebrnymi frędzlami oraz żeliwny krucyfiks ze złoconą figurą Chrystusa. Harnoch, który kilkadziesiąt lat później pisał o „żałosnym ubóstwie” tutejszych budynków kościelnych, tych darów nie odnotował. [61](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67600205) [62](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67600355) [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
@@ -773,6 +775,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1789** — Topografia Goldbecka: dobra z folwarkiem, młynem wodnym, kościołem parafialnym i 38 dymami. [12](https://archive.org/details/10000859bsb/page/n159/mode/1up)
 
 **1818** — Powstaje powiat człuchowski. Przy hucie szkła mieszka 130 osób. [13](https://www.his-data.de/objekt/1/2/8/5/schlochau%2Ckrs%2Crahmen.htm) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
+
+**26 VII 1821** — Dekret parafialny dla Bińcza, Stołczna i Klausfelde. [173](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n43/mode/1up)
 
 **lato 1826** — W grobie przy folwarku Bergen von Brunn znajduje urny i kamień ze znakami. [144](https://archive.org/details/jahresberichtvo00kunsgoog/page/n345/mode/1up)
 
@@ -1737,6 +1741,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 172. [Szczeciński Dziennik Wojewódzki, nr 11 z 5 VI 1950 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up) · PL  
    Ogłoszenie o zmianie nazw miejscowości. Trzy kolumny: nazwa dotychczasowa, nowa i niemiecka. — Odczyt ze skanu · XII 2026
+
+173. [J. E. Laube, Haupt-Register zum Amts-Blatt für den Regierungs-Bezirk Marienwerder, 1811–1836](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n43/mode/1up) · DE  
+   Chojnice 1838, s. 32, hasło „Einpfarrungs-Decret”. Samego dekretu nie widzieliśmy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
