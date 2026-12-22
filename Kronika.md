@@ -553,6 +553,8 @@ W 1930 roku, według gminnej kroniki, majątek w Bińczu rozparcelowano i powsta
 
 Skutki widać na mapie z lat 1934–1935. Przy drogach wychodzących ze wsi na północny wschód i południowy zachód oraz na jej południowym krańcu stoją rzędy jednakowych zagród. Tak zwykle wyglądają na mapach gospodarstwa osadnicze. W Szczecinie zachowały się opisy dwóch tomów akt dotyczących gospodarstw rentowych, z lat 1927–1937 oraz 1937–1942. Mogą pomóc w ustaleniu, komu przypadły poszczególne działki. [34](http://igrek.amzp.pl/details.php?id=7233) [32](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=12&_Seria_delta=60&_Seria_id_serii=382736&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
+O podziale mówiono też w Reichstagu. 25 czerwca 1930 roku komunistyczny poseł Putz nazwał Bińcze i Domisław „wzorcowymi osiedlami” założonymi latem 1929 roku. Osadnicy wprowadzali się od sierpnia do października. W maju 1930 roku mieli mu powiedzieć, że najchętniej zapytaliby kogoś, ile im zapłaci, żeby mogli wrócić do domu. Obiecano im ziemię pod koniczynę i dwukośne łąki, a zastali, według posła, lotny piasek i pokrzywy. Putz atakował rządową politykę osadniczą i nie rozdzielał, co widział w której wsi. Rok założenia, 1929, jest o rok wcześniejszy niż w gminnej kronice. [221](https://www.digitale-sammlungen.de/de/view/bsb00000112?page=575)
+
 Dwa ogłoszenia z tygodnika „Ostland” pokazują wieś w chwili podziału. 8 grudnia 1929 roku założono w Baerenwalde koło Deutscher Ostbund, organizacji Niemców z ziem utraconych po 1918 roku. Wstąpiło trzynaście osób, a przewodniczącym został zarządca gorzelni. Gorzelnia zatem jeszcze pracowała. We wrześniu 1930 roku wystawiono na sprzedaż działkę młyńską: dwa domki, stajnię, młyn elektryczny ze stacją transformatorową, dwie i pół morgi roli i pół morgi łąki, za 18 000 marek. W 1789 roku Goldbeck zanotował tu młyn wodny. Nie wiadomo, czy oba opisy dotyczą tego samego budynku. [101](https://archive.org/details/dlibra.bibliotekaelblaska.pl.03.11288304) [102](https://archive.org/details/dlibra.bibliotekaelblaska.pl.38.13753026) [12](https://archive.org/details/10000859bsb/page/n159/mode/1up)
 
 Co powstało w miejsce jednego gospodarstwa dworskiego, pokazuje księga adresowa z 1939 roku. W wykazie spółdzielni powiatu pięć ma siedzibę w Bärenwalde: zaopatrzenia i zbytu, gorzelnicza, elektryczna, wodociągowa oraz płatkarnia ziemniaczana dla całego powiatu. Gorzelnię i wodociąg, które kiedyś należały do dworu, prowadzili teraz wspólnie gospodarze. [110](https://archive.org/details/PommerschesAdressbuecher)
@@ -2029,6 +2031,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 220. [Ilustrowany Kurier Polski z 18 IV 1948 r.](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-087718_253791/page/n4/mode/1up) · PL  
    Ogłoszenie Państwowych Nieruchomości Ziemskich w Koszalinie o remoncie gorzelń: „Biskupnica, powiat Człuchów, zespół Binicz”. Powtórzone 21 IV. — Odczyt ze skanu · XII 2026
+
+221. [Verhandlungen des Reichstages. Stenographische Berichte, t. 428](https://www.digitale-sammlungen.de/de/view/bsb00000112?page=575) · DE  
+   S. 5789, 183. posiedzenie, 25 VI 1930. Mowa posła Putza o osiedlach „Bärenwalde und Domslaff”. Głos przeciwnika rządu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
