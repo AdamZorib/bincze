@@ -756,6 +756,10 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1405** — Najstarszy zapis nazwy Berewalt. [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
+**1437** — Wieś zapisana jako Barenwald. [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
+
+**1511–1512** — Wieś zapisana jako Berwolth. [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
+
 **1566** — Johann Elard zostaje pomocnikiem pastora w Człuchowie i Bińczu. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
 **1570** — Rejestr poborowy wymienia trzech Winterów, panią „Darringsche” i Michała „Mrawskiego”. [162](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=240)
