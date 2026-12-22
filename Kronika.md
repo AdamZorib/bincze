@@ -186,6 +186,8 @@ Wojciech Siwiak opisał osiemnaście odcisków pieczęci. Dwanaście przypisał 
 
 Druki pozwalają zawęzić daty. Goldbeck w 1789 roku huty nie zna. Atlas dziedzictwa ewangelickiego podaje za urzędowym wykazem miejscowości, że w 1818 roku przy hucie mieszkało 130 osób, a w głównym majątku 154, w 21 dymach. Po jednym dymie miały młyn, tartak, leśniczówka i smolarnia. Ten sam wykaz, wydrukowany w 1821 roku, obejrzeliśmy na skanie. Obie duże liczby się zgadzają. Przy młynie mieszkały cztery osoby, w leśniczówce trzy, przy tartaku i smolarni po dwie. Leksykon Huhna z 1848 roku liczy 197 osób w dobrach i 189 przy „fabryce szkła”. Podręcznik adresowy z 1858 roku ma 158 osób w dobrach rycerskich i 198 przy fabryce szkła z folwarkiem. Osobno wymienia smolarnię i podleśnictwo. Księga adresowa z 1885 roku huty już nie zna. Przy Bińczu notuje za to cegielnię. [146](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n61/mode/1up) [12](https://archive.org/details/10000859bsb/page/n159/mode/1up) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [56](https://archive.org/details/bub_gb_EKvC8C-s3LAC) [55](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n343/mode/1up) [58](https://archive.org/details/17524144128888bsb-11654085)
 
+Opis państwa pruskiego z około 1836 roku zalicza Bärenwalde do ciekawszych wsi powiatu człuchowskiego. Podaje 60 domów, 450 mieszkańców, fabrykę szkła, dwa tartaki i smolarnię. Liczby są zaokrąglone i najpewniej obejmują razem dobra i hutę. Odległość od Człuchowa, jedną milę, podano za małą. [200](https://www.digitale-sammlungen.de/de/view/bsb10014209?page=567)
+
 ![Dobra, fabryka szkła, smolarnia i podleśnictwo](assets/adresy1858.webp)
 
 Statistisch-Topographisches Adress-Handbuch von Westpreussen, 1858. Cztery wiersze Bärenwalde. W pierwszym właściciel v. Zitzewitz i 158 mieszkańców, w drugim fabryka szkła z folwarkiem i 198 mieszkańców. [55](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n343/mode/1up)
@@ -260,6 +262,8 @@ Po Johannie Joachimie von Brunn, właścicielu od 1781 roku, dobra pozostały w 
 
 Kto był właścicielem między nimi? Imiona podaje wezwanie sądowe z 1836 roku. 27 grudnia 1804 roku Johann Theodor Leopold von Brunn wystawił żonie Reginie z domu Lesse zapis dłużny na 10 000 talarów. W styczniu 1805 roku dług wpisano do księgi hipotecznej Bärenwalde. Dokument potem zaginął i sąd szukał jego posiadacza. W 1836 roku Regina była już wdową. Johann Theodor Leopold był najpewniej synem Johanna Joachima, ojcem Pauline i tym von Brunnem, który w 1826 roku znalazł kamień ze znakami. Pokrewieństwa wezwanie jednak nie podaje. [190](https://archive.org/details/bub_gb_vKwDAAAAcAAJ/page/n573/mode/1up)
 
+W grudniu 1815 roku pan von Brunn z Bińcza był opiekunem nieletnich dzieci zmarłego kapitana von Brunna. Należały do nich dobra Röstenberg i Silberberg koło Neuwedell w Nowej Marchii. Sędzia ogłosił ich dzierżawę na sześć lat. Warunki można było przejrzeć u niego albo u opiekuna w Bärenwalde. Kapitan był najpewniej krewnym właściciela Bińcza. Imion ani stopnia pokrewieństwa ogłoszenie nie podaje. [199](https://www.digitale-sammlungen.de/de/view/bsb10001610?page=693)
+
 Około 1816 roku „Th. v. Brunn, auf Bärenwalde” zamówił w Halle książkę o uczestnikach wojen z lat 1813–1815. Skrót pasuje do drugiego imienia Theodor. To najpewniej ten sam właściciel, nadal na swoich dobrach. [194](https://www.digitale-sammlungen.de/de/view/bsb10409618?page=568)
 
 W 1823 roku w dobrach wybuchł pożar. Spłonęły stodoła i dwa budynki dla zwierząt. Właściciel von Brunn dostał z ubezpieczenia 1700 talarów. [191](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n68/mode/1up)
@@ -267,6 +271,8 @@ W 1823 roku w dobrach wybuchł pożar. Spłonęły stodoła i dwa budynki dla
 Dwór najpewniej chciał ulepszyć łąki. W 1838 roku dobra Bärenwalde koło Hammersteinu były związane ze spółką akcyjną do melioracji łąk, z zarządem w Słupsku. Akcja kosztowała 15 talarów. Wiosną inspektor Hennig miał objechać grunty członków i ustalić na miejscu, gdzie odwadniać, a gdzie nawadniać. Bińcze zapisano jako ostatni przystanek. Nazwiska właściciela ogłoszenie nie podaje. Czy prace przeprowadzono, nie wiemy. [192](https://www.digitale-sammlungen.de/de/view/bsb10795748?page=209)
 
 W 1848 roku von Zitzewitz z Bärenwalde podpisał z trzema sąsiadami protest przeciw trasie wielkiej Kolei Wschodniej. Rząd chciał poprowadzić ją doliną Noteci na Bydgoszcz. Właściciele żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe, a roboty wstrzymano. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. [178](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
+
+Wiosną tego samego roku von Zitzewitz dał pięć talarów dla żołnierzy ciężko rannych w Berlinie 18 i 19 marca, w walkach z powstańcami. Pieniądze zebrał von Rohr z dóbr Crummensee. To najpewniej sąsiad z Krzemieniewa, który podpisał ten sam protest. [201](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=998) [178](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
 
 W sierpniu 1851 roku właściciela dóbr von Zitzewitza z Bärenwalde zatwierdzono jako dyrektora specjalnego towarzystwa ubezpieczeń w Schwedt. Ubezpieczało ono od gradu i od pożaru ruchomości. [195](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=285)
 
@@ -583,6 +589,16 @@ Relacja na stronie gminy powtarza ten opis z tymi samymi numerami pułków i tą
 
 Po wojnie miejscowość znalazła się w granicach Polski. Dla niemieckich mieszkańców był to czas ucieczek i wysiedleń, dla przybywających tu polskich rodzin czas szukania domu i gospodarstwa. Jedną z dróg do odtworzenia tych losów są akta powiatowego oddziału Państwowego Urzędu Repatriacyjnego w Człuchowie. Opis zespołu pozwala wskazać materiały dla powiatu. Nie wystarcza do przypisania konkretnej rodzinie daty przyjazdu ani miejsca pochodzenia. [36](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
 
+### Maj 1947 roku na stacji
+
+Wiosną 1947 roku wojsko wysiedlało ludność ukraińską i łemkowską z południowo-wschodniej Polski. Była to akcja „Wisła”. Do powiatu człuchowskiego skierowano w maju dziewiętnaście transportów, a w nich 5904 osoby. Siedemnaście przyjechało do 18 maja. Stacją rozdzielczą był Szczecinek. [202](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf)
+
+Część pociągów kończyła bieg w Bińczu. W dostępnym nam urywku wykazu transportów stacja „Bincze” stoi przy co najmniej sześciu składach. Wyruszyły między 10 a 13 maja, między innymi z Zagórza, Olszanicy i Załuża. Urywek znamy tylko z tekstu rozpoznanego maszynowo. [203](https://archive.org/details/akcjawisadokumen0000misi)
+
+Etnolog Tomasz Kosiek rozmawiał po latach z siedmioma osobami wysiedlonymi w tej akcji. Pociągi niektórych z nich zatrzymały się w Szczecinku, Koczale i Bińczu. Część rodzin od razu kierowano do wsi. Inne czekały kilka dni w prowizorycznych obozowiskach przy stacji. Autor nie mówi, przy której z tych stacji ktoś czekał. Historyk Roman Drozd pisze, że w powiecie zdarzało się czekać na stacji osiem dni i dłużej. [204](https://journals.ur.edu.pl/jhss/article/download/143/130/258) [202](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf)
+
+Czy ktoś z tych pociągów zamieszkał w Bińczu? W tabeli z 14 września 1947 roku wsi nie ma. Pominięto w niej miejscowości, w których nie osiedlono rodzin z tej akcji. O późniejszych przeprowadzkach tabela nie mówi. [202](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf)
+
 ### Barwice czy Bińcze?
 
 Gmina podaje, że w pierwszym okresie używano przejściowej nazwy Barwice, a od 1946 roku Bińcze. W dziennikach urzędowych Barwic przy Bińczu nie ma. Jedyny znany nam druk to informator przemysłowy z 1948 roku, w którym gorzelnia rolnicza ma adres „Barwice Bincze, tel. 1, p. Henryków, pow. Człuchów”. Henryków to zapewne przejściowa nazwa Uniechowa, po niemiecku Heinrichswalde. Barwice są urzędową nazwą miasta Bärwalde w powiecie szczecineckim. Dwa niemieckie Bärwalde i Bärenwalde łatwo było pomylić. [4](https://czarne.pl/solectwo-bincze.html) [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS017020_1948_001) [113](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf)
@@ -615,11 +631,17 @@ W styczniu 1947 roku na liście przedsiębiorstw przechodzących na własność 
 
 Dwa pobliskie majątki dostały wtedy nowe nazwy. Nowa Góra, dawniej Neubergen, została urzędowo Przygórzem, a Dziesięcinów, dawniej Zehnruthen, Wygonkami. Szczeciński dziennik ogłosił tę zmianę w czerwcu 1950 roku. [172](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
 
+W kwietniu 1952 roku gazety drukowały długie listy zakładów, które przysłały Bolesławowi Bierutowi życzenia i zobowiązania na sześćdziesiąte urodziny. Są wśród nich PGR Bińcze i stacja kolejowa w Bińczu. Co zobowiązały się zrobić, lista nie podaje. [205](https://archive.org/details/bc.wbp.lodz.pl.GlosRobotniczy1952nr089_z_111111/page/n1/mode/1up)
+
 Powiat człuchowski zmieniał w tych latach województwa. Od lipca 1945 roku należał do pomorskiego ze stolicą w Bydgoszczy, od maja 1946 roku do szczecińskiego, od czerwca 1950 roku do koszalińskiego. W marcu 1949 roku rada powiatowa prosiła o powrót do Bydgoszczy. Wniosku nie uwzględniono. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
 
 W 1948 roku Bińcze było jedną z ośmiu gromad gminy Cierznie, obok Cierzni, Domisławia, Krzemieniewa, Prusinowa, Rozwor, Sokola i Sierpowa. Jesienią 1954 roku gminy zastąpiono mniejszymi gromadami. W powiecie utworzono ich dwadzieścia dwie. Gromada Bińcze objęła Bińcze, Biernatkę i Olszanowo. Pięć lat później każda z tych wsi trafiła gdzie indziej. Uchwałami z 30 września 1959 roku Biernatkę włączono do Wyczech, Olszanowo do Rzeczenicy, a samo Bińcze do Barkowa. Uchwały weszły w życie 31 grudnia 1959 roku. Opracowanie historyka podaje 1 stycznia 1960 roku. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2) [60](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [116](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
 
 W tych samych latach wieś przeszła próbę kolektywizacji. Rolniczy zespół spółdzielczy imienia Zjednoczenia w Bińczu figuruje w marcu 1957 roku na liście spółdzielni postawionych w stan likwidacji. Gorzelnia pozostała państwowa. W 1948 roku informator oznaczył ją skrótem P. P., a w 1961 roku dziennik urzędowy nazwał ją Gorzelnią PGR Bińcze. [115](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106109912) [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS017020_1948_001) [118](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153)
+
+Spis telefonów na 1954 rok wymienia w centrali Bińcze dziewięć numerów. Państwowe Gospodarstwo Rolne miało cztery: w kancelarii, gorzelni, tartaku i majątku Stara Huta, czyli w dzisiejszej Biernatce. Pozostałe należały do gminnej kasy spółdzielczej, gminnej spółdzielni „Samopomoc Chłopska”, dworca, zespołu spółdzielczego „Zjednoczenie” i sołtysa. Centrala działała od ósmej do piętnastej. Szkoły ani domu zakonnego w spisie nie ma. To znaczy tylko tyle, że nie zapisano przy nich telefonu. [207](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n28/mode/1up) [50](https://adamzorib.github.io/biernatka/)
+
+Jesienią 1954 roku nowej gromadzkiej radzie w Bińczu wyznaczono dziewięciu członków. Tyle samo miały Cierznie, a Przechlewo dwudziestu dwóch. [206](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109765/page/n1/mode/1up) W tym samym czasie przewóz ładunków wagonowych między Szczecinkiem a Bińczem przejęła od kolei Państwowa Komunikacja Samochodowa. Koleją miały nadal jeździć między innymi przesyłki zbyt długie lub zbyt ciężkie na samochód. [208](https://archive.org/details/pbc.gda.pl.Nr_021_114010/page/n2/mode/1up)
 
 W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać usługi dla całej okolicy. Bińcze znalazło się na tej liście przy Barkowie, razem z Chrząstowem i Uniechowem. Przewidywano w nich między innymi ośmioklasową szkołę, przedszkole, ośrodek zdrowia, pocztę i wodociąg. Co z tego planu wykonano w Bińczu, uchwała nie mówi. [179](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
@@ -948,7 +970,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **15 III 1947** — Rozporządzenie ustala urzędową nazwę Bińcze. [37](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=1)
 
+**V 1947** — Na stacji kończą bieg transporty akcji „Wisła”. [203](https://archive.org/details/akcjawisadokumen0000misi) [204](https://journals.ur.edu.pl/jhss/article/download/143/130/258)
+
 **5 VIII 1948** — Gromada Bincze w gminie Cierznie, z majątkami Nowa Góra i Dziesięcinów. [113](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf)
+
+**1954** — Dziewięć numerów w centrali telefonicznej Bińcze. [207](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n28/mode/1up)
 
 **1954–1959** — Bińcze jest siedzibą gromady z Biernatką i Olszanowem. [60](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [116](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
 
@@ -1013,6 +1039,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1772–1773 | 38 | Gospodarze w katastrze, nie wszyscy mieszkańcy. [11](https://www.odessa3.org/collections/land/wprussia/) |
 | 1789 | 38 | Dymy, czyli domy z paleniskiem. [12](https://archive.org/details/10000859bsb/page/n159/mode/1up) |
 | 1818 | 154 | Główny majątek, 21 dymów. Przy hucie osobno 130 osób. Za atlasem. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) |
+| ok. 1836 | 450 | 60 domów, najpewniej razem z hutą. Liczby zaokrąglone, rok wydania. [200](https://www.digitale-sammlungen.de/de/view/bsb10014209?page=567) |
 | 1848 | 197 | Dobra główne, 22 domy. Przy fabryce szkła osobno 189. Rok wydania leksykonu. [56](https://archive.org/details/bub_gb_EKvC8C-s3LAC) |
 | 1858 | 158 | Dobra rycerskie. Przy fabryce szkła z folwarkiem osobno 198. [55](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n343/mode/1up) |
 | 1868 | 169 | Dobra rycerskie. Z hutą i dwoma folwarkami 376. Rok wydania. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) |
@@ -1025,8 +1052,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1925 | 422 | Obszar dworski z czterema dodatkowymi miejscami. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) |
 | 1933 | 462 | Gmina, zestawienie Rademachera. [31](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 449 | Gmina, zestawienie Rademachera. [31](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 2003 | 521 | Najniższy stan według planu odnowy miejscowości. [122](https://bip.czarne.pl/dokumenty/1609) |
+| 1998 | 571 | Bank Danych Lokalnych GUS. [209](https://bdl.stat.gov.pl/bdl/start) |
+| 2002 | 501 | Narodowy Spis Powszechny. [209](https://bdl.stat.gov.pl/bdl/start) |
+| 2003 | 521 | Najniższy stan według planu odnowy miejscowości. Spis z 2002 roku ma mniej. [122](https://bip.czarne.pl/dokumenty/1609) |
 | 2008 | 538 lub 547 | Opis sołectwa podaje 538, plan odnowy miejscowości 547. [4](https://czarne.pl/solectwo-bincze.html) [122](https://bip.czarne.pl/dokumenty/1609) |
+| 2011 | 486 | Narodowy Spis Powszechny. [209](https://bdl.stat.gov.pl/bdl/start) |
 | 2021, spis | 423 | Narodowy Spis Powszechny. [124](https://bdl.stat.gov.pl/bdl/start) |
 | 2021 | 422 | Meldunki stałe i czasowe, koniec roku. [44](https://bip.czarne.pl/dokumenty/8533) |
 | 2025 | 409 | Stan na 31 grudnia według raportu o stanie gminy. [45](https://bip.czarne.pl/dokumenty/8768) |
@@ -1230,7 +1260,7 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Pomóc
 
 16. Akt kupna dworu przez Misjonarzy Świętej Rodziny. Źródła podają 1930 albo 1938 rok. [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze) [4](https://czarne.pl/solectwo-bincze.html) [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
 
-17. Wyładunek transportów akcji „Wisła” na stacji Bińcze w maju 1947 roku. Znamy tylko urywki wydawnictwa źródłowego z 1993 roku. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
+17. Wyładunek transportów akcji „Wisła” na stacji Bińcze w maju 1947 roku. Znamy tylko urywek wykazu z wydawnictwa źródłowego z 1993 roku. Pełna tabela pokaże wszystkie składy, liczbę osób i dni przyjazdu. [203](https://archive.org/details/akcjawisadokumen0000misi)
 
 18. Kronika szkolna i fotografie z lat 1985–2020. Kiedy wykonano pierwsze zdjęcie po remoncie w 2001 roku? Które sale zajmowały klasy łączone? Pomóc może porównanie rodzinnych odbitek z prasową fotografią zerówki i pierwszej klasy. [131](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8) [139](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2) [141](https://bip.czarne.pl/dokumenty/6023)
 
@@ -1304,7 +1334,7 @@ Die Volkszählung vom 16. Juni 1925 ergab für den Gutsbezirk Bärenwalde 422 Ei
 
 Für die Familienforschung sind die evangelische Gemeinde Elsenau, zwischen etwa 1826 und 1853 Schlochau, die katholische Pfarrei Heinrichswalde und das Standesamt Loosen wichtig, um 1905 bis 1912 auch Gotzkau. Ein evangelisches Kirchenbuch für Bärenwalde aus den Jahren 1902–1926 liegt im Diözesanarchiv in Koszalin unter der Signatur 1. Die älteren Bücher gelten als verloren. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [47](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=600) [49](https://czasopisma.kul.pl/index.php/abmk/article/view/18379) [48](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [28](https://www.meyersgaz.org/place/10108074)
 
-Nach dem Zweiten Weltkrieg kam der Ort zu Polen. 1946 wurde die ehemalige evangelische Kirche für den katholischen Gottesdienst geweiht. Von 1958 bis 1961 unterhielten die Missionare von der Heiligen Familie im früheren Gutshaus ein Kleines Seminar für Erwachsene, das die Behörden im August 1961 schließen ließen. Das Gutshaus brannte nach einem Katalog der Herrenhäuser 1973 ab und wurde 1981 abgetragen. Die Pfarrgemeinde zur Heiligen Familie besteht seit 1974. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436) [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze)
+Nach dem Zweiten Weltkrieg kam der Ort zu Polen. 1946 wurde die ehemalige evangelische Kirche für den katholischen Gottesdienst geweiht. Im Mai 1947 endeten am Bahnhof Transporte der Zwangsumsiedlung „Akcja Wisła“ mit ukrainischen Familien aus Südostpolen. [203](https://archive.org/details/akcjawisadokumen0000misi) [204](https://journals.ur.edu.pl/jhss/article/download/143/130/258) Von 1958 bis 1961 unterhielten die Missionare von der Heiligen Familie im früheren Gutshaus ein Kleines Seminar für Erwachsene, das die Behörden im August 1961 schließen ließen. Das Gutshaus brannte nach einem Katalog der Herrenhäuser 1973 ab und wurde 1981 abgetragen. Die Pfarrgemeinde zur Heiligen Familie besteht seit 1974. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436) [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze)
 
 1826 fand der Gutsbesitzer von Brunn beim Vorwerk Bergen ein Steinkistengrab mit zwei Urnen und einem Feuerstein mit zehn „Charakteren”. Die Stettiner Gesellschaft bildete ihn 1828 ab. Von Hagenow erklärte die Zeichen als Spuren versteinerter Korallen. [144](https://archive.org/details/jahresberichtvo00kunsgoog/page/n345/mode/1up) [145](https://archive.org/details/jahresberichtvo00kunsgoog/page/n492/mode/1up) Zwischen 1924 und 1928 warb E. Behling in Bärenwalde in der Molkerei-Zeitung um Personal, 1928 und 1929 suchte die Gutsverwaltung Gehilfen für ihre Molkerei. Ob es derselbe Betrieb war, ist offen. [148](https://archive.org/details/molkereizeitung381unse/page/n184/mode/1up) [152](https://archive.org/details/molkereizeitung421unse/page/n626/mode/1up) [153](https://archive.org/details/molkereizeitung422unse/page/n173/mode/1up) [154](https://archive.org/details/molkereizeitung431unse/page/n515/mode/1up)
 
@@ -1911,6 +1941,39 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 198. [Metryka Koronna, Sigillata 29, lata 1757–1763](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0344.htm) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. Franciszek Weyher jako starosta hamersztyński: s. 21, 21 III 1757, s. 108, 28 X 1758, i s. 344, 29 XI 1762. — Odczyt ze skanu · XII 2026
+
+199. [Amts-Blatt der Königlichen Regierung von Pommern, 1815, ogłoszenia](https://www.digitale-sammlungen.de/de/view/bsb10001610?page=693) · DE  
+   S. 5 dodatku (obraz 693). Dzierżawa dóbr Röstenberg i Silberberg, Arnswalde, 1 XII 1815. Opiekun: „Herrn von Brunn zu Bärenwalde bey Peterswalde in Westpreußen”. To samo ogłoszenie w „Berlinische Nachrichten”, 1815, obraz 1137 (bsb10486248). — Odczyt ze skanu · XII 2026
+
+200. [L. von Zedlitz-Neukirch (red.), Der preußische Staat in allen seinen Beziehungen, t. 2](https://www.digitale-sammlungen.de/de/view/bsb10014209?page=567) · DE  
+   Berlin 1836 (rok według katalogu), s. 501 (obraz 567). „Merkwürdige Dörfer” powiatu człuchowskiego: Bärenwalde, 60 domów, 450 mieszkańców, fabryka szkła, dwa tartaki i smolarnia. — Odczyt ze skanu · XII 2026
+
+201. [Königlich privilegirte Berlinische Zeitung, maj 1848](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=998) · DE  
+   Obraz 998. Wykaz darów dla żołnierzy rannych 18 i 19 marca, Berlin, 18 V 1848, poz. 112: „von Zitzewitz auf Baerenwalde in Westpreußen 5 thlr.” — Odczyt ze skanu · XII 2026
+
+202. [Roman Drozd, Osadnictwo ludności ukraińskiej na ziemi człuchowskiej w ramach akcji „Wisła”](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf) · PL  
+   Słupskie Studia Historyczne 5, 1997, s. 227–238. Transporty na s. 228–229, zakwaterowanie na s. 231. Tab. 1 na s. 236–238, stan z 14 IX 1947; pominięto w niej miejscowości nieobjęte tym osadnictwem. — Sprawdzono ze źródłem · XII 2026
+
+203. [Eugeniusz Misiło (oprac.), Akcja „Wisła”. Dokumenty](https://archive.org/details/akcjawisadokumen0000misi) · PL  
+   Warszawa 1993. Wykaz transportów z maja 1947 r., stacja docelowa „Bincze”. Znamy tylko urywek tabeli z wyszukiwarki Internet Archive. — Odczytano XII 2026 · urywek tekstu rozpoznanego maszynowo, bez porównania z obrazem strony
+
+204. [Tomasz Kosiek, Wybrane doświadczenia Ziem Zachodnich w świetle narracji biograficznych osób wysiedlonych w akcji „Wisła” w 1947 r.](https://journals.ur.edu.pl/jhss/article/download/143/130/258) · PL  
+   UR Journal of Humanities and Social Sciences, nr 2(3), 2017, s. 57–58. Siedem relacji osób z Białego Boru i okolicy. Stacja zapisana w odmianie „w Bińczy”. — Sprawdzono ze źródłem · XII 2026
+
+205. [„Głos Robotniczy”, nr 89 z 12–14 IV 1952 r., s. 2](https://archive.org/details/bc.wbp.lodz.pl.GlosRobotniczy1952nr089_z_111111/page/n1/mode/1up) · PL  
+   Wykaz listów z zobowiązaniami i życzeniami na 60. urodziny Bolesława Bieruta: „PGR Bińcze” i „stacja kolejowa w Binczu”. Ta sama lista w „Trybunie Ludu”, 1952, nr 101. — Odczyt ze skanu · XII 2026
+
+206. [Dziennik Urzędowy WRN w Koszalinie, nr 12 z X 1954 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109765/page/n1/mode/1up) · PL  
+   S. 68, poz. 35. Uchwała Prezydium Powiatowej Rady Narodowej w Człuchowie z 5 X 1954 r. o liczbie członków gromadzkich rad narodowych. Bińcze: 9. — Odczyt ze skanu · XII 2026
+
+207. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n28/mode/1up) · PL  
+   Warszawa, Wydawnictwa Komunikacyjne, s. 48, centrala Bińcze (obraz 28). Dziewięć numerów, przy piątce „majątek, Stara Huta”. — Odczyt ze skanu · XII 2026
+
+208. [Dziennik Taryf i Zarządzeń Komunikacyjnych, nr 21 z 1 XII 1954 r.](https://archive.org/details/pbc.gda.pl.Nr_021_114010/page/n2/mode/1up) · PL  
+   S. 223, poz. 170. Zarządzenie z 29 X 1954 r. o przejęciu przewozu przesyłek wagonowych między stacjami przez PKS, m.in. na odcinku Szczecinek – Bińcze. — Odczyt ze skanu · XII 2026
+
+209. [Główny Urząd Statystyczny, ludność miejscowości statystycznych, 1998–2011](https://bdl.stat.gov.pl/bdl/start) · PL  
+   Bank Danych Lokalnych, Bińcze, identyfikator 0742486: 571 osób w 1998 r. i 501 w 2002 r. Rok 2011, 486 osób: arkusz GUS „Ludność w miejscowościach statystycznych”, NSP 2011. Odczytano przez interfejs programistyczny banku i z arkusza. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
