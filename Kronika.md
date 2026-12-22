@@ -254,7 +254,7 @@ E. Jacobson, 1868, powiat Schlochau, poz. 8. Zestawione fragmenty stron 126–12
 
 Po Johannie Joachimie von Brunn, właścicielu od 1781 roku, dobra pozostały w rodzinie przez dwa pokolenia. Almanach szlachecki z Gothy podaje, że 14 września 1812 roku urodziła się w Bińczu Pauline Josephine Theodore von Brunn. 2 sierpnia 1830 roku wyszła w Elblągu za Ernsta Friedricha Wilhelma von Zitzewitza, którego almanach nazywa panem na Bińczu. Podręcznik z 1858 roku potwierdza: właściciel v. Zitzewitz. Ernst zmarł w Bińczu w 1861 roku. [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114) [57](https://archive.org/details/gothaischesgenea1919goth) [55](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n343/mode/1up)
 
-Kto był formalnym właścicielem za życia Ernsta? Wykaz dóbr rycerskich Prus z 1857 roku podaje przy Bärenwalde „Frau v. Zitzewitz”, a nie jej męża. To najpewniej Pauline, bo dobra pochodziły z jej rodziny. Przy niej zapisano także Raciniewo. [186](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
+Kto był formalnym właścicielem za życia Ernsta? Wykaz dóbr rycerskich Prus z 1857 roku podaje przy Bärenwalde „Frau v. Zitzewitz”, a nie jej męża. To najpewniej Pauline, bo dobra pochodziły z jej rodziny. Drugi spis tego samego autora, też z 1857 roku, podaje Bärenwalde dwa razy: przy panu i przy pani von Zitzewitz. Kto był formalnym właścicielem, nie jest więc pewne. [187](https://archive.org/details/bub_gb_4rFAAAAAcAAJ/page/n276/mode/1up) Przy niej zapisano także Raciniewo. [186](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 W 1848 roku von Zitzewitz z Bärenwalde podpisał z trzema sąsiadami protest przeciw trasie wielkiej Kolei Wschodniej. Rząd chciał poprowadzić ją doliną Noteci na Bydgoszcz. Właściciele żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe, a roboty wstrzymano. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. [178](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
 
@@ -1837,6 +1837,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 186. [Karl Friedrich Rauer, Hand-Matrikel der in sämmtlichen Kreisen des Preussischen Staats auf Kreis- und Landtagen vertretenen Rittergüter](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg) · DE  
    Berlin 1857, s. 53, powiat Schlochau, nr 1: „Bärenwalde. Frau v. Zitzewitz.” S. 54, nr 37: „Ruthenburg. Frau v. Zitzewitz.” Stan z początku 1856 roku, częściowo uzupełniony później (przedmowa, s. V). — Odczyt ze skanu · XII 2026
+
+187. [Alphabetischer Nachweis des in den Preussischen Staaten mit Rittergütern angesessenen Adels, 1857](https://archive.org/details/bub_gb_4rFAAAAAcAAJ/page/n276/mode/1up) · DE  
+   S. 268: „v. Zitzewitz. Daber, Kl. Podel… Bärenwalde. Schlochau”, a niżej „Frau v. Zitzewitz. Bärenwalde. Schlochau, Ruthenberg. Schlochau”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
