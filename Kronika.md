@@ -1388,7 +1388,7 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
    Wydanie z 1858 r. w zbiorze ksiąg adresowych Internet Archive, obrazy 344 i 347 pliku. Bärenwalde: dobra rycerskie, 158 mieszkańców, właściciel v. Zitzewitz; fabryka szkła z folwarkiem, 198 mieszkańców; smolarnia i podleśnictwo; Neuberg, folwark. Karty tytułowej nie oglądaliśmy. — Sprawdzono na obrazie strony · XII 2026
 
 56. [Eugen Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, t. 1](https://archive.org/details/bub_gb_EKvC8C-s3LAC) · DE  
-   1848, s. 305. Cztery hasła Bärenwalde w powiecie człuchowskim: dobra główne, fabryka szkła, smolarnia i podleśnictwo. Leksykon korzystał ze starszych wykazów, więc liczby mogą być wcześniejsze. — Sprawdzono ze źródłem · XII 2026, przy opracowaniu Kroniki Biernatki
+   1848, s. 305. Cztery hasła Bärenwalde w powiecie człuchowskim: dobra główne, fabryka szkła, smolarnia i podleśnictwo. Leksykon korzystał ze starszych wykazów, więc liczby mogą być wcześniejsze. Egzemplarz pochodzi z taniego wydania z 1848 roku. Drugi tom ma datę 1845, więc tekst pierwszego jest najpewniej starszy. — Sprawdzono ze źródłem · XII 2026, przy opracowaniu Kroniki Biernatki
 
 57. [Gothaisches genealogisches Taschenbuch der adeligen Häuser, część A](https://archive.org/details/gothaischesgenea1919goth) · DE  
    Gotha, Justus Perthes, rocznik 1919 według opisu egzemplarza. Hasło Zitzewitz, „2. Haus: Bärenwalde”, obraz 1047 skanu. — Sprawdzono ze źródłem · XII 2026, przy opracowaniu Kroniki Biernatki
