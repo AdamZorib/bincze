@@ -260,7 +260,7 @@ W 1823 roku w dobrach wybuchł pożar. Spłonęły stodoła i dwa budynki dla
 
 Kto był formalnym właścicielem za życia Ernsta? Wykaz dóbr rycerskich Prus z 1857 roku podaje przy Bärenwalde „Frau v. Zitzewitz”, a nie jej męża. To najpewniej Pauline, bo dobra pochodziły z jej rodziny. Drugi spis tego samego autora, też z 1857 roku, podaje Bärenwalde dwa razy: przy panu i przy pani von Zitzewitz. Kto był formalnym właścicielem, nie jest więc pewne. [187](https://archive.org/details/bub_gb_4rFAAAAAcAAJ/page/n276/mode/1up) Przy niej zapisano także Raciniewo. [186](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
-Dwór próbował ulepszać łąki. W 1838 roku dobra Bärenwalde koło Hammersteinu były związane ze spółką akcyjną do melioracji łąk, założoną w Słupsku. Akcja kosztowała 15 talarów. Wiosną inspektor Hennig miał objechać grunty członków i ustalić na miejscu, gdzie odwadniać, a gdzie nawadniać. Bińcze zapisano jako ostatni przystanek. Nazwiska właściciela ogłoszenie nie podaje. Czy prace przeprowadzono, nie wiemy. [192](https://www.digitale-sammlungen.de/de/view/bsb10795748?page=209)
+Dwór najpewniej chciał ulepszyć łąki. W 1838 roku dobra Bärenwalde koło Hammersteinu były związane ze spółką akcyjną do melioracji łąk, z zarządem w Słupsku. Akcja kosztowała 15 talarów. Wiosną inspektor Hennig miał objechać grunty członków i ustalić na miejscu, gdzie odwadniać, a gdzie nawadniać. Bińcze zapisano jako ostatni przystanek. Nazwiska właściciela ogłoszenie nie podaje. Czy prace przeprowadzono, nie wiemy. [192](https://www.digitale-sammlungen.de/de/view/bsb10795748?page=209)
 
 W 1848 roku von Zitzewitz z Bärenwalde podpisał z trzema sąsiadami protest przeciw trasie wielkiej Kolei Wschodniej. Rząd chciał poprowadzić ją doliną Noteci na Bydgoszcz. Właściciele żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe, a roboty wstrzymano. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. [178](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
 
@@ -1868,7 +1868,7 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
    Załącznik do uchwały nr 0007.16.2016 Rady Miejskiej w Czarnem z 24 II 2016 r. Szkoła na s. 13, zerówka na s. 14, koszt centrum aktywności na s. 27. — Odczyt ze skanu · XII 2026
 
 190. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1836](https://archive.org/details/bub_gb_vKwDAAAAcAAJ/page/n573/mode/1up) · DE  
-   S. 352–353. Wezwanie wyższego sądu krajowego w Kwidzynie z 28 czerwca 1836 r. w sprawie zaginionego dokumentu, „Allodial-Ritter-Gut Bärenwalde Nro. 2”. — Odczyt ze skanu · XII 2026
+   S. 352–353. Wezwanie wyższego sądu krajowego w Kwidzynie z 28 czerwca 1836 r. w sprawie zaginionego dokumentu, „Allodial-Ritter-Gut Bärenwalde Nro. 2”. Zapisane „im Conitzschen Kreise”, czyli w powiecie chojnickim, do którego Bińcze należało przed 1818 r. — Odczyt ze skanu · XII 2026
 
 191. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1824](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n68/mode/1up) · DE  
    S. 55, wykaz pożarów z 1823 roku, dobra szlacheckie, nr 3: „Schlochauer Kreis, Bärenwalde, Besitzer v. Brunn”. — Odczyt ze skanu · XII 2026
