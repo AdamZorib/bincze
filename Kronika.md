@@ -643,6 +643,8 @@ Park wpisano do rejestru zabytków 23 kwietnia 1996 roku pod numerem 1594. Progr
 
 Folwark po wojnie użytkowało Państwowe Gospodarstwo Rolne w Wyczechach. Plan odnowy miejscowości z 2009 roku wylicza, co z niego zostało: budynek mieszkalny, mleczarnię, gorzelnię, magazyny zbożowe, chlewnię i stodołę. Ten sam plan podaje, że w parku postanowiono zbudować nową świetlicę. Dziś stoi tam Międzypokoleniowe Wiejskie Centrum Aktywności, a obok dwa boiska. [122](https://bip.czarne.pl/dokumenty/1609) [15](https://bip.czarne.pl/dokumenty/2671)
 
+Centrum aktywności kosztowało 1 050 338,61 zł. Pół miliona złotych pochodziło z unijnego programu dla wsi na lata 2007–2013. [189](https://bip.czarne.pl/dokumenty/2813)
+
 Wiejski kościół przetrwał. 26 marca 1960 roku wpisano go do rejestru zabytków pod numerem A-167. 25 stycznia 1974 roku, według strony diecezji, powstała samodzielna parafia Świętej Rodziny w Bińczu. Atlas dziedzictwa ewangelickiego przytacza dekret z tego roku w innym brzmieniu: kościół miał zostać świątynią pomocniczą parafii w Krzemieniewie. Dekretu nie widzieliśmy. Dziś parafia należy do dekanatu Czarne i ma trzy kościoły, w Bińczu, Raciniewie i Wyczechach. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
 Ogłoszenie konserwatora wydrukowano w lipcu 1960 roku. Kościół „w Bińczach” był wtedy filią parafii w Uniechowie. Wpis objął budynek z otoczeniem i wystrojem: ołtarz, empory, obrazy i dzwon, w liczbie pojedynczej. Konserwator nazwał go przykładem ryglowej budowli sakralnej z XVIII wieku, z wystrojem współczesnym budowie. To piąty głos w sporze o wiek kościoła. Orzeczenie nosi numer 272, dzisiejszy numer rejestru to A-167, a dawny 6. [117](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106116129) [15](https://bip.czarne.pl/dokumenty/2671)
@@ -719,6 +721,8 @@ W maju 2001 roku w Bińczu działała czteroklasowa filia szkoły w Wyczechach. 
 We wrześniu w „Dzienniku Człuchowskim” ukazał się reportaż [„Szkoła mała, ale cała”](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2) ze zdjęciem z lekcji. Po wizycie w podobnej szkole w Domatówku prowadzenie placówki podjęło Społeczne Towarzystwo Oświatowe w Czarnem. W wakacje mieszkańcy pomagali w remoncie. Gdy zaczynano, według dyrektorki brakowało nawet liczydła. Niektóre książki w bibliotece miały po pół wieku. [139](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2)
 
 W szkole w Bińczu uczyło się 26 dzieci. Zerówka uczyła się z klasą pierwszą, druga z trzecią. Liczba pracowników zmalała z siedmiu do trzech, a dwie nauczycielki były tuż po studiach. Na zdjęciu Piotra Furtaka widać najmłodszych przy wspólnych stołach. W planach były dwa lub trzy komputery i lekcje języka niemieckiego. [139](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2)
+
+W strategii gminy z 2005 roku przy szkole w Bińczu zapisano 33 uczniów i pięcioro dzieci w zerówce. Do świetlicy socjoterapeutycznej chodziło tu 24 dzieci. W Czarnem było ich piętnaścioro. W 2015 roku szkoła miała już tylko czworo uczniów, a zerówka ośmioro dzieci. [188](https://bip.czarne.pl/dokumenty/2096) [189](https://bip.czarne.pl/dokumenty/2813)
 
 ### Bińcze i Wygonki. Kogo objęła tabela?
 
@@ -956,7 +960,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **IX 2001** — Społeczne Towarzystwo Oświatowe prowadzi szkołę dla 26 dzieci. [139](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2)
 
+**2005** — W szkole uczy się 33 dzieci. [188](https://bip.czarne.pl/dokumenty/2096)
+
 **2009** — Gminny plan wymienia dzieci z Bińcza i Wygonek. Opis szkoły i tabela podają różne liczby. [122](https://bip.czarne.pl/dokumenty/1609)
+
+**2015** — W szkole czworo uczniów. [189](https://bip.czarne.pl/dokumenty/2813)
 
 **I 2020** — Petycja mieszkańców w sprawie oddziału przedszkolnego. [140](https://weekendfm.pl/?n=82314&slug=gmina_czarne-czy_szkola_w_binczu_w_gminie_czarne_zostanie_zamknieta)
 
@@ -1840,6 +1848,12 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 187. [Alphabetischer Nachweis des in den Preussischen Staaten mit Rittergütern angesessenen Adels, 1857](https://archive.org/details/bub_gb_4rFAAAAAcAAJ/page/n276/mode/1up) · DE  
    S. 268: „v. Zitzewitz. Daber, Kl. Podel… Bärenwalde. Schlochau”, a niżej „Frau v. Zitzewitz. Bärenwalde. Schlochau, Ruthenberg. Schlochau”. — Odczyt ze skanu · XII 2026
+
+188. [Strategia rozwoju społeczno-gospodarczego miasta i gminy Czarne na lata 2005–2015](https://bip.czarne.pl/dokumenty/2096) · PL  
+   Wrzesień 2005 r. Szkoły w rozdziale 8, dalej wykaz świetlic socjoterapeutycznych. — Tekst cyfrowy · XII 2026
+
+189. [Strategia Rozwoju Miasta i Gminy Czarne na lata 2016–2022](https://bip.czarne.pl/dokumenty/2813) · PL  
+   Załącznik do uchwały nr 0007.16.2016 Rady Miejskiej w Czarnem z 24 II 2016 r. Szkoła na s. 13, zerówka na s. 14, koszt centrum aktywności na s. 27. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
