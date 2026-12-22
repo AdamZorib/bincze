@@ -16,7 +16,7 @@ Jest i drugie zastrzeżenie. Pergamin, z którego Panske drukował tekst, nie je
 
 ![Byntsche w opisie granic Olszanowa](assets/byntsche.webp)
 
-Rok 1376, druk z 1921 roku, s. 130. W siódmym wierszu tekstu nazwa stoi niemal przy prawym marginesie, a po raz drugi otwiera wiersz następny. Trzy wiersze wyżej „das Hoghenwaldesche flys”, struga hohenwaldzka. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Rok 1376, druk z 1921 roku, s. 130. W dziewiątym wierszu tekstu nazwa stoi niemal przy prawym marginesie, a po raz drugi otwiera wiersz następny. Dwa wiersze wyżej „das Hoghenwaldesche flys”, struga hohenwaldzka. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 Słownik wywodzi Bińcze od nazwy osobowej Biniek lub Binek. Zaznacza, że nazwę zanotowano w XIV wieku, a przywrócono po 1945 roku. Między tymi datami źródła znają tylko drugą rodzinę nazw. Hasło wylicza: *Berewalt* 1405, *Berenwalt* 1409, *Barenwald* 1437, *Berwolth* 1511/12, „z Berwoldem” w polskim tekście z 1565 roku, *Berwaldt* i *Berenwaldt* 1570, *Berwoldt* 1682, *Behrenwalde* 1772/73. Kto zajrzy do źródeł wyłącznie pod późnym *Bärenwalde*, ominie te wzmianki. [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
@@ -308,6 +308,12 @@ Nazwisko właściciela stoi na sąsiedniej stronie: von Willissen, bez imienia. 
 ![Właściciel, poczta i parafie w 1903 roku](assets/wlasciciel.webp)
 
 Güter-Adressbuch, s. 141, prawa połowa wiersza ze strony 140. Czwarte nazwisko od góry: von Willissen. Niżej Ernst von Zitzewitz i Emilie Gottschalk, właściciele dwóch majątków przy dawnej hucie. [23](https://archive.org/details/WestPrussia-AddressBooks)
+
+### Trzydzieści kilowatów dla Bärenwalde
+
+Elektrownia Lottin nad Gwdą pracowała od 1 stycznia 1904 roku. Należała do spółdzielni założonej w maju 1902 roku. W październiku 1907 roku wydrukowano plan jej sieci. Przy Bärenwalde zaznaczono na nim transformator o mocy 30 kilowatów. Linia szła od Wyczech przez dawną hutę, gdzie stał transformator o mocy 20 kilowatów, i za Bińczem biegła dalej na południowy wschód. [161](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
+
+Opis elektrowni z tym samym planem podaje jej stan z 1 lipca 1906 roku. Kiedy dokładnie podłączono Bińcze, nie wiemy. Z planu nie wynika, czy prąd był w domach, we dworze, czy tylko przy maszynach. Późniejsze ślady to młyn elektryczny z ogłoszenia z 1930 roku i spółdzielnia elektryczna w wykazie z 1939 roku. [161](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up) [102](https://archive.org/details/dlibra.bibliotekaelblaska.pl.38.13753026) [110](https://archive.org/details/PommerschesAdressbuecher)
 
 ### Kiedy płonął las
 
@@ -730,7 +736,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **31 V 1735** — W kościele zostaje pochowany Franciszek Teodor Wejher. [4](https://czarne.pl/solectwo-bincze.html)
 
-**1761** — Na ten rok polska ewidencja datuje kościół. Harnoch podawał 1829, a chorągiewka nosi rok 1592. [10](https://zabytek.pl/pl/obiekty/bincze-kosciol-par-pw-swietej-rodziny) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
+**1761** — Na ten rok polska ewidencja datuje kościół. Harnoch podawał 1829, a chorągiewka nosi rok 1592. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [10](https://zabytek.pl/pl/obiekty/bincze-kosciol-par-pw-swietej-rodziny) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
 **9 III 1765** — Pastor Maske zapisuje chrzest swojego syna. [9](https://kpbc.umk.pl/Content/236255/1693_Neustettin_programm_1909_001.pdf#page=18)
 
@@ -778,11 +784,13 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **I 1894** — Baron von der Goltz naczelnikiem obwodu Łoża. [82](https://archive.org/details/pbc.gda.pl.Nr_03_75094)
 
-**31 VIII 1899** — Baronowa von der Goltz sprzedaje dobra rotmistrzowi von Willisenowi za 525 000 marek. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_207_160978)
+**31 VIII 1899** — Wiadomość z Człuchowa: baronowa von der Goltz sprzedała dobra rotmistrzowi von Willisenowi za 525 000 marek. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_207_160978)
 
 **V 1900** — Pożar ponad 300 mórg młodnika sosnowego koło Bińcza. [22](https://kpbc.umk.pl/Content/260207/PDF/KM_02475_1900_110.pdf#page=2)
 
 **1903** — Księga adresowa: 1898 hektarów, właściciel von Willissen, parowa mleczarnia i telefon numer 1. [23](https://archive.org/details/WestPrussia-AddressBooks)
+
+**X 1907** — Plan sieci elektrycznej pokazuje w Bińczu transformator o mocy 30 kilowatów. [161](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
 
 **30 X 1908** — Nobilitacja Rudolpha Kocha, właściciela dóbr Bärenwalde. [94](https://archive.org/details/archivfurstammun10rheu)
 
@@ -995,7 +1003,7 @@ Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 
 
 **Wejher, Franciszek Teodor** — Starosta czarneński, pochowany w Bińczu w 1735 roku.
 
-**Wilckens / Wilkens** — Właściciel dóbr w 1887 roku, naczelnik obwodu Łoża. Z jego rodziną wiąże się budowę pałacu.
+**Wilckens / Wilkens** — Właściciel dóbr w 1887 roku, naczelnik obwodu Łoża. Najpewniej Hans Wilkens. Z jego rodziną wiąże się budowę pałacu.
 
 **Wilkens, Hans** — Podporucznik rezerwy, pan na Bińczu. Zmarł 23 maja 1891 roku. W drukach także Wilckens.
 
@@ -1326,7 +1334,7 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
    Territoriale Veränderungen in Deutschland 1874–1945, stan z 15 II 2004. Kalendarium zmian w obwodzie urzędowym Łoża i lista naczelników obwodu. Bińcze: 18 VI 1874, 25 V 1927, 1 I 1931. — Sprawdzono ze źródłem · XII 2026
 
 54. [Agathon Harnoch, Chronik und Statistik der evangelischen Kirchen in den Provinzen Ost- und Westpreußen](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) · DE  
-   Nidzica 1890. Hasło „Elsenau, Ruthenberg, Gotzkow, Rittersberg und Bärenwalde”: parafia zbiorcza z pięciu gmin. Kościół w Bińczu w latach 1826–1852 był filią Człuchowa, od 1852 r. należał do Olszanowa. Na s. 495–496, obrazy 269–270 skanu: kościół z XVI w., obecny z 1829 r., dwa dzwony, nabożeństwo co cztery tygodnie. Zdanie z hasła Człuchów o roku 1853 znamy tylko z tekstu rozpoznanego maszynowo. — Sprawdzono na obrazie strony · XII 2026
+   Nidzica 1890. Hasło „Elsenau, Ruthenberg, Gotzkow, Rittersberg und Bärenwalde”: parafia zbiorcza z pięciu gmin. Kościół w Bińczu w latach 1826–1852 był filią Człuchowa, od 1852 r. należał do Olszanowa. Na s. 495–496, obrazy 269–270 skanu: kościół z XVI w., obecny z 1829 r., dwa dzwony, nabożeństwo co cztery tygodnie. Zdanie z hasła Człuchów o roku 1853: obraz 274. — Sprawdzono na obrazie strony · XII 2026
 
 55. [Statistisch-Topographisches Adress-Handbuch von Westpreussen](https://archive.org/details/WestPrussia-AddressBooks) · DE  
    Wydanie z 1858 r. w zbiorze ksiąg adresowych Internet Archive, obrazy 344 i 347 pliku. Bärenwalde: dobra rycerskie, 158 mieszkańców, właściciel v. Zitzewitz; fabryka szkła z folwarkiem, 198 mieszkańców; smolarnia i podleśnictwo; Neuberg, folwark. Karty tytułowej nie oglądaliśmy. — Sprawdzono na obrazie strony · XII 2026
@@ -1512,7 +1520,7 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
    20 III 1957. Ogłoszenie komisji likwidacyjnych rolniczych zespołów spółdzielczych, poz. 43: RZS im. Zjednoczenie, Bińcze. — Sprawdzono na obrazie strony · XII 2026
 
 116. [Uchwały nr 19 i 20 Wojewódzkiej Rady Narodowej w Koszalinie z 30 IX 1959 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) · PL  
-   Dziennik Urzędowy WRN 1959, nr 10 z 16 XII, poz. 52 i 53. Zniesienie gromady Bińcze. Dzień wejścia w życie, 31 XII 1959 r., znamy z odczytu drugiej osoby na obrazie strony. — Sprawdzono na obrazie strony · XII 2026
+   Dziennik Urzędowy WRN 1959, nr 10 z 16 XII, poz. 52 i 53. Zniesienie gromady Bińcze. Obie weszły w życie 31 XII 1959 r. — Sprawdzono na obrazie strony · XII 2026
 
 117. [Dziennik Urzędowy WRN w Koszalinie, 1960, nr 7, poz. 22](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106116129) · PL  
    15 VII 1960. Ogłoszenie wojewódzkiego konserwatora zabytków, s. 4, poz. 30: kościół filialny „w Bińczach”, orzeczenie nr 272 z 26 III 1960 r. — Sprawdzono na obrazie strony · XII 2026
@@ -1646,6 +1654,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 160. [Deutsche Verlustlisten 1914–1919](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
    Indeks i skany: Verein für Computergenealogie, licencja CC0, doi 10.5281/zenodo.18330751. 70 wpisów przypisanych w indeksie do Bärenwalde, z tego 12 pominięto z powodu innego powiatu lub nazwy. Na skanach obejrzano 31 wpisów, w tym wszystkie o śmierci. Oddziały podano za indeksem. — Sprawdzono na obrazie strony · XII 2026
 
+161. [Adolf Ludin, Die Wasserkräfte, t. 1](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up) · DE  
+   Berlin 1913, s. 364, ryc. 179, plan sieci elektrowni Lottin; s. 368, stan z 1 lipca 1906 r. Ten sam plan: „Elektrotechnische Zeitschrift”, z. 43 z 24 X 1907, s. 1028. Przy Bärenwalde transformator 30 KW. — Sprawdzono na obrazie strony · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie trzecie, 20 grudnia 2026 To niezależna kronika lokalna. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. W wydaniu trzecim dodano pięć skanów i osiemnaście pozycji bibliograficznych, uzupełniono dzieje szkoły i powojennej wsi oraz sprostowano biogram Rudolpha von Kocha. 22 grudnia 2026 roku dodano pozycje 144–154: grób i kamień z 1826 roku, ogłoszenia mleczarni z lat 1924–1929 oraz uwagę o mycie z 1863 roku. Pozycje 155–159 to właściciel dóbr w 1906 roku, polowanie z 1899 roku, licytacja z 1898 roku, odznaczenie z 1918 roku i rozkład jazdy z 1944 roku. Pozycja 160 to listy strat z lat 1914–1919. Dla pozycji 1–125 zachowano wcześniejsze informacje o weryfikacji, uzupełniając m.in. opis planu z 2009 roku. Poprawiono między innymi przypisanie nadania z 1397 roku, opis wiadomości o przywileju z 1342 roku, daty pobytu botanika Caspary’ego i szczegóły hasła z leksykonu Meyersa. Tam, gdzie źródła się różnią, pokazujemy obie wersje. Nazwisk żyjących osób prywatnych nie podajemy. Pejzaż z kościołem jest ilustracją wykonaną z pomocą AI na podstawie fotografii Dawida Ożana. Rozmieszczenie zabudowań na ilustracji jest wyobrażone. Schemat okolicy opracowano na podstawie dawnej mapy. W czytelni zamieszczono wycinki dawnych druków, mapy i fotografię. Szczegóły pochodzenia podano w bibliografii. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie trzecie, 20 grudnia 2026 To niezależna kronika lokalna. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. W wydaniu trzecim dodano pięć skanów i osiemnaście pozycji bibliograficznych, uzupełniono dzieje szkoły i powojennej wsi oraz sprostowano biogram Rudolpha von Kocha. 22 grudnia 2026 roku dodano pozycje 144–154: grób i kamień z 1826 roku, ogłoszenia mleczarni z lat 1924–1929 oraz uwagę o mycie z 1863 roku. Pozycje 155–159 to właściciel dóbr w 1906 roku, polowanie z 1899 roku, licytacja z 1898 roku, odznaczenie z 1918 roku i rozkład jazdy z 1944 roku. Pozycja 160 to listy strat z lat 1914–1919, a 161 plan sieci elektrycznej z 1907 roku. Dla pozycji 1–125 zachowano wcześniejsze informacje o weryfikacji, uzupełniając m.in. opis planu z 2009 roku. Poprawiono między innymi przypisanie nadania z 1397 roku, opis wiadomości o przywileju z 1342 roku, daty pobytu botanika Caspary’ego i szczegóły hasła z leksykonu Meyersa. Tam, gdzie źródła się różnią, pokazujemy obie wersje. Nazwisk żyjących osób prywatnych nie podajemy. Pejzaż z kościołem jest ilustracją wykonaną z pomocą AI na podstawie fotografii Dawida Ożana. Rozmieszczenie zabudowań na ilustracji jest wyobrażone. Schemat okolicy opracowano na podstawie dawnej mapy. W czytelni zamieszczono wycinki dawnych druków, mapy i fotografię. Szczegóły pochodzenia podano w bibliografii. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
