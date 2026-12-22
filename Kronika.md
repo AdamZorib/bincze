@@ -119,23 +119,15 @@ W kościele wisiało epitafium z portretem. Fotografia wydrukowana w powiatowym 
 
 Fotografia z działu „Die Heimat im Bilde” powiatowego kalendarza na 1932 rok, s. 83. Autor zdjęcia nieznany. Pod portretem kartusz z inskrypcją, na zdjęciu nieczytelną. [6](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/86/)
 
-Inne źródła mówią w tym miejscu o Franciszku Wejherze. Gmina pisze, że na początku XVIII wieku wieś należała do starosty hamersztyńskiego, czyli czarneńskiego, Franciszka Teodora Wejhera, pochowanego w kościele w Bińczu 31 maja 1735 roku. Że był starostą, potwierdza rejestr królewskiej kancelarii. 27 listopada 1714 roku prawo do starostwa dostała wspólnie z nim żona, Albertyna z Jackowskich. O Bińczu ani o pochówku ten wpis nie mówi. [193](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) Karta cmentarza przykościelnego z 1992 roku przypisuje właśnie jemu epitafium „znane z przedwojennej fotografii”. Podpis z 1932 roku jest starszy i bliższy przedmiotowi, więc jemu dajemy pierwszeństwo. Możliwe też, że w kościele były dwie tablice. Karta dodaje, że przy przebudowie świątyni epitafia wywieziono. Dokąd, nie podaje. Według atlasu epitafium Franciszka oglądano jeszcze po wojnie. [4](https://czarne.pl/solectwo-bincze.html) [51](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze-cmentarz.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
+Inne źródła mówią w tym miejscu o Franciszku Wejherze. Gmina pisze, że na początku XVIII wieku wieś należała do starosty hamersztyńskiego, czyli czarneńskiego, Franciszka Teodora Wejhera, pochowanego w kościele w Bińczu 31 maja 1735 roku. Że był starostą, potwierdza rejestr królewskiej kancelarii. 27 listopada 1714 roku prawo do starostwa dostała wspólnie z nim żona, Albertyna z Jackowskich. Starostwo to dobra królewskie oddane w zarząd. Takie prawo pozwalało żonie trzymać je razem z mężem. O Bińczu ani o pochówku ten wpis nie mówi. [193](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) Kronika Biernatki podaje, że w 1717 roku Bińcze należało do starosty Franciszka Wejhera. [50](https://adamzorib.github.io/biernatka/) Karta cmentarza przykościelnego z 1992 roku przypisuje właśnie jemu epitafium „znane z przedwojennej fotografii”. Podpis z 1932 roku jest starszy i bliższy przedmiotowi, więc jemu dajemy pierwszeństwo. Możliwe też, że w kościele były dwie tablice. Karta dodaje, że przy przebudowie świątyni epitafia wywieziono. Dokąd, nie podaje. Według atlasu epitafium Franciszka oglądano jeszcze po wojnie. [4](https://czarne.pl/solectwo-bincze.html) [51](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze-cmentarz.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
 ### Siostry dzielą majątek
 
 Max Bär streścił w 1911 roku wpisy pruskich ksiąg hipotecznych. Pod numerem 1241 stoi Bärenwalde z pustkowiem Neuberg. Pierwszy na liście jest „starosta Franz v. Weiher”, bez drugiego imienia. Po nim syn Franz Karl, zmarły w 1763 roku, oraz pozostałe dzieci: Ernst Albrecht, zmarły w 1749 roku, Franziska Albertine, Sophia Constantia i Margaretha Veronika. Mężczyźni zmarli pierwsi i o losach dóbr zdecydowały siostry. [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
 
-W 1767 roku podzieliły majątek. Bińcze wzięła Franziska Albertine, zamężna von Somnitz. Jej siostra Sophia Constantia też wyszła za Somnitza, podkomorzego dziedzicznego. Margaretha Veronika zmarła w 1769 roku. Franziska Albertine zmarła w 1777 roku i dobra odziedziczył jej syn Johann Friedrich von Somnitz. Od 1781 roku właścicielem był już Johann Joachim von Brunn. W rubryce hipotek Bär zanotował jeszcze Juliane z domu Marchand, rozwiedzioną żonę Johanna Friedricha. [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
+Starosta Franz to najpewniej Franciszek Teodor, wymieniony w 1714 roku. Jego żona miała na imię Albertyna, a jedna z córek Franziska Albertine. [193](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114) Synowie też byli najpewniej starostami. W 1739 roku starostą w Czarnem był Ernst Weyher, w latach 1754–1762 Franciszek Weyher. Pasują imiona, a daty śmierci temu nie przeczą. Żaden wpis nie nazywa jednak starostów Ernsta i Franciszka braćmi ani synami Franciszka Teodora. [196](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2025/pages/PL_1_4_3-25_0086.htm) [197](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2027/pages/PL_1_4_3-27_0311.htm) [198](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0344.htm) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
 
-W lutym 1807 roku wojska Napoleona ciągnęły pod Gdańsk. Dywizja z Badenii szła ze Szczecinka przez Człuchów i Chojnice, a przed nią legia złożona z Polaków. Badeński generał von Cloßmann skarżył się na legię. Pisał, że tam, skąd odchodzi, zostają tylko ślady spustoszenia. Na nocleg wojsko schodziło nieraz trzy, cztery godziny w bok od rozjeżdżonej drogi. [183](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
-
-Czarne leży między Szczecinkiem a Człuchowem, więc dywizja najpewniej przeszła niedaleko. Czy ktoś nocował w Bińczu, książka nie mówi. Generał pisał o sojusznikach, z którymi szedł. Głosu mieszkańców nie znamy.
-
-Zimą 1813 roku przez Bärenwalde szło wojsko. 12 lutego z Grudziądza ruszył major von Gleißenberg z pruskim batalionem fizylierów i dwiema bateriami dział. 15 lutego oddział dotarł do Bischofswalde i Bärenwalde. Nazajutrz odpoczywał, bo potrzebowała tego artyleria, a 17 lutego poszedł dalej w stronę Hammersteinu. Autor relacji pisze o silnym mrozie i o gorączce nerwowej, czyli zapewne tyfusie. W okolicy Tucholi i Chojnic chorowały całe gospodarstwa. Czy choroba doszła do Bińcza, nie wspomina. [181](https://archive.org/details/10013897bsb/page/n161/mode/1up)
-
-Wiosną Prusy powołały obronę krajową, Landwehrę. Bińcze leżało wtedy w powiecie chojnickim. Miał on wystawić 1700 piechurów i 140 jeźdźców. Losowanie zaczęło się 19 kwietnia 1813 roku. 24 maja pięć kompanii zebrało się w Hammersteinie, dzisiejszym Czarnem, i utworzyło batalion kapitana von Czarneckiego. [184](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
-
-Wielu ludzi nie chciało iść do wojska. Źródło pisze tak przede wszystkim o wsiach polskojęzycznych. W niemieckich częściach powiatu ludzie stawili się przeważnie bez przymusu. W nocy z 19 na 20 czerwca urządzono obławę. W całym powiecie zatrzymano 372 Polaków i 62 Niemców, a w następnych dniach jeszcze około 60 osób. Ludzi było już zresztą mniej. W pięciu powiatach na zachód od Wisły od 1811 do marca 1813 roku ubyło ich około 18 tysięcy. Kto z Bińcza trafił do Landwehry, nie wiemy. [184](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
+W 1767 roku siostry podzieliły majątek. Bińcze wzięła Franziska Albertine, zamężna von Somnitz. Jej siostra Sophia Constantia też wyszła za Somnitza, podkomorzego dziedzicznego. Margaretha Veronika zmarła w 1769 roku. Franziska Albertine zmarła w 1777 roku i dobra odziedziczył jej syn Johann Friedrich von Somnitz. Od 1781 roku właścicielem był już Johann Joachim von Brunn. W rubryce hipotek Bär zanotował jeszcze Juliane z domu Marchand, rozwiedzioną żonę Johanna Friedricha. [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
 
 ![Kto dziedziczył Bińcze](assets/ksiegi.webp)
 
@@ -200,6 +192,18 @@ Statistisch-Topographisches Adress-Handbuch von Westpreussen, 1858. Cztery wiers
 
 Przez większą część XIX wieku pod nazwą Bärenwalde żyły więc dwie osady podobnej wielkości, oddalone od siebie o kilka kilometrów: wieś z dworem i kościołem oraz huta w lesie. Dzieje tej drugiej opisuje [Kronika Biernatki](https://adamzorib.github.io/biernatka/). [55](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n343/mode/1up) [50](https://adamzorib.github.io/biernatka/)
 
+### Wojsko w okolicy, 1807 i 1813
+
+W lutym 1807 roku wojska Napoleona ciągnęły pod Gdańsk. Dywizja z Badenii szła ze Szczecinka przez Człuchów i Chojnice, a przed nią legia złożona z Polaków. Badeński generał von Cloßmann skarżył się na legię. Pisał, że tam, skąd odchodzi, zostają tylko ślady spustoszenia. Na nocleg wojsko schodziło nieraz trzy, cztery godziny w bok od rozjeżdżonej drogi. [183](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
+
+Czarne leży między Szczecinkiem a Człuchowem, więc dywizja najpewniej przeszła niedaleko. Czy ktoś nocował w Bińczu, książka nie mówi. Generał pisał o sojusznikach, z którymi szedł. Głosu mieszkańców nie znamy.
+
+Zimą 1813 roku przez Bärenwalde szło wojsko. 12 lutego z Grudziądza ruszył major von Gleißenberg z pruskim batalionem fizylierów i dwiema bateriami dział. 15 lutego oddział dotarł do Bischofswalde i Bärenwalde. Nazajutrz odpoczywał, bo potrzebowała tego artyleria, a 17 lutego poszedł dalej w stronę Hammersteinu. Autor relacji pisze o silnym mrozie i o gorączce nerwowej, czyli zapewne tyfusie. W okolicy Tucholi i Chojnic chorowały całe gospodarstwa. Czy choroba doszła do Bińcza, nie wspomina. [181](https://archive.org/details/10013897bsb/page/n161/mode/1up)
+
+Wiosną Prusy powołały obronę krajową, Landwehrę. Bińcze leżało wtedy w powiecie chojnickim. Miał on wystawić 1700 piechurów i 140 jeźdźców. Losowanie zaczęło się 19 kwietnia 1813 roku. 24 maja pięć kompanii zebrało się w Hammersteinie, dzisiejszym Czarnem, i utworzyło batalion kapitana von Czarneckiego. [184](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
+
+Wielu ludzi nie chciało iść do wojska. Źródło pisze tak przede wszystkim o wsiach polskojęzycznych. W niemieckich częściach powiatu ludzie stawili się przeważnie bez przymusu. W nocy z 19 na 20 czerwca urządzono obławę. W całym powiecie zatrzymano 372 Polaków i 62 Niemców, a w następnych dniach jeszcze około 60 osób. Ludzi było już zresztą mniej. W pięciu powiatach na zachód od Wisły od 1811 do marca 1813 roku ubyło ich około 18 tysięcy. Kto z Bińcza trafił do Landwehry, nie wiemy. [184](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
+
 ### Dziesięć znaków na kamieniu z grobu
 
 Latem 1826 roku właściciel dóbr Bärenwalde, pan von Brunn, znalazł w kopcu kamieni stary grób. Kopiec leżał przy folwarku Bergen, pół mili na zachód od huty szkła i cztery i pół mili na zachód od Chojnic. Był już w większej części rozebrany. W środku stała skrzynia z czterech płyt, przykryta piątą, a w niej dwie jednakowe urny z szarej gliny, obie z pokrywami. Jedna rozbiła się przy wyjmowaniu i miała w środku same kości. W drugiej na kościach leżały grudka czerwonej glinki i krzemień z dziesięcioma znakami. [144](https://archive.org/details/jahresberichtvo00kunsgoog/page/n345/mode/1up)
@@ -210,7 +214,7 @@ Opis przygotował doktor Brillowski, a wydrukowało go w 1828 roku szczecińsk
 
 Litografia dołączona do szczecińskiego raportu z 1828 roku. Ten sam kamień z dwóch stron. Podpis: „Stein mit Charakteren aus Bärenwalde”, kamień ze znakami z Bińcza. [144](https://archive.org/details/jahresberichtvo00kunsgoog/page/n345/mode/1up)
 
-Rok później zagadkę rozwiązał von Hagenow z Loitz. Jego zdaniem znaki są śladami skamieniałych koralowców, które zostały na krzemieniu, gdy zwietrzała wapienna powłoka. Towarzystwo przyjęło to wyjaśnienie. Napisu więc najpewniej nie było. Pozostaje opis grobu skrzynkowego z dwiema urnami i uwaga, że kilka urn wykopano już wcześniej przy samej hucie. Raport nie podaje imienia właściciela. Nie wiemy też, gdzie dokładnie leżał folwark Bergen. Nazwa przypomina Neubergen, dzisiejsze Przygórze, ale to za mało, żeby połączyć oba miejsca. Dalszych losów kamienia nie znamy. [145](https://archive.org/details/jahresberichtvo00kunsgoog/page/n492/mode/1up) [144](https://archive.org/details/jahresberichtvo00kunsgoog/page/n345/mode/1up)
+Rok później zagadkę rozwiązał von Hagenow z Loitz. Jego zdaniem znaki są śladami skamieniałych koralowców, które zostały na krzemieniu, gdy zwietrzała wapienna powłoka. Towarzystwo przyjęło to wyjaśnienie. Napisu więc najpewniej nie było. Pozostaje opis grobu skrzynkowego z dwiema urnami i uwaga, że kilka urn wykopano już wcześniej przy samej hucie. Raport nie podaje imienia właściciela. Najpewniej był to Johann Theodor Leopold von Brunn, o którym piszemy niżej. [190](https://archive.org/details/bub_gb_vKwDAAAAcAAJ/page/n573/mode/1up) Nie wiemy, gdzie dokładnie leżał folwark Bergen. Nazwa przypomina Neubergen, dzisiejsze Przygórze, ale to za mało, żeby połączyć oba miejsca. Dalszych losów kamienia nie znamy. [145](https://archive.org/details/jahresberichtvo00kunsgoog/page/n492/mode/1up) [144](https://archive.org/details/jahresberichtvo00kunsgoog/page/n345/mode/1up)
 
 ### Jedna nazwa w urzędzie, druga w parafii
 
@@ -260,15 +264,15 @@ Około 1816 roku „Th. v. Brunn, auf Bärenwalde” zamówił w Halle książk
 
 W 1823 roku w dobrach wybuchł pożar. Spłonęły stodoła i dwa budynki dla zwierząt. Właściciel von Brunn dostał z ubezpieczenia 1700 talarów. [191](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n68/mode/1up)
 
-Kto był formalnym właścicielem za życia Ernsta? Wykaz dóbr rycerskich Prus z 1857 roku podaje przy Bärenwalde „Frau v. Zitzewitz”, a nie jej męża. To najpewniej Pauline, bo dobra pochodziły z jej rodziny. Drugi spis tego samego autora, też z 1857 roku, podaje Bärenwalde dwa razy: przy panu i przy pani von Zitzewitz. Kto był formalnym właścicielem, nie jest więc pewne. [187](https://archive.org/details/bub_gb_4rFAAAAAcAAJ/page/n276/mode/1up) Przy niej zapisano także Raciniewo. [186](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
-
-W sierpniu 1851 roku właściciela dóbr von Zitzewitza z Bärenwalde zatwierdzono jako dyrektora specjalnego towarzystwa ubezpieczeń w Schwedt. Ubezpieczało ono od gradu i od pożaru ruchomości. [195](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=285)
-
 Dwór najpewniej chciał ulepszyć łąki. W 1838 roku dobra Bärenwalde koło Hammersteinu były związane ze spółką akcyjną do melioracji łąk, z zarządem w Słupsku. Akcja kosztowała 15 talarów. Wiosną inspektor Hennig miał objechać grunty członków i ustalić na miejscu, gdzie odwadniać, a gdzie nawadniać. Bińcze zapisano jako ostatni przystanek. Nazwiska właściciela ogłoszenie nie podaje. Czy prace przeprowadzono, nie wiemy. [192](https://www.digitale-sammlungen.de/de/view/bsb10795748?page=209)
 
 W 1848 roku von Zitzewitz z Bärenwalde podpisał z trzema sąsiadami protest przeciw trasie wielkiej Kolei Wschodniej. Rząd chciał poprowadzić ją doliną Noteci na Bydgoszcz. Właściciele żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe, a roboty wstrzymano. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. [178](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
 
-Po jego śmierci dobra się rozeszły. Syna Franza almanach nazywa „dawniejszym” panem na Bińczu. Część przy hucie została przy wdowie. Jej syn Konrad, urodzony w Bińczu w 1848 roku, zmarł w 1882 roku „w domu matki w Bärenwalder Hütte”. Wdowa rozporządzała jednak dużą częścią dóbr. W październiku 1872 roku ogłosiła z Bärenwalde dzierżawę dwóch majątków na dwanaście lat: Ruthenberg, około 2000 mórg roli, i Neuberg, około 1000 mórg. Neuberg to najpewniej późniejszy folwark Neubergen. W lipcu 1875 roku chciała oba majątki sprzedać. Podała wtedy 6000 mórg. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659579/page/n2/mode/1up) [165](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81645539/page/n2/mode/1up) W sierpniu 1883 roku wdowa, podpisana „von Zitzewitz, geb. von Brunn”, ogłosiła w szczecińskiej gazecie, że chce sprzedać dobra Bärenwalde i Ruthenberg, razem 6843 morgi, w tym 2016 mórg lasu. Zachwalała ogród, park, las bukowy i dziesięć minut jazdy do stacji. Dodała, że Bärenwalde jest posiadłością „stuletnią”. Zgadza się to z rokiem 1781, od którego księgi wymieniają von Brunna. [57](https://archive.org/details/gothaischesgenea1919goth) [59](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) [69](https://archive.org/details/jbc.bj.uj.edu.pl.0353_NDIGCZAS042923_103076022) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
+W sierpniu 1851 roku właściciela dóbr von Zitzewitza z Bärenwalde zatwierdzono jako dyrektora specjalnego towarzystwa ubezpieczeń w Schwedt. Ubezpieczało ono od gradu i od pożaru ruchomości. [195](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=285)
+
+Kto był formalnym właścicielem za życia Ernsta, nie jest pewne. Wykaz dóbr rycerskich z 1857 roku podaje przy Bärenwalde „Frau v. Zitzewitz”, najpewniej Pauline, bo dobra pochodziły z jej rodziny. Drugi spis tego samego autora, też z 1857 roku, wymienia Bärenwalde dwa razy: przy panu i przy pani von Zitzewitz. [187](https://archive.org/details/bub_gb_4rFAAAAAcAAJ/page/n276/mode/1up) Przy pani von Zitzewitz zapisano także Raciniewo. [186](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
+
+Po śmierci Ernsta w 1861 roku dobra się rozeszły. Syna Franza almanach nazywa „dawniejszym” panem na Bińczu. Część przy hucie została przy wdowie. Jej syn Konrad, urodzony w Bińczu w 1848 roku, zmarł w 1882 roku „w domu matki w Bärenwalder Hütte”. Wdowa rozporządzała jednak dużą częścią dóbr. W październiku 1872 roku ogłosiła z Bärenwalde dzierżawę dwóch majątków na dwanaście lat: Ruthenberg, około 2000 mórg roli, i Neuberg, około 1000 mórg. Neuberg to najpewniej późniejszy folwark Neubergen. W lipcu 1875 roku chciała oba majątki sprzedać. Podała wtedy 6000 mórg. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659579/page/n2/mode/1up) [165](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81645539/page/n2/mode/1up) W sierpniu 1883 roku wdowa, podpisana „von Zitzewitz, geb. von Brunn”, ogłosiła w szczecińskiej gazecie, że chce sprzedać dobra Bärenwalde i Ruthenberg, razem 6843 morgi, w tym 2016 mórg lasu. Zachwalała ogród, park, las bukowy i dziesięć minut jazdy do stacji. Dodała, że Bärenwalde jest posiadłością „stuletnią”. Zgadza się to z rokiem 1781, od którego księgi wymieniają von Brunna. [57](https://archive.org/details/gothaischesgenea1919goth) [59](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) [69](https://archive.org/details/jbc.bj.uj.edu.pl.0353_NDIGCZAS042923_103076022) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
 
 29 grudnia 1883 roku wydział powiatowy przesunął granicę. Majątek Pauline von Zitzewitz, 862,86 hektara, oraz grunt jej córki Marie, 92,89 hektara, odłączono od obszaru dworskiego Bärenwalde i przyłączono do obszaru Raciniewo. Od tego dnia dawna huta i dobra przy wsi należały do dwóch różnych jednostek. Tu zaczyna się osobna historia Biernatki. Dlatego liczb ze spisów sprzed 1884 roku i późniejszych nie wolno zestawiać wprost. [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248) [50](https://adamzorib.github.io/biernatka/)
 
@@ -816,6 +820,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **31 V 1735** — W kościele zostaje pochowany Franciszek Teodor Wejher. [4](https://czarne.pl/solectwo-bincze.html)
 
+**14 II 1739** — Starostą w Czarnem jest Ernst Weyher, najpewniej syn Franciszka Teodora. [196](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2025/pages/PL_1_4_3-25_0086.htm) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
+
 **1761** — Na ten rok polska ewidencja datuje kościół. Harnoch podawał 1829, a chorągiewka nosi rok 1592. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [10](https://zabytek.pl/pl/obiekty/bincze-kosciol-par-pw-swietej-rodziny) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
 **9 III 1765** — Pastor Maske zapisuje chrzest swojego syna. [9](https://kpbc.umk.pl/Content/236255/1693_Neustettin_programm_1909_001.pdf#page=18)
@@ -1128,6 +1134,10 @@ Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 
 **Somnitz, Johann Friedrich von** — Dziedzic po matce w 1777 roku.
 
 **Stephani, Jacob** — Pastor z Białogardu, 1660–1697.
+
+**Weiher, Ernst Albrecht von** — Syn starosty Franza, zmarł w 1749 roku. Najpewniej starosta wymieniony w 1739 roku.
+
+**Weiher, Franz Karl von** — Syn starosty Franza, zmarł w 1763 roku. Najpewniej starosta z lat 1754–1762.
 
 **Weiher, Georg Ernst von** — Według atlasu upamiętniony na epitafium, 1683–1716.
 
@@ -1892,6 +1902,15 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 195. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1851](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=285) · DE  
    S. 213 (obraz 285), kronika personalna. — Odczyt ze skanu · XII 2026
+
+196. [Metryka Koronna, Sigillata 25](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2025/pages/PL_1_4_3-25_0086.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. K. 86, 14 II 1739 (dzień na k. 84), starosta Ernst Weyher i granica starostwa hamersztyńskiego ze starostwem białoborskim. — Odczyt ze skanu · XII 2026
+
+197. [Metryka Koronna, Sigillata 27](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2027/pages/PL_1_4_3-27_0311.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. S. 311, 28 VIII 1754 (dzień na s. 310), wspólne prawo do starostwa hamersztyńskiego dla Franciszka i Augusty Karoliny Weyherów. — Odczyt ze skanu · XII 2026
+
+198. [Metryka Koronna, Sigillata 29, lata 1757–1763](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0344.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Franciszek Weyher jako starosta hamersztyński: s. 21, 21 III 1757, s. 108, 28 X 1758, i s. 344, 29 XI 1762. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
