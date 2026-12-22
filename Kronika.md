@@ -373,6 +373,8 @@ Posada w Bińczu wakowała od 1 lipca 1877 roku i ponownie od 1 kwietnia 1881 ro
 
 11 lutego 1914 roku toruńska „Die Presse” doniosła o przyznaniu emerytowanemu nauczycielowi Priebemu z Bińcza Orła Kawalerów Królewskiego Orderu Domowego Hohenzollernów. Czy wszystkie te wiadomości dotyczą Paula? Zgodność miejsca, zawodu i zainteresowań przemawia za połączeniem zwłaszcza wzmianek z lat 1884–1887. W notatce o odznaczeniu brakuje imienia. Jeszcze ostrożniej trzeba czytać wiadomość z 1916 roku. Podano w niej inne imię i inną pisownię nazwiska, „Georg Priede-Bärenwalde”. [26](https://kpbc.umk.pl/Content/168587/PDF/KM_01427_1914_035.pdf#page=6) [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_075_169684) [126](https://archive.org/details/verzeichnisvonfo00richuoft/page/n75/mode/1up) [127](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF%20czarno-bia%C5%82y/34856_cz-b_300.pdf#page=131)
 
+W spisie uczniów gimnazjum w Szczecinku, wydrukowanym w 1902 roku, jest Erich Priebe z Bärenwalde. Chodził do wyższej tercji, klasy dla chłopców w wieku około czternastu lat. Mógł być synem nauczyciela, ale spis nie podaje imienia ani zawodu ojca. To samo nazwisko miał Georg Priebe z listy poległych, urodzony w Bińczu. [169](https://archive.org/details/kpbc.umk.pl.1684_Neustettin_programm_1902_001_235393/page/n60/mode/1up) [160](https://des.genealogy.net/eingabe-verlustlisten/search)
+
 ![Odznaczenie dla nauczyciela, luty 1914 roku](assets/priebe.webp)
 
 Die Presse, nr 35, rubryka wiadomości miejscowych. „Dem Lehrer a. D. Priebe zu Bärenwalde im Kreise Schlochau”. Skrót a. D. oznacza osobę w stanie spoczynku. [26](https://kpbc.umk.pl/Content/168587/PDF/KM_01427_1914_035.pdf#page=6)
@@ -1018,6 +1020,8 @@ Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 
 **Nitz** — Robotnik ze Strzeczony, zginął w styczniu 1893 roku na szosie pod Bińczem.
 
 **Pfefferkorn, Joachim** — Pastor z Pasewalku, w Bińczu około 1600 roku.
+
+**Priebe, Erich** — Uczeń gimnazjum w Szczecinku, spis z 1902 roku.
 
 **Priebe, Georg** — Podoficer, na liście poległych z czerwca 1918 roku.
 
@@ -1715,6 +1719,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 168. [Danziger Zeitung, nr 9221 z 15 VII 1875 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659579/page/n2/mode/1up) · DE  
    Ogłoszenie o sprzedaży dóbr Ruthenberg i Neuberg, 6000 mórg, podpisane „von Zitzewitz, geb. von Brunn”. — Sprawdzono na obrazie strony · XII 2026
+
+169. [Program gimnazjum w Szczecinku (Neustettin), 1902](https://archive.org/details/kpbc.umk.pl.1684_Neustettin_programm_1902_001_235393/page/n60/mode/1up) · DE  
+   S. 59, spis uczniów, klasa O III: „Priebe, Erich-Bärenwalde”. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
