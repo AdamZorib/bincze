@@ -22,6 +22,10 @@ Słownik wywodzi Bińcze od nazwy osobowej Biniek lub Binek. Zaznacza, że nazw�
 
 Z hasła wynika jeszcze jedno. Polska nazwa wsi opiera się na jednym słowie z opisu cudzej granicy. W dokumentach dotyczących samej wsi słownik nie znalazł jej przed 1945 rokiem ani razu. [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
+W pierwszej połowie XV wieku zakon spisywał swoje dochody i ludzi winnych mu służbę. Lotar Weber zestawił z takich ksiąg majątki komturii człuchowskiej. Tutejsza nazwa stoi wśród dóbr lennych, czyli takich, których posiadacze służyli zakonowi. Wsie płacące czynsz mają osobną listę. Zapisał ją jako *Barenwald*. Uznał jednak, że chodzi o Niesewanz, bo po polsku niedźwiedź to po niemiecku Bär. Słownik nazw wiąże tę samą formę z 1437 roku z Bińczem i to jest bardziej prawdopodobne. Ważnym źródłem był spis z lat 1437–1438, lecz przy samych nazwach Weber nie podaje daty. [176](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n379/mode/1up) [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
+
+Był to zły czas. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Cztery lata później we wsiach należących do samego zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Historyk Karl Kasiske przypuszcza, że dobra rycerskie ucierpiały podobnie. Liczb dla Bińcza nie podaje i my ich nie znamy. [177](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
+
 ### Co się stało z dokumentem z 1342 roku?
 
 W 1830 roku Benwitz wspomniał o przywileju dla Bärenwalde z 1342 roku. W 1884 roku miejscowy nauczyciel Priebe napisał w czasopiśmie towarzystwa historycznego rejencji kwidzyńskiej, że wieś wzięła nazwę od „pewnego Beera” i że dlatego najstarsze księgi kościelne piszą *Beerenwalde*. Dodał rzecz najciekawszą. Zakon krzyżacki miał Beerowi zapewnić posiadanie dokumentem, który „jeszcze przed kilku laty” znajdował się we wsi w prywatnych rękach, a „teraz niestety nie daje się już odnaleźć”. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -759,6 +763,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1405** — Najstarszy zapis nazwy Berewalt. [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
 **1437** — Wieś zapisana jako Barenwald. [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
+
+**XV wiek** — Barenwald wśród dóbr lennych komturii człuchowskiej. [176](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n379/mode/1up)
 
 **1511–1512** — Wieś zapisana jako Berwolth. [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
@@ -1764,6 +1770,12 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 175. [Ernst Bahr, Die Verwaltungsgebiete Königlich-Preußens, s. 101 i 157–158](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) · DE  
    „Zeitschrift des Westpreußischen Geschichtsvereins”, z. 74, 1938. S. 157: kościół w Bärenwalde tylko na liście świątyń protestanckich z 1653 roku. S. 101: Bärenwalde wśród wsi szlacheckich w rejestrze z 1682 roku. Samych rejestrów i wizytacji nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+176. [Lotar Weber, Preussen vor 500 Jahren](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n379/mode/1up) · DE  
+   Gdańsk 1878. Komturia człuchowska, s. 368–371. Dobra lenne, s. 368, „Barenwald”. O spisie z lat 1437–1438 i jego lukach początek rozdziału 14. — Odczyt ze skanu · XII 2026
+
+177. [Karl Kasiske, Ordenskomturei Schlochau](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) · DE  
+   Elbing 1937. S. 45–46, najazdy i pustki z 1437 roku. Dobra rycerskie tylko ogólnie, bez nazw wsi. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
