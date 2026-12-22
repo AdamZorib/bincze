@@ -127,6 +127,8 @@ Max Bär streścił w 1911 roku wpisy pruskich ksiąg hipotecznych. Pod numerem 
 
 W 1767 roku podzieliły majątek. Bińcze wzięła Franziska Albertine, zamężna von Somnitz. Jej siostra Sophia Constantia też wyszła za Somnitza, podkomorzego dziedzicznego. Margaretha Veronika zmarła w 1769 roku. Franziska Albertine zmarła w 1777 roku i dobra odziedziczył jej syn Johann Friedrich von Somnitz. Od 1781 roku właścicielem był już Johann Joachim von Brunn. W rubryce hipotek Bär zanotował jeszcze Juliane z domu Marchand, rozwiedzioną żonę Johanna Friedricha. [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
 
+Zimą 1813 roku przez Bärenwalde szło wojsko. 12 lutego z Grudziądza ruszył major von Gleißenberg z pruskim batalionem fizylierów i dwiema bateriami dział. 15 lutego oddział dotarł do Bischofswalde i Bärenwalde. Nazajutrz odpoczywał, bo potrzebowała tego artyleria, a 17 lutego poszedł dalej w stronę Hammersteinu. Autor relacji pisze o silnym mrozie i o gorączce nerwowej, czyli zapewne tyfusie. W okolicy Tucholi i Chojnic chorowały całe gospodarstwa. Czy choroba doszła do Bińcza, nie wspomina. [181](https://archive.org/details/10013897bsb/page/n161/mode/1up)
+
 ![Kto dziedziczył Bińcze](assets/ksiegi.webp)
 
 Max Bär, pozycja 1241. Zestawione fragmenty stron 103 i 104. Krzyżyk „†” poprzedza rok śmierci. Liczba w nawiasie na końcu oznacza tom księgi. [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
@@ -797,6 +799,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1772–1773** — Pruski kataster notuje 38 gospodarzy w Berenwalde. [11](https://www.odessa3.org/collections/land/wprussia/)
 
 **1789** — Topografia Goldbecka: dobra z folwarkiem, młynem wodnym, kościołem parafialnym i 38 dymami. [12](https://archive.org/details/10000859bsb/page/n159/mode/1up)
+
+**15–16 II 1813** — Pruski oddział majora von Gleißenberga staje w Bischofswalde i Bärenwalde. [181](https://archive.org/details/10013897bsb/page/n161/mode/1up)
 
 **1818** — Powstaje powiat człuchowski. Przy hucie szkła mieszka 130 osób. [13](https://www.his-data.de/objekt/1/2/8/5/schlochau%2Ckrs%2Crahmen.htm) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
@@ -1795,6 +1799,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 180. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 15 II 1968 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) · PL  
    Poz. 11, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1966 r. Drogi lokalne powiatu człuchowskiego, s. 7–8. — Odczyt ze skanu · XII 2026
+
+181. [Beiträge zur Geschichte des Jahres 1813, t. 1](https://archive.org/details/10013897bsb/page/n161/mode/1up) · DE  
+   Potsdam 1843, s. 146. Praca wydana bez nazwiska, „von einem höhern Offizier der Preußischen Armee”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
