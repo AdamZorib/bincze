@@ -254,6 +254,8 @@ E. Jacobson, 1868, powiat Schlochau, poz. 8. Zestawione fragmenty stron 126–12
 
 Po Johannie Joachimie von Brunn, właścicielu od 1781 roku, dobra pozostały w rodzinie przez dwa pokolenia. Almanach szlachecki z Gothy podaje, że 14 września 1812 roku urodziła się w Bińczu Pauline Josephine Theodore von Brunn. 2 sierpnia 1830 roku wyszła w Elblągu za Ernsta Friedricha Wilhelma von Zitzewitza, którego almanach nazywa panem na Bińczu. Podręcznik z 1858 roku potwierdza: właściciel v. Zitzewitz. Ernst zmarł w Bińczu w 1861 roku. [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114) [57](https://archive.org/details/gothaischesgenea1919goth) [55](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n343/mode/1up)
 
+Kto był właścicielem między nimi? Imiona podaje wezwanie sądowe z 1836 roku. 27 grudnia 1804 roku Johann Theodor Leopold von Brunn wystawił żonie Reginie z domu Lesse zapis dłużny na 10 000 talarów. W styczniu 1805 roku dług wpisano do księgi hipotecznej Bärenwalde. Dokument potem zaginął i sąd szukał jego posiadacza. W 1836 roku Regina była już wdową. Johann Theodor Leopold był najpewniej synem Johanna Joachima, ojcem Pauline i tym von Brunnem, który w 1826 roku znalazł kamień ze znakami. Pokrewieństwa wezwanie jednak nie podaje. [190](https://archive.org/details/bub_gb_vKwDAAAAcAAJ/page/n573/mode/1up)
+
 Kto był formalnym właścicielem za życia Ernsta? Wykaz dóbr rycerskich Prus z 1857 roku podaje przy Bärenwalde „Frau v. Zitzewitz”, a nie jej męża. To najpewniej Pauline, bo dobra pochodziły z jej rodziny. Drugi spis tego samego autora, też z 1857 roku, podaje Bärenwalde dwa razy: przy panu i przy pani von Zitzewitz. Kto był formalnym właścicielem, nie jest więc pewne. [187](https://archive.org/details/bub_gb_4rFAAAAAcAAJ/page/n276/mode/1up) Przy niej zapisano także Raciniewo. [186](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 W 1848 roku von Zitzewitz z Bärenwalde podpisał z trzema sąsiadami protest przeciw trasie wielkiej Kolei Wschodniej. Rząd chciał poprowadzić ją doliną Noteci na Bydgoszcz. Właściciele żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe, a roboty wstrzymano. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. [178](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
@@ -815,6 +817,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1772–1773** — Pruski kataster notuje 38 gospodarzy w Berenwalde. [11](https://www.odessa3.org/collections/land/wprussia/)
 
 **1789** — Topografia Goldbecka: dobra z folwarkiem, młynem wodnym, kościołem parafialnym i 38 dymami. [12](https://archive.org/details/10000859bsb/page/n159/mode/1up)
+
+**27 XII 1804** — Johann Theodor Leopold von Brunn zapisuje żonie 10 000 talarów na dobrach. [190](https://archive.org/details/bub_gb_vKwDAAAAcAAJ/page/n573/mode/1up)
 
 **II 1807** — Wojska badeńskie i polska legia idą ze Szczecinka przez Człuchów pod Gdańsk. [183](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
 
@@ -1854,6 +1858,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 189. [Strategia Rozwoju Miasta i Gminy Czarne na lata 2016–2022](https://bip.czarne.pl/dokumenty/2813) · PL  
    Załącznik do uchwały nr 0007.16.2016 Rady Miejskiej w Czarnem z 24 II 2016 r. Szkoła na s. 13, zerówka na s. 14, koszt centrum aktywności na s. 27. — Odczyt ze skanu · XII 2026
+
+190. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1836](https://archive.org/details/bub_gb_vKwDAAAAcAAJ/page/n573/mode/1up) · DE  
+   S. 352–353. Wezwanie wyższego sądu krajowego w Kwidzynie z 28 czerwca 1836 r. w sprawie zaginionego dokumentu, „Allodial-Ritter-Gut Bärenwalde Nro. 2”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
