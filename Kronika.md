@@ -593,6 +593,10 @@ W 1948 roku Bińcze było jedną z ośmiu gromad gminy Cierznie, obok Cierzni, D
 
 W tych samych latach wieś przeszła próbę kolektywizacji. Rolniczy zespół spółdzielczy imienia Zjednoczenia w Bińczu figuruje w marcu 1957 roku na liście spółdzielni postawionych w stan likwidacji. Gorzelnia pozostała państwowa. W 1948 roku informator oznaczył ją skrótem P. P., a w 1961 roku dziennik urzędowy nazwał ją Gorzelnią PGR Bińcze. [115](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106109912) [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS017020_1948_001) [118](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153)
 
+W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać usługi dla całej okolicy. Bińcze znalazło się na tej liście przy Barkowie, razem z Chrząstkowem i Uniechowem. Przewidywano w nich między innymi ośmioklasową szkołę, przedszkole, ośrodek zdrowia, pocztę i wodociąg. Co z tego planu wykonano w Bińczu, uchwała nie mówi. [179](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
+
+Spis dróg lokalnych według stanu z końca 1966 roku prowadzi z Bińcza w trzy strony: przez Ostrów do Cierzni, przez Rogowo do Uniechowa i do Biskupnicy. [180](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up)
+
 Uchwałą z 29 września 1971 roku Bińcze wyłączono z gromady Barkowo i przyłączono do gromady Czarne, ze skutkiem od przełomu roku. Stąd w gminnej historii zdanie „od roku 1972 w gminie Czarne”. Samą gminę powołała uchwała z 9 grudnia 1972 roku. Weszły do niej Biernatka, Bińcze, Domisław, Krzemieniewo, Nadziejewo, Raciniewo, Sierpowo, Sokole i Wyczechy. Olszanowo zostało w gminie Rzeczenica. Te zmiany mają praktyczny skutek. Protokołów dotyczących jednej drogi lub szkoły można szukać w aktach kilku różnych rad. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2) [4](https://czarne.pl/solectwo-bincze.html) [119](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [120](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
 ### Szkoła dla dorosłych w domu zakonnym
@@ -899,6 +903,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **26 III 1960** — Orzeczenie o wpisie kościoła do rejestru zabytków. [117](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106116129) [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze)
 
 **30 VIII 1961** — Eksmisja seminarium. Budynek przejmuje szkoła. [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436)
+
+**19 IV 1967** — Bińcze wśród wsi wybranych do rozbudowy usług. [179](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
 **29 IX 1971** — Bińcze przechodzi z gromady Barkowo do gromady Czarne. [119](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
@@ -1783,6 +1789,12 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 178. [Berliner Revolutions-Chronik: Darstellung der Berliner Bewegungen im Jahre 1848](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up) · DE  
    Rozdział z 20–26 czerwca, s. 559. „Offener Protest” z powiatu człuchowskiego w sprawie trasy Ostbahn. Podpisy: „v. Rohr auf Brummensee. v. Versen auf Schönwerder. Carl Wien auf Breitenfelde. v. Zitzewitz auf Bärenwalde”. — Odczyt ze skanu · XII 2026
+
+179. [Dziennik Urzędowy WRN w Koszalinie, nr 6 z 1 VII 1967 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up) · PL  
+   Poz. 27, uchwała Prezydium WRN nr 65/965/67 z 19 IV 1967 r. o sieci osadniczej. Załącznik 1 z wykazem miejscowości na s. 2, załącznik 2 z wykazem urządzeń na s. 4–5. — Odczyt ze skanu · XII 2026
+
+180. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 15 II 1968 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) · PL  
+   Poz. 11, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1966 r. Drogi lokalne powiatu człuchowskiego, s. 7–8. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
