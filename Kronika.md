@@ -226,6 +226,8 @@ Sumę policzyliśmy sami. W samym Bińczu ewangelicy i katolicy dają razem 154 
 
 Jacobson podaje też wspólny areał: 11 451,45 morgi magdeburskiej, czyli nieco ponad 2900 hektarów. Gminna strona ma w tym miejscu 11 541,45. To zapewne przestawione cyfry. Policję sprawowało dominium, szkoła była na miejscu, sprawy sądowe prowadziła komisja w Czarnem, a najbliższa poczta mieściła się w Barkowie. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) [4](https://czarne.pl/solectwo-bincze.html)
 
+W styczniu 1857 roku uczył w Bińczu Neumann. Rejencja wpisała go na listę ewangelickich nauczycieli, którzy mogli przygotowywać chłopców do seminarium nauczycielskiego. Z parafii człuchowskiej były na niej tylko dwa nazwiska. Imienia lista nie podaje. [174](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up)
+
 Przez dobra biegła już wtedy bita droga. Od 1 grudnia 1863 roku na szosie powiatowej z Debrzna przez Czarne do granicy Pomorza pobierano opłaty w trzech miejscach: w Strzeczonie, przy hucie Bärenwalde i w samym Bińczu. Tak podaje tekst obwieszczenia. Rejestr tego samego rocznika ma na trzecim miejscu nie Bärenwalde, lecz *Hasselberg*. Możliwe, że to rejestr ma rację. Od huty do wsi jest kilka kilometrów, a każdy punkt pobierał opłatę za półtorej mili, czyli ponad jedenaście. [147](https://archive.org/details/pbc.gda.pl.Register_75155/page/n7/mode/1up) [63](https://archive.org/details/pbc.gda.pl.Nr_47_75012)
 
 ![Bińcze i huta w dwóch wierszach](assets/statystyka.webp)
@@ -785,6 +787,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **2 VIII 1830** — Pauline von Brunn, urodzona w Bińczu, wychodzi za Ernsta von Zitzewitza. [57](https://archive.org/details/gothaischesgenea1919goth)
 
 **1852–1853** — Bińcze przechodzi do parafii w Olszanowie. Źródła różnią się co do roku. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [47](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=600)
+
+**I 1857** — Nauczyciel Neumann przygotowuje kandydatów do seminarium. [174](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up)
 
 **1858** — Podręcznik adresowy: dobra von Zitzewitza, fabryka szkła, smolarnia i podleśnictwo. [55](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n343/mode/1up)
 
@@ -1744,6 +1748,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 173. [J. E. Laube, Haupt-Register zum Amts-Blatt für den Regierungs-Bezirk Marienwerder, 1811–1836](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n43/mode/1up) · DE  
    Chojnice 1838, s. 32, hasło „Einpfarrungs-Decret”. Samego dekretu nie widzieliśmy. — Odczyt ze skanu · XII 2026
+
+174. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1857](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up) · DE  
+   S. 22–23, wykaz ze stycznia 1857 roku: ewangeliccy nauczyciele, którzy mogą przygotowywać kandydatów do seminarium. Nr 16: „Neumann in Bärenwalde, Kirchspiels Schlochau”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
