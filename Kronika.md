@@ -286,6 +286,8 @@ W 1823 roku w dobrach wybuchł pożar. Spłonęły stodoła i dwa budynki dla
 
 Dwór najpewniej chciał ulepszyć łąki. W 1838 roku dobra Bärenwalde koło Hammersteinu były związane ze spółką akcyjną do melioracji łąk, z zarządem w Słupsku. Akcja kosztowała 15 talarów. Wiosną inspektor Hennig miał objechać grunty członków i ustalić na miejscu, gdzie odwadniać, a gdzie nawadniać. Bińcze zapisano jako ostatni przystanek. Nazwiska właściciela ogłoszenie nie podaje. Czy prace przeprowadzono, nie wiemy. [192](https://www.digitale-sammlungen.de/de/view/bsb10795748?page=209)
 
+Pod odezwą z powiatu człuchowskiego z 26 marca 1848 roku jest podpis właściciela dóbr von Zitzewitza, najpewniej tego z Bińcza. Tydzień po walkach w Berlinie sygnatariusze żądali, żeby nowe prawo wyborcze powstało na wspólnych obradach króla i sejmu. Protestowali przeciw wydaniu go od razu, bez sejmu. [228](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=17)
+
 W 1848 roku von Zitzewitz z Bärenwalde podpisał z trzema sąsiadami protest przeciw trasie wielkiej Kolei Wschodniej. Rząd chciał poprowadzić ją doliną Noteci na Bydgoszcz. Właściciele żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe, a roboty wstrzymano. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. [178](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
 
 Wiosną tego samego roku von Zitzewitz dał pięć talarów dla żołnierzy ciężko rannych w Berlinie 18 i 19 marca, w walkach z powstańcami. Pieniądze zebrał von Rohr z dóbr Crummensee. To najpewniej sąsiad z Krzemieniewa, który podpisał ten sam protest. [201](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=998) [178](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
@@ -2084,6 +2086,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 227. [Amtsblatt des Reichs-Postamts, 1882](https://www.digitale-sammlungen.de/de/view/bsb11501996?page=398) · DE  
    „Die Postagentur in Bärenwalde (Westpr.) ist aufgehoben.” — Odczyt ze skanu · XII 2026
+
+228. [Königlich privilegirte Berlinische Zeitung, 1 IV 1848](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=17) · DE  
+   Odezwa z powiatu człuchowskiego z 26 III 1848 r., podpisy właścicieli dóbr i mieszczan. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
