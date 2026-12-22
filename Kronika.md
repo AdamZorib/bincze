@@ -304,7 +304,13 @@ Linię zbudowała Pomorska Kolej Centralna, *Pommersche Centralbahn*. 1 listopad
 
 Dziennik urzędowy rejencji pokazuje pierwsze tygodnie z bliska. Jeszcze w październiku 1877 roku gazeta zapowiadała otwarcie na 1 grudnia. Ostatecznie dyrekcja Kolei Wschodniej ogłosiła dzień 16 stycznia 1878 roku i rozkład: dwa pociągi mieszane, towarowo-osobowe, dziennie w każdą stronę, z wagonami drugiej, trzeciej i czwartej klasy. Bärenwalde było przystankiem i na razie przyjmowało tylko podróżnych. Przesyłki wagonowe dopuszczono od 1 lutego. Zanim to nastąpiło, między Bińczem a Czarnem osunął się nasyp i podróżni przesiadali się w miejscu uszkodzenia. [67](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665436) [65](https://archive.org/details/pbc.gda.pl.Nr_04_74352) [66](https://archive.org/details/pbc.gda.pl.Nr_06_74354)
 
+Pieniądze na tę kolej zbierano już zimą z 1869 na 1870 rok. Na liście udziałowców jest panna Marie von Zitzewitz z Bińcza z kwotą trzech tysięcy talarów. Czy zapłaciła, nie wiemy, bo wielu podpisanych po cichu zwolniono z wpłaty. [219](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=63)
+
+Niecały miesiąc przed otwarciem linii, 20 grudnia 1877 roku, sąd z Czarnego miał licytować w Bińczu sprzęt budowlany: 32 wagoniki, taczki, ponad kilometr starych szyn oraz kuźnię ze stajnią postawioną z desek na terenie kolei. Czyje to było, nie wiemy. [217](https://www.digitale-sammlungen.de/de/view/bsb11355009?page=391)
+
 Wiosną 1888 roku ten sam odcinek przerwała powódź, a ruch przywrócono pod koniec czerwca. Jesienią 1890 roku trwały roboty ziemne pod drugi tor. 9 października koło Bińcza lora z ładunkiem złamała nogę robotnikowi, którego odwieziono aż do Szczecinka, bo w Czarnem nie było szpitala. W lipcu 1891 roku dwie kompanie 1. Pułku Kolejowego doszły z układaniem szyn do Bińcza. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690221) [78](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392231) [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_157_245725)
+
+W wyborach 1893 roku mieszkańcy Neubergen, dzisiejszego Przygórza, głosowali w Heinrichswalde, a nie razem z Bińczem. Złożono na to skargę. Komisja parlamentu uznała, że jeśli kolonia należy do dóbr Bińcze, podział był niezgodny z prawem. Kazała to sprawdzić. Miała wtedy cztery domy i 76 mieszkańców. [218](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=777)
 
 Za koleją przyszła poczta. 15 grudnia 1885 roku dotychczasowy punkt pomocniczy zastąpiła agencja pocztowa „Bärenwalde (Westpreußen)”, położona dwa kilometry na południe od stacji, czyli we wsi. W styczniu 1886 roku otwarto przy niej placówkę telegraficzną. [72](https://archive.org/details/pbc.gda.pl.Nr_51_75649) [73](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_020_138963)
 
@@ -642,6 +648,8 @@ Powiat człuchowski zmieniał w tych latach województwa. Od lipca 1945 roku nal
 W 1948 roku Bińcze było jedną z ośmiu gromad gminy Cierznie, obok Cierzni, Domisławia, Krzemieniewa, Prusinowa, Rozwor, Sokola i Sierpowa. Jesienią 1954 roku gminy zastąpiono mniejszymi gromadami. W powiecie utworzono ich dwadzieścia dwie. Gromada Bińcze objęła Bińcze, Biernatkę i Olszanowo. Pięć lat później każda z tych wsi trafiła gdzie indziej. Uchwałami z 30 września 1959 roku Biernatkę włączono do Wyczech, Olszanowo do Rzeczenicy, a samo Bińcze do Barkowa. Uchwały weszły w życie 31 grudnia 1959 roku. Opracowanie historyka podaje 1 stycznia 1960 roku. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2) [60](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [116](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
 
 W tych samych latach wieś przeszła próbę kolektywizacji. Rolniczy zespół spółdzielczy imienia Zjednoczenia w Bińczu figuruje w marcu 1957 roku na liście spółdzielni postawionych w stan likwidacji. Gorzelnia pozostała państwowa. W 1948 roku informator oznaczył ją skrótem P. P., a w 1961 roku dziennik urzędowy nazwał ją Gorzelnią PGR Bińcze. [115](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106109912) [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS017020_1948_001) [118](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153)
+
+Wiosną 1948 roku Bińcze było najpewniej siedzibą zespołu państwowych majątków. Należała do niego Biskupnica, gdzie zamierzano wyremontować gorzelnię. Gazeta wydrukowała nazwę wsi jako „Binicz”. Powiat i sąsiedztwo Biskupnicy wskazują na Bińcze. [220](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-087718_253791/page/n4/mode/1up)
 
 Spis telefonów na 1954 rok wymienia w centrali Bińcze dziewięć numerów. Pod nagłówkiem „Państwowe Gospodarstwa Rolne” stoją cztery: kancelaria, gorzelnia, tartak i majątek Stara Huta, czyli dzisiejsza Biernatka. Pozostałe należały do gminnej kasy spółdzielczej, gminnej spółdzielni „Samopomoc Chłopska”, dworca, rolniczego zespołu spółdzielczego „Zjednoczenie” i sołtysa. Centrala działała od ósmej do piętnastej. Szkoły ani domu zakonnego w spisie nie ma. To znaczy tylko tyle, że nie zapisano przy nich telefonu. [207](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n28/mode/1up) [50](https://adamzorib.github.io/biernatka/)
 
@@ -2007,6 +2015,18 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 216. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 1971 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up) · PL  
    S. 2, poz. 87. Uchwała Prezydium WRN nr 81/740/71 z 8 XII 1971 r. o obniżonych stawkach podatku gruntowego. Gromada Barkowo (w druku „Borkowo”): 135 zł. — Odczyt ze skanu · XII 2026
+
+217. [Der Berggeist, 1877 r.](https://www.digitale-sammlungen.de/de/view/bsb11355009?page=391) · DE  
+   Ogłoszenie sądu w Hammerstein o licytacji 20 grudnia w Baerenwalde w powiecie człuchowskim. Ogłoszenie zaczyna się na końcu jednej kolumny i kończy na s. 387. — Odczyt ze skanu · XII 2026
+
+218. [Haus der Abgeordneten 1894, druk nr 85, skargi na wybory w powiecie człuchowskim](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=777) · DE  
+   Skarga 14: kolonia Neubergen, cztery domy i 76 mieszkańców, przydzielona do okręgu Heinrichswalde. — Odczyt ze skanu · XII 2026
+
+219. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=63) · DE  
+   S. 37–57. Poz. 456: panna Marie von Zitzewitz, Bärenwalde, 3000 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+
+220. [Ilustrowany Kurier Polski z 18 IV 1948 r.](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-087718_253791/page/n4/mode/1up) · PL  
+   Ogłoszenie Państwowych Nieruchomości Ziemskich w Koszalinie o remoncie gorzelń: „Biskupnica, powiat Człuchów, zespół Binicz”. Powtórzone 21 IV. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
