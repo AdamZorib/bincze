@@ -276,6 +276,8 @@ Wiosną tego samego roku von Zitzewitz dał pięć talarów dla żołnierzy cię
 
 W sierpniu 1851 roku właściciela dóbr von Zitzewitza z Bärenwalde zatwierdzono jako dyrektora specjalnego towarzystwa ubezpieczeń w Schwedt. Ubezpieczało ono od gradu i od pożaru ruchomości. [195](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=285)
 
+W październiku 1852 roku von Zitzewitz, właściciel dóbr rycerskich w Bärenwalde, był na liście trzydziestu wyborców, którzy mieli wybrać posła do Pierwszej Izby, wyższej izby pruskiego parlamentu. O miejscu na liście decydowały podatki. Zitzewitz płacił rocznie 167 talarów i 10 srebrnych groszy podatku gruntowego oraz 180 talarów dochodowego. Był piąty na liście, a drugi wśród wyborców z powiatu człuchowskiego. [210](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=326)
+
 Kto był formalnym właścicielem za życia Ernsta, nie jest pewne. Wykaz dóbr rycerskich z 1857 roku podaje przy Bärenwalde „Frau v. Zitzewitz”, najpewniej Pauline, bo dobra pochodziły z jej rodziny. Drugi spis tego samego autora, też z 1857 roku, wymienia Bärenwalde dwa razy: przy panu i przy pani von Zitzewitz. [187](https://archive.org/details/bub_gb_4rFAAAAAcAAJ/page/n276/mode/1up) Przy pani von Zitzewitz zapisano także Raciniewo. [186](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 Po śmierci Ernsta w 1861 roku dobra się rozeszły. Syna Franza almanach nazywa „dawniejszym” panem na Bińczu. Część przy hucie została przy wdowie. Jej syn Konrad, urodzony w Bińczu w 1848 roku, zmarł w 1882 roku „w domu matki w Bärenwalder Hütte”. Wdowa rozporządzała jednak dużą częścią dóbr. W październiku 1872 roku ogłosiła z Bärenwalde dzierżawę dwóch majątków na dwanaście lat: Ruthenberg, około 2000 mórg roli, i Neuberg, około 1000 mórg. Neuberg to najpewniej późniejszy folwark Neubergen. W lipcu 1875 roku chciała oba majątki sprzedać. Podała wtedy 6000 mórg. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659579/page/n2/mode/1up) [165](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81645539/page/n2/mode/1up) W sierpniu 1883 roku wdowa, podpisana „von Zitzewitz, geb. von Brunn”, ogłosiła w szczecińskiej gazecie, że chce sprzedać dobra Bärenwalde i Ruthenberg, razem 6843 morgi, w tym 2016 mórg lasu. Zachwalała ogród, park, las bukowy i dziesięć minut jazdy do stacji. Dodała, że Bärenwalde jest posiadłością „stuletnią”. Zgadza się to z rokiem 1781, od którego księgi wymieniają von Brunna. [57](https://archive.org/details/gothaischesgenea1919goth) [59](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) [69](https://archive.org/details/jbc.bj.uj.edu.pl.0353_NDIGCZAS042923_103076022) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
@@ -631,6 +633,8 @@ W styczniu 1947 roku na liście przedsiębiorstw przechodzących na własność 
 
 Dwa pobliskie majątki dostały wtedy nowe nazwy. Nowa Góra, dawniej Neubergen, została urzędowo Przygórzem, a Dziesięcinów, dawniej Zehnruthen, Wygonkami. Szczeciński dziennik ogłosił tę zmianę w czerwcu 1950 roku. [172](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
 
+W maju 1951 roku wagi i odważniki z gminy Cierznie, a więc i z Bińcza, miano sprawdzać w Lędyczku. Wyznaczono na to trzy dni, od 15 do 17 maja. Za używanie niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [211](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
+
 W kwietniu 1952 roku gazety drukowały długie listy zakładów, które przysłały Bolesławowi Bierutowi życzenia i zobowiązania na sześćdziesiąte urodziny. Są wśród nich PGR Bińcze i stacja kolejowa w Bińczu. Co zobowiązały się zrobić, lista nie podaje. [205](https://archive.org/details/bc.wbp.lodz.pl.GlosRobotniczy1952nr089_z_111111/page/n1/mode/1up)
 
 Powiat człuchowski zmieniał w tych latach województwa. Od lipca 1945 roku należał do pomorskiego ze stolicą w Bydgoszczy, od maja 1946 roku do szczecińskiego, od czerwca 1950 roku do koszalińskiego. W marcu 1949 roku rada powiatowa prosiła o powrót do Bydgoszczy. Wniosku nie uwzględniono. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
@@ -641,13 +645,15 @@ W tych samych latach wieś przeszła próbę kolektywizacji. Rolniczy zespół s
 
 Spis telefonów na 1954 rok wymienia w centrali Bińcze dziewięć numerów. Pod nagłówkiem „Państwowe Gospodarstwa Rolne” stoją cztery: kancelaria, gorzelnia, tartak i majątek Stara Huta, czyli dzisiejsza Biernatka. Pozostałe należały do gminnej kasy spółdzielczej, gminnej spółdzielni „Samopomoc Chłopska”, dworca, rolniczego zespołu spółdzielczego „Zjednoczenie” i sołtysa. Centrala działała od ósmej do piętnastej. Szkoły ani domu zakonnego w spisie nie ma. To znaczy tylko tyle, że nie zapisano przy nich telefonu. [207](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n28/mode/1up) [50](https://adamzorib.github.io/biernatka/)
 
-Jesienią 1954 roku nowej gromadzkiej radzie w Bińczu wyznaczono dziewięciu członków. Tyle samo miały Cierznie, a Przechlewo dwudziestu dwóch. [206](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109765/page/n1/mode/1up) W tym samym czasie przewóz ładunków wagonowych między Szczecinkiem a Bińczem przejęła od kolei Państwowa Komunikacja Samochodowa. Koleją miały nadal jeździć między innymi przesyłki zbyt długie lub zbyt ciężkie na samochód. [208](https://archive.org/details/pbc.gda.pl.Nr_021_114010/page/n2/mode/1up)
+Jesienią 1954 roku nowej gromadzkiej radzie w Bińczu wyznaczono dziewięciu członków. Tyle samo miały Cierznie, a Przechlewo dwudziestu dwóch. [206](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109765/page/n1/mode/1up) W tym samym czasie przewóz ładunków wagonowych między Szczecinkiem a Bińczem przejęła od kolei Państwowa Komunikacja Samochodowa. Koleją miały nadal jeździć między innymi przesyłki zbyt długie lub zbyt ciężkie na samochód. [208](https://archive.org/details/pbc.gda.pl.Nr_021_114010/page/n2/mode/1up) W grudniu 1957 roku gromadzkiej radzie w Bińczu wyznaczono już piętnaście miejsc. [212](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038477_106109932/page/n1/mode/1up)
 
 W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać usługi dla całej okolicy. Bińcze znalazło się na tej liście przy Barkowie, razem z Chrząstowem i Uniechowem. Przewidywano w nich między innymi ośmioklasową szkołę, przedszkole, ośrodek zdrowia, pocztę i wodociąg. Co z tego planu wykonano w Bińczu, uchwała nie mówi. [179](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
 W spisie dróg lokalnych z końca 1966 roku trzy trasy zaczynają się lub kończą w Bińczu: przez Ostrów do Cierzni, przez Rogowo do Uniechowa i do Biskupnicy. Dwie kolejne, z Gwieździna i z Chrząstowa, dochodziły do szosy państwowej pod wsią. [180](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up)
 
 Uchwałą z 29 września 1971 roku Bińcze wyłączono z gromady Barkowo i przyłączono do gromady Czarne, ze skutkiem od przełomu roku. Stąd w gminnej historii zdanie „od roku 1972 w gminie Czarne”. Samą gminę powołała uchwała z 9 grudnia 1972 roku. Weszły do niej Biernatka, Bińcze, Domisław, Krzemieniewo, Nadziejewo, Raciniewo, Sierpowo, Sokole i Wyczechy. Olszanowo zostało w gminie Rzeczenica. Te zmiany mają praktyczny skutek. Protokołów dotyczących jednej drogi lub szkoły można szukać w aktach kilku różnych rad. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2) [4](https://czarne.pl/solectwo-bincze.html) [119](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [120](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+Od 1 stycznia 1972 roku rolnicy indywidualni z Bińcza płacili obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara przeliczeniowego gruntów ornych. Obniżono ją tam, gdzie wcześniej obowiązywały niższe dostawy zboża, ziemniaków i zwierząt rzeźnych. Uchwała trzymała się podziału z 1971 roku, dlatego Bińcze liczono w niej jeszcze do gromady Barkowo. [216](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
 ### Szkoła dla dorosłych w domu zakonnym
 
@@ -882,6 +888,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **VIII 1851** — Von Zitzewitz dyrektorem w towarzystwie ubezpieczeń od gradu i ognia. [195](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=285)
 
+**6 X 1852** — Von Zitzewitz na liście wyborców do Pierwszej Izby. [210](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=326)
+
 **1852–1853** — Bińcze przechodzi do parafii w Olszanowie. Źródła różnią się co do roku. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [47](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=600)
 
 **ok. 1856** — Wykaz dóbr rycerskich podaje przy Bińczu panią von Zitzewitz. [186](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
@@ -985,6 +993,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **30 VIII 1961** — Eksmisja seminarium. Budynek przejmuje szkoła. [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436)
 
 **19 IV 1967** — Bińcze wśród wsi wybranych do rozbudowy usług. [179](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
+
+**1 I 1968** — Metryki z gromady Barkowo, w tym z Bińcza, prowadzi urząd w Debrznie. [214](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
 
 **29 IX 1971** — Bińcze przechodzi z gromady Barkowo do gromady Czarne. [119](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
@@ -1221,6 +1231,8 @@ Z ksiąg ewangelickich zachowało się niewiele. Niemiecki wykaz podaje, że ksi
 W Archiwum Diecezji Koszalińsko-Kołobrzeskiej zachowała się jedna księga, sygnatura **1, Bińcze**: chrzty, śluby i zgony z lat 1902–1926. Ma 251 stron, brakuje jej ostatnich kart. Jest zdigitalizowana i udostępniana na miejscu tylko w postaci cyfrowej. Archiwum wykonuje też kwerendy na zlecenie. [49](https://czasopisma.kul.pl/index.php/abmk/article/view/18379)
 
 W aktach cywilnych szukaj **Standesamt Loosen**, czyli urzędu stanu cywilnego w Łoży. Zachowało się niewiele: urodzenia z lat 1903–1905, małżeństwa z 1939 roku oraz zgony z 1876 i 1939 roku w archiwum w Słupsku, urodzenia z 1939 roku w USC w Człuchowie, a roczniki 1940–1943 w Berlinie. Uwaga na lata około 1905–1912. Spis z 1905 roku i leksykon Meyersa przypisują wtedy Bińcze do urzędu w **Gotzkau**, czyli Gockowie. [48](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [30](https://agoff.de/?p=94682) [28](https://www.meyersgaz.org/place/10108074) [53](http://www.territorial.de/pommern/schlocha/loosen.htm)
+
+Od 1 stycznia 1968 roku księgi dla gromady Barkowo, do której należało wtedy Bińcze, prowadził urząd stanu cywilnego w Debrznie. [214](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up) Uchwała o urzędach z końca 1959 roku Barkowa nie wymienia. Gdzie zapisywano mieszkańców Bińcza w latach 1960–1967, nie ustaliliśmy. [213](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) W sierpniu 1969 roku ogłoszono, że dla gromady Barkowo założono ewidencję gruntów. Może pomóc w szukaniu powojennych właścicieli ziemi. [215](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
 
 Przy pierwszym kontakcie z archiwum podaj nazwisko w znanych wariantach, imię, wyznanie, rodzaj zdarzenia i przybliżony rok. Dopisz *Bärenwalde, Kreis Schlochau*. Sam leksykon Meyersa zna drugie Bärenwalde, w Saksonii. [28](https://www.meyersgaz.org/place/10108074)
 
@@ -1974,6 +1986,27 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 209. [Główny Urząd Statystyczny, ludność miejscowości statystycznych, 1988–2011](https://bdl.stat.gov.pl/bdl/start) · PL  
    Bank Danych Lokalnych, Bińcze, identyfikator 0742486: 571 osób w spisie z 1988 r. i 501 w spisie z 2002 r. Bank podaje pierwszą liczbę pod rokiem 1998, bo spis z 1988 r. przeliczono na podział terytorialny z 1 I 1998 r. Rok 2011, 486 osób: arkusz GUS „Ludność w miejscowościach statystycznych”, NSP 2011. Odczytano przez interfejs programistyczny banku i z arkusza. — Sprawdzono ze źródłem · XII 2026
+
+210. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1852, dodatek nadzwyczajny do nr 40](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=326) · DE  
+   6 X 1852, s. 6–7 dodatku (obrazy 326–327). Lista wyborców 10. okręgu do Pierwszej Izby, poz. 5: „v. Zitzewitz, Rittergutsbes. auf Baernwalde”, podatek gruntowy 167 talarów 10 srebrnych groszy, dochodowy 180 talarów, razem 347 talarów 10 srebrnych groszy. — Odczyt ze skanu · XII 2026
+
+211. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 1951 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up) · PL  
+   S. 3–4, poz. 13. Zarządzenie Naczelnika Okręgowego Urzędu Miar w Poznaniu z 14 IV 1951 r. o legalizacji narzędzi mierniczych. Gmina Cierznie: Lędyczek (w druku „Lendyczek”), 15–17 V. — Odczyt ze skanu · XII 2026
+
+212. [Dziennik Urzędowy WRN w Koszalinie, nr 11 z 7 XII 1957 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038477_106109932/page/n1/mode/1up) · PL  
+   S. 1–2, poz. 45. Uchwała Powiatowej Rady Narodowej w Człuchowie nr 31/V/57 z 2 XII 1957 r. o liczbie członków gromadzkich rad narodowych. Bińcze (w druku „Bincze”): 15. — Odczyt ze skanu · XII 2026
+
+213. [Dziennik Urzędowy WRN w Koszalinie, nr 12 z 31 XII 1959 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) · PL  
+   Poz. 60, uchwała Prezydium WRN nr XXXI/334 z 31 XII 1959 r. o rejonowych urzędach stanu cywilnego. § 3 pkt 2: urząd w Czarnem dla miasta oraz gromad Wyczechy i Sierpowo. § 17: wspólne księgi. § 21: w życie od 1 I 1960 r. — Odczyt ze skanu · XII 2026
+
+214. [Dziennik Urzędowy WRN w Koszalinie, nr 5 z 31 V 1968 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up) · PL  
+   Poz. 29, uchwała Prezydium WRN nr 80/1195/67 z 6 XII 1967 r. § 3 pkt 3: urząd stanu cywilnego w Debrznie dla miasta oraz gromad Debrzno i Barkowo. § 22: w życie od 1 I 1968 r. — Odczyt ze skanu · XII 2026
+
+215. [Dziennik Urzędowy WRN w Koszalinie, nr 11 z 1969 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up) · PL  
+   S. 2, poz. 91. Obwieszczenie Wydziału Rolnictwa i Leśnictwa Prezydium WRN z 25 VIII 1969 r. o założeniu ewidencji gruntów, między innymi dla gromady Barkowo. — Odczyt ze skanu · XII 2026
+
+216. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 1971 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up) · PL  
+   S. 2, poz. 87. Uchwała Prezydium WRN nr 81/740/71 z 8 XII 1971 r. o obniżonych stawkach podatku gruntowego. Gromada Barkowo (w druku „Borkowo”): 135 zł. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
