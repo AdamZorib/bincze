@@ -119,7 +119,7 @@ W kościele wisiało epitafium z portretem. Fotografia wydrukowana w powiatowym 
 
 Fotografia z działu „Die Heimat im Bilde” powiatowego kalendarza na 1932 rok, s. 83. Autor zdjęcia nieznany. Pod portretem kartusz z inskrypcją, na zdjęciu nieczytelną. [6](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/86/)
 
-Inne źródła mówią w tym miejscu o Franciszku Wejherze. Gmina pisze, że na początku XVIII wieku wieś należała do starosty hamersztyńskiego, czyli czarneńskiego, Franciszka Teodora Wejhera, pochowanego w kościele w Bińczu 31 maja 1735 roku. Karta cmentarza przykościelnego z 1992 roku przypisuje właśnie jemu epitafium „znane z przedwojennej fotografii”. Podpis z 1932 roku jest starszy i bliższy przedmiotowi, więc jemu dajemy pierwszeństwo. Możliwe też, że w kościele były dwie tablice. Karta dodaje, że przy przebudowie świątyni epitafia wywieziono. Dokąd, nie podaje. Według atlasu epitafium Franciszka oglądano jeszcze po wojnie. [4](https://czarne.pl/solectwo-bincze.html) [51](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze-cmentarz.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
+Inne źródła mówią w tym miejscu o Franciszku Wejherze. Gmina pisze, że na początku XVIII wieku wieś należała do starosty hamersztyńskiego, czyli czarneńskiego, Franciszka Teodora Wejhera, pochowanego w kościele w Bińczu 31 maja 1735 roku. Że był starostą, potwierdza rejestr królewskiej kancelarii. 27 listopada 1714 roku prawo do starostwa dostała wspólnie z nim żona, Albertyna z Jackowskich. O Bińczu ani o pochówku ten wpis nie mówi. [193](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) Karta cmentarza przykościelnego z 1992 roku przypisuje właśnie jemu epitafium „znane z przedwojennej fotografii”. Podpis z 1932 roku jest starszy i bliższy przedmiotowi, więc jemu dajemy pierwszeństwo. Możliwe też, że w kościele były dwie tablice. Karta dodaje, że przy przebudowie świątyni epitafia wywieziono. Dokąd, nie podaje. Według atlasu epitafium Franciszka oglądano jeszcze po wojnie. [4](https://czarne.pl/solectwo-bincze.html) [51](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze-cmentarz.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
 ### Siostry dzielą majątek
 
@@ -1123,7 +1123,7 @@ Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 
 
 **Weiher, Georg Ernst von** — Według atlasu upamiętniony na epitafium, 1683–1716.
 
-**Wejher, Franciszek Teodor** — Starosta czarneński, pochowany w Bińczu w 1735 roku.
+**Wejher, Franciszek Teodor** — Starosta czarneński, wymieniony w 1714 roku. Według gminy pochowany w Bińczu w 1735 roku.
 
 **Wilckens / Wilkens** — Właściciel dóbr w 1887 roku, naczelnik obwodu Łoża. Najpewniej Hans Wilkens. Z jego rodziną wiąże się budowę pałacu.
 
@@ -1875,6 +1875,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 192. [Amts-Blatt der Königlichen Regierung zu Cöslin, 1838, ogłoszenia](https://www.digitale-sammlungen.de/de/view/bsb10795748?page=209) · DE  
    S. 101–102 (obrazy 209–210). Hennigscher Wiesen-Meliorations-Actien-Verein: „Baerenwalde bei Hammerstein”. — Odczyt ze skanu · XII 2026
+
+193. [Metryka Koronna, Sigillata 18, lata 1712–1716](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. S. 102, 27 XI 1714, Franciszek Teodor Weyher starostą hamersztyńskim, prawo wspólne do starostwa dla jego żony Albertyny Jackowskiej. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
