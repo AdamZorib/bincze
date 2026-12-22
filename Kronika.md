@@ -1047,7 +1047,7 @@ Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 
 
 **Brillowski, dr** — Opisał grób i kamień ze znakami znalezione w 1826 roku.
 
-**Brunn, von** — Właściciel dóbr w 1826 roku, znalazca kamienia. Imienia raport nie podaje.
+**Brunn, von** — Właściciel dóbr w 1826 roku, znalazca kamienia. Imienia raport nie podaje. Najpewniej Johann Theodor Leopold.
 
 **Brunn, Johann Joachim von** — Właściciel dóbr od 1781 roku, w 1789 roku baron i patron kościoła.
 
