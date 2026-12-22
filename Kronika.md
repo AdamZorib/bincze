@@ -279,7 +279,11 @@ Thorner Presse z 3 września 1899 roku. „Das Rittergut Bärenwalde (Dorf) ist 
 
 W grudniu 1899 roku grudziądzki „Der Gesellige” odnotował skutek uboczny. Baron, który „sprzedał swój majątek”, stracił miejsce w sejmiku powiatowym, a na jego miejsce wybrano asesora sądowego dr. Gausego. Księga adresowa z 1903 roku zapisuje właściciela jako von Willissen, przez dwa s. [21](https://kpbc.umk.pl/Content/259544/PDF/KM_02475_1899_299.pdf#page=2) [23](https://archive.org/details/WestPrussia-AddressBooks)
 
-Tych wiadomości nie należy mylić z inną, z tego samego lata. 27 sierpnia 1899 roku gazeta podała, że dobra rycerskie Bärenwalde panny Marie von Zitzewitz kupił na licytacji przymusowej Ernst von Zitzewitz za 103 000 marek. Gazeta dodała, że rodzina miała go ponad sto lat. Chodziło najpewniej o majątek przy dawnej hucie, od 1884 roku zaliczany do Raciniewa. Notatka tego nie precyzuje. W ciągu jednego tygodnia zmieniły więc właścicieli oba majątki noszące tę samą nazwę. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_201_259446) [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248) [50](https://adamzorib.github.io/biernatka/)
+Z pierwszej zimy po sprzedaży została w tej samej gazecie krótka wiadomość z polowań. W grudniu 1899 roku na dobrach rycerskich Bärenwalde siedmiu strzelców upolowało 43 zające. W pobliskim Olszanowie padło ich dwadzieścia i jeden lis. [156](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_296_259541/page/n4/mode/1up)
+
+Sprzedaży dóbr przy wsi nie należy mylić z inną, z tego samego lata. 27 sierpnia 1899 roku gazeta podała, że dobra rycerskie Bärenwalde panny Marie von Zitzewitz kupił na licytacji przymusowej Ernst von Zitzewitz za 103 000 marek. Gazeta dodała, że rodzina miała go ponad sto lat. Chodziło najpewniej o majątek przy dawnej hucie, od 1884 roku zaliczany do Raciniewa. Notatka tego nie precyzuje. W ciągu jednego tygodnia zmieniły więc właścicieli oba majątki noszące tę samą nazwę. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_201_259446) [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248) [50](https://adamzorib.github.io/biernatka/)
+
+Panna Marie miała też mniejszy majątek, trochę ponad 120 hektarów, zapisany w księdze gruntowej na osobnej karcie. Sąd w Czarnem wyznaczył jego licytację już na 28 listopada 1898 roku. Ogłoszenia o jego sprzedaży zebrała [Kronika Biernatki](https://adamzorib.github.io/biernatka/#drugi-majatek). [157](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_220_259281/page/n5/mode/1up)
 
 ![Wiadomość z Człuchowa z 19 grudnia 1899 roku](assets/gazeta.webp)
 
@@ -349,6 +353,8 @@ Posada w Bińczu wakowała od 1 lipca 1877 roku i ponownie od 1 kwietnia 1881 ro
 
 Die Presse, nr 35, rubryka wiadomości miejscowych. „Dem Lehrer a. D. Priebe zu Bärenwalde im Kreise Schlochau”. Skrót a. D. oznacza osobę w stanie spoczynku. [26](https://kpbc.umk.pl/Content/168587/PDF/KM_01427_1914_035.pdf#page=6)
 
+31 maja 1918 roku toruńska „Die Presse” wymieniła innego nauczyciela związanego z Bińczem. Krzyż Żelazny pierwszej klasy dostał podporucznik rezerwy i dowódca kompanii Bartz, z zawodu nauczyciel, syn mistrza kowalskiego z Bärenwalde. Imienia gazeta nie podała. Nie wiemy też, gdzie uczył. [158](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_125_170422/page/n2/mode/1up)
+
 ### Które dzieci policzono w 1927 roku?
 
 1 maja 1927 roku szkoła w Bińczu miała dwie klasy i dwoje nauczycieli. Wykaz wymienia 28 chłopców i 36 dziewcząt. Z 64 uczniów 57 było wyznania ewangelickiego, siedmioro katolickiego. Te ostatnie liczby to suma wpisów dokonanych oddzielnie dla chłopców i dziewcząt. [128](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
@@ -410,7 +416,7 @@ Czy Behling prowadził mleczarnię dworską, znaną z 1894 i 1903 roku, czy w�
 
 ### Od folwarku do gospodarstw
 
-Kto po rotmistrzu von Willisenie? Atlas dziedzictwa ewangelickiego podaje kolejno: 1906 Willisen, 1909 bank ziemski, 1913 von Koch. Druki z epoki układają się nieco inaczej. Wykaz pruskich nobilitacji z 1908 roku wymienia pod datą 30 października Rudolpha Kocha, radcę handlowego z Berlina, „właściciela dóbr Bärenwalde w powiecie człuchowskim”. Koch miał więc majątek najpóźniej jesienią 1908 roku. Daty i ceny kupna nie znaleźliśmy. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [94](https://archive.org/details/archivfurstammun10rheu)
+Kto po rotmistrzu von Willisenie? Atlas dziedzictwa ewangelickiego podaje kolejno: 1906 Willisen, 1909 bank ziemski, 1913 von Koch. Druki z epoki układają się nieco inaczej. Księga adresowa z 1906 roku także wymienia Willisena: „rotmistrz w stanie spoczynku Max baron von Willisen”. Wykaz pruskich nobilitacji z 1908 roku wymienia pod datą 30 października Rudolpha Kocha, radcę handlowego z Berlina, „właściciela dóbr Bärenwalde w powiecie człuchowskim”. Koch miał więc majątek najpóźniej jesienią 1908 roku. Daty i ceny kupna nie znaleźliśmy. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [94](https://archive.org/details/archivfurstammun10rheu) [155](https://archive.org/details/Posen)
 
 Kim był nowy właściciel? Urodził się w 1847 roku w Gandersheim. W księdze rodów z 1913 roku widnieje jako dziedzic Bärenwalde i członek dyrekcji Banku Rzeszy. Tu trzeba sprostować księgę. Według biografa Manfreda Pohla Koch w latach 1878–1909 zasiadał w zarządzie **Deutsche Banku**. W Banku Rzeszy należał do komitetu centralnego. W 1914 roku stanął na czele rady nadzorczej Deutsche Banku. [106](https://archive.org/details/deutschesgeschle241koer) [129](https://www.deutsche-biographie.de/gnd136109608.html)
 
@@ -455,6 +461,14 @@ Centrala Barkenfelde, czyli Barkowo. Numer 23: dom misyjny. Numer 36: mleczarnia
 ## 1945–1989 · Wieś zmienia nazwę, pałac zmienia przeznaczenie
 
 Na mapie z lat trzydziestych droga ze wsi na stację ma po jednej stronie las, po drugiej otwarte pola. Według gminnej relacji gdzieś między stacją a wsią, po przejściu frontu w lutym 1945 roku, powstało radzieckie lotnisko polowe. Dokładnego miejsca gmina nie wskazuje. [4](https://czarne.pl/solectwo-bincze.html) [34](http://igrek.amzp.pl/details.php?id=7233)
+
+### Rozkład jazdy z lipca 1944 roku
+
+Rozkład ważny od 3 lipca 1944 roku wymienia na stacji Bärenwalde po pięć pociągów w każdą stronę. Do Człuchowa i Chojnic odjeżdżały o 6.55, 10.17, 14.31, 17.47 i 23.05. Do Czarnego i Szczecinka o 6.49, 8.19, 14.02, 16.49 i 21.24. Falista linia przy części godzin oznacza pociąg, który nie kursował codziennie albo jeździł tylko przez pewien czas. W 1878 roku zaczynano od dwóch par pociągów dziennie. Późniejszego niemieckiego rozkładu tej linii nie znamy. Czy w drugiej połowie 1944 roku pociągi trzymały się tabeli, druk nie mówi. [159](https://archive.org/details/pbc.gda.pl.Amtlicher_Taschenfahrplan_1944_1945/page/n41/mode/1up) [65](https://archive.org/details/pbc.gda.pl.Nr_04_74352)
+
+![Pociągi przez Bärenwalde, 1944](assets/rozklad1944.webp)
+
+Fragment tabeli 124m rozłożony na dwie części. U góry pociągi do Chojnic, czytane w dół. U dołu pociągi do Szczecinka, czytane w górę. [159](https://archive.org/details/pbc.gda.pl.Amtlicher_Taschenfahrplan_1944_1945/page/n41/mode/1up)
 
 ### Luty 1945 roku
 
@@ -759,6 +773,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1942** — Książka telefoniczna notuje dom misyjny, mleczarnię i gospodę. [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
 
+**3 VII 1944** — Rozkład jazdy: po pięć pociągów w każdą stronę. [159](https://archive.org/details/pbc.gda.pl.Amtlicher_Taschenfahrplan_1944_1945/page/n41/mode/1up)
+
 **25–26 II 1945** — Walki o stację, a dzień później o wieś. [111](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
 **24 II 1946** — Poświęcenie dawnego zboru na kościół katolicki. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze)
@@ -940,7 +956,7 @@ Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 
 
 **Wilkens, Hans** — Podporucznik rezerwy, pan na Bińczu. Zmarł 23 maja 1891 roku. W drukach także Wilckens.
 
-**Willissen, von** — Rotmistrz, nabywca dóbr w 1899 roku, właściciel w 1903 roku. W innym druku Max Freiherr von Willisen.
+**Willissen, von** — Rotmistrz, nabywca dóbr w 1899 roku, właściciel w 1903 roku. W księdze z 1906 roku Max Freiherr von Willisen.
 
 **Zitzewitz, Ernst Friedrich Wilhelm von** — Pan na Bińczu, zmarł tu w 1861 roku.
 
@@ -999,7 +1015,7 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Pomóc
 
 6. Rękopis katastru z lat 1772–1773. Przy każdym gospodarzu ma siedem rubryk, których indeks nie podaje. [11](https://www.odessa3.org/collections/land/wprussia/)
 
-7. Data, cena i kolejni uczestnicy sprzedaży dóbr. W 1903 roku w księdze adresowej figuruje von Willissen, w październiku 1908 roku właścicielem jest już Koch. Atlas wymienia po drodze bank ziemski. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_207_160978) [94](https://archive.org/details/archivfurstammun10rheu) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
+7. Data, cena i kolejni uczestnicy sprzedaży dóbr. W księgach adresowych z 1903 i 1906 roku figuruje von Willisen, w październiku 1908 roku właścicielem jest już Koch. Atlas wymienia po drodze bank ziemski. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_207_160978) [94](https://archive.org/details/archivfurstammun10rheu) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [155](https://archive.org/details/Posen)
 
 8. Akta gospodarstw rentowych z lat 1927–1942 w Szczecinie i teczka nauczycieli z lat 1845–1919 w Pile. Znamy tylko ich opisy. [32](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=12&_Seria_delta=60&_Seria_id_serii=382736&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [27](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=117&_Seria_delta=20&_Seria_id_serii=486204&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
@@ -1569,6 +1585,21 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 154. [Molkerei-Zeitung, 1929, nr 28](https://archive.org/details/molkereizeitung431unse/page/n515/mode/1up) · DE  
    T. 43, cz. 1, ogłoszenie 3219, początek marca. Zarząd majątku szuka pomocnika do „naszej małej mleczarni parowej”. — Sprawdzono na obrazie strony · XII 2026
 
+155. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen) · DE  
+   Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich, s. 614, wykaz właścicieli ziemskich, powiat Schlochau: „Bärenwalde. (R.) Rittmeister a. D. Max Frhr. v. Willisen”. — Sprawdzono na obrazie strony · XII 2026
+
+156. [Der Gesellige, nr 296 z 17 XII 1899 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_296_259541/page/n4/mode/1up) · DE  
+   Wyniki polowań. Na dobrach rycerskich Bärenwalde w powiecie Schlochau siedmiu strzelców, 43 zające. — Sprawdzono na obrazie strony · XII 2026
+
+157. [Der Gesellige, nr 220 z 20 IX 1898 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_220_259281/page/n5/mode/1up) · DE  
+   Obwieszczenie sądu w Czarnem z 13 IX. Licytacja przymusowa 28 XI 1898, księga gruntowa Bärenwalde, tom III, karta 4, Marie von Zitzewitz, 120 ha 11 a 70 m². — Sprawdzono na obrazie strony · XII 2026
+
+158. [Die Presse, Toruń, nr 125 z 31 V 1918 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_125_170422/page/n2/mode/1up) · DE  
+   Lista odznaczonych Krzyżem Żelaznym pierwszej klasy: nauczyciel i podporucznik rezerwy Bartz, syn mistrza kowalskiego z Bärenwalde, powiat Schlochau. — Sprawdzono na obrazie strony · XII 2026
+
+159. [Amtlicher Taschenfahrplan der Reichsbahndirektionen Danzig und Königsberg, 1944/45](https://archive.org/details/pbc.gda.pl.Amtlicher_Taschenfahrplan_1944_1945/page/n41/mode/1up) · DE  
+   Rozkład ważny od 3 VII 1944 r., tabela 124m Ruhnow–Neustettin–Schlochau–Konitz, obraz 41. Objaśnienie znaków na obrazie 3. — Sprawdzono na obrazie strony · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie trzecie, 20 grudnia 2026 To niezależna kronika lokalna. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. W wydaniu trzecim dodano pięć skanów i osiemnaście pozycji bibliograficznych, uzupełniono dzieje szkoły i powojennej wsi oraz sprostowano biogram Rudolpha von Kocha. 22 grudnia 2026 roku dodano pozycje 144–154: grób i kamień z 1826 roku, ogłoszenia mleczarni z lat 1924–1929 oraz uwagę o mycie z 1863 roku. Dla pozycji 1–125 zachowano wcześniejsze informacje o weryfikacji, uzupełniając m.in. opis planu z 2009 roku. Poprawiono między innymi przypisanie nadania z 1397 roku, opis wiadomości o przywileju z 1342 roku, daty pobytu botanika Caspary’ego i szczegóły hasła z leksykonu Meyersa. Tam, gdzie źródła się różnią, pokazujemy obie wersje. Nazwisk żyjących osób prywatnych nie podajemy. Pejzaż z kościołem jest ilustracją wykonaną z pomocą AI na podstawie fotografii Dawida Ożana. Rozmieszczenie zabudowań na ilustracji jest wyobrażone. Schemat okolicy opracowano na podstawie dawnej mapy. W czytelni zamieszczono wycinki dawnych druków, mapy i fotografię. Szczegóły pochodzenia podano w bibliografii. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie trzecie, 20 grudnia 2026 To niezależna kronika lokalna. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. W wydaniu trzecim dodano pięć skanów i osiemnaście pozycji bibliograficznych, uzupełniono dzieje szkoły i powojennej wsi oraz sprostowano biogram Rudolpha von Kocha. 22 grudnia 2026 roku dodano pozycje 144–154: grób i kamień z 1826 roku, ogłoszenia mleczarni z lat 1924–1929 oraz uwagę o mycie z 1863 roku. Pozycje 155–159 to właściciel dóbr w 1906 roku, polowanie z 1899 roku, licytacja z 1898 roku, odznaczenie z 1918 roku i rozkład jazdy z 1944 roku. Dla pozycji 1–125 zachowano wcześniejsze informacje o weryfikacji, uzupełniając m.in. opis planu z 2009 roku. Poprawiono między innymi przypisanie nadania z 1397 roku, opis wiadomości o przywileju z 1342 roku, daty pobytu botanika Caspary’ego i szczegóły hasła z leksykonu Meyersa. Tam, gdzie źródła się różnią, pokazujemy obie wersje. Nazwisk żyjących osób prywatnych nie podajemy. Pejzaż z kościołem jest ilustracją wykonaną z pomocą AI na podstawie fotografii Dawida Ożana. Rozmieszczenie zabudowań na ilustracji jest wyobrażone. Schemat okolicy opracowano na podstawie dawnej mapy. W czytelni zamieszczono wycinki dawnych druków, mapy i fotografię. Szczegóły pochodzenia podano w bibliografii. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
