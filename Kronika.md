@@ -355,6 +355,41 @@ Die Presse, nr 35, rubryka wiadomości miejscowych. „Dem Lehrer a. D. Priebe z
 
 31 maja 1918 roku toruńska „Die Presse” wymieniła innego nauczyciela związanego z Bińczem. Krzyż Żelazny pierwszej klasy dostał podporucznik rezerwy i dowódca kompanii Bartz, z zawodu nauczyciel, syn mistrza kowalskiego z Bärenwalde. Imienia gazeta nie podała. Nie wiemy też, gdzie uczył. [158](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_125_170422/page/n2/mode/1up)
 
+### Urodzeni w Bińczu na listach strat
+
+Urzędowe listy strat z lat 1914–1919 wymieniały żołnierzy rannych, zaginionych, wziętych do niewoli i poległych. Indeks przypisuje Bińczu 70 wpisów. Jedenaście z nich ma w druku Bärenwalde w innych powiatach: Neustettin, Marienburg, Königsberg i Posen. Jeden podaje Birkenwalde. Te dwanaście pominęliśmy. Zostaje 58 wpisów o około 47 osobach, bo ten sam żołnierz mógł trafić na listę kilka razy. O ranach mówią 34 wpisy, o zaginięciu dziesięć, o śmierci czternaście. [160](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Miejscowość na listach to z reguły miejsce urodzenia, nie zamieszkania. Data przy nazwisku jest datą wydania listy. Dzień śmierci podajemy tylko tam, gdzie go wydrukowano. Od grudnia 1916 do listopada 1918 roku listy nie wymieniały oddziałów. [160](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+*Polegli i zmarli urodzeni w Bińczu według list strat*
+
+| Nazwisko | Oddział | Co wydrukowano |
+|---|---|---|
+| Johann Friese | 8. Rezerwowy Pułk Piechoty | Poległ. Lista z 2 VII 1915 |
+| Friedrich Dörr | 344. Pułk Piechoty | Poległ. Lista z 14 VIII 1915 |
+| Albert Lanzki | Kompania dyspozycyjna Gwardyjskiej Dywizji Zapasowej | Poległ. Lista z 7 VI 1916 |
+| Robert Lodtzin | 7. kompania, 24. Rezerwowy Pułk Piechoty | Poległ. Lista z 24 VI 1916 |
+| Johannes Rost, ur. 17 VI 1889 | Na liście brak | Zmarł wskutek choroby. Lista z 26 II 1917 |
+| Karl Sieg, ur. 23 XI 1882 | Na liście brak | Poległ. Lista z 7 VI 1917 |
+| Ernst Kühn, ur. 16 V | Na liście brak | Poległ. Lista z 12 VII 1917 |
+| Johann Haß, ur. 14 VI | Na liście brak | Poległ. Lista z 9 I 1918 |
+| Karl Raschke, ur. 17 I | Na liście brak | Zmarł z ran. Lista z 31 V 1918. W druku „Bärwalde, Schlochau” |
+| Georg Priebe, podoficer, ur. 7 XII | Na liście brak | Poległ. Lista z 27 VI 1918 |
+| August Komischke, starszy szeregowy, ur. 10 II | Na liście brak | Poległ. Lista z 5 IX 1918 |
+| Emil Sengpiel, ur. 12 I | Na liście brak | Poległ. Lista z 23 X 1918 |
+| Paul Birkholz, ur. 13 I 1898 | 1. Gwardyjski Pułk Rezerwowy | Poległ. Lista z 4 XII 1918 |
+| Franz Kopischke, sierżant, ur. 17 VI 1892 | 12. Pułk Huzarów | Poległ 2 IX 1918. Lista z 16 XII 1918 |
+
+Paul Birkholz był na listach trzy razy. W styczniu i w czerwcu 1918 roku zapisano go jako lekko rannego, w grudniu jako poległego. August Komischke w czerwcu 1918 roku był lekko ranny, we wrześniu trafił na listę poległych. [160](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Cztery wpisane osoby nosiły nazwisko Priebe, tak jak nauczyciel z Bińcza. Wicefeldfebel rezerwy Paul i Fritz byli ranni w 1915 roku. Podporucznik rezerwy Ernst był ranny według listy ze stycznia 1918 roku, a w maju uznano go za zaginionego. Podoficer Georg poległ. Możliwe, że to ten sam nauczyciel „Georg Priede-Bärenwalde”, o którym gazeta pisała w 1916 roku przy Krzyżu Żelaznym. Lista nie podaje jednak zawodu. Czy byli to krewni nauczyciela Paula Priebego, nie wiemy. [160](https://des.genealogy.net/eingabe-verlustlisten/search) [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_075_169684)
+
+![Podoficer Georg Priebe na liście strat](assets/listystrat.webp)
+
+Lista z 27 czerwca 1918 roku. „Priebe, Georg, Utffz., 7. 12. Bärenwalde, Schlochau, gefallen”. Przy urodzeniu podano dzień i miesiąc, bez roku. [160](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Osadę przy hucie indeks liczy osobno. Karl Poeggel z 18. Pułku Piechoty raz ma jednak miejsce Bärenwalde, a miesiąc później Bärenwalderhütte. Dlatego warto sprawdzić także [wykaz w Kronice Biernatki](https://adamzorib.github.io/biernatka/#listy-strat). [160](https://des.genealogy.net/eingabe-verlustlisten/search)
+
 ### Które dzieci policzono w 1927 roku?
 
 1 maja 1927 roku szkoła w Bińczu miała dwie klasy i dwoje nauczycieli. Wykaz wymienia 28 chłopców i 36 dziewcząt. Z 64 uczniów 57 było wyznania ewangelickiego, siedmioro katolickiego. Te ostatnie liczby to suma wpisów dokonanych oddzielnie dla chłopców i dziewcząt. [128](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
@@ -757,6 +792,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **11 II 1914** — Gazeta ogłasza odznaczenie emerytowanego nauczyciela Priebego. [26](https://kpbc.umk.pl/Content/168587/PDF/KM_01427_1914_035.pdf#page=6)
 
+**1914–1919** — Na listach strat jest 58 wpisów o urodzonych w Bińczu, w tym czternaście o śmierci. [160](https://des.genealogy.net/eingabe-verlustlisten/search)
+
 **1924–1928** — E. Behling z Bärenwalde ogłasza się w „Molkerei-Zeitung”. Mleczarnia sprzedaje masło i ser z kminkiem. [148](https://archive.org/details/molkereizeitung381unse/page/n184/mode/1up) [150](https://archive.org/details/molkereizeitung402unse/page/n1293/mode/1up) [152](https://archive.org/details/molkereizeitung421unse/page/n626/mode/1up)
 
 **16 VI 1925** — Spis ludności: 422 osoby w pięciu miejscach obszaru dworskiego. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
@@ -888,6 +925,8 @@ Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 
 
 **Beyer, Theodor** — Przytoczył wpis o chrzcie syna pastora.
 
+**Birkholz, Paul** — Urodzony w 1898 roku, na liście poległych z grudnia 1918 roku.
+
 **Brillowski, dr** — Opisał grób i kamień ze znakami znalezione w 1826 roku.
 
 **Brunn, von** — Właściciel dóbr w 1826 roku, znalazca kamienia. Imienia raport nie podaje.
@@ -922,6 +961,8 @@ Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 
 
 **Koch, Rudolph (od 1908 von)** — Członek zarządu Deutsche Banku, konsul i właściciel dóbr najpóźniej od 1908 roku.
 
+**Kopischke, Franz (1892–1918)** — Sierżant huzarów, poległ 2 września 1918 roku.
+
 **Krause** — Zarządca nowo zbudowanej gorzelni, 1898.
 
 **Krickau** — Pastor powołany w 1912 roku do Olszanowa, Bińcza i Raciniewa.
@@ -935,6 +976,8 @@ Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 
 **Panske, Paul** — Wydawca przywilejów komturstwa człuchowskiego, 1921.
 
 **Pfefferkorn, Joachim** — Pastor z Pasewalku, w Bińczu około 1600 roku.
+
+**Priebe, Georg** — Podoficer, na liście poległych z czerwca 1918 roku.
 
 **Priebe, Paul** — Ur. 21 VII 1856. Nauczyciel i badacz historii miejscowej. Prawdopodobny autor notatki z 1884 roku.
 
@@ -1600,6 +1643,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 159. [Amtlicher Taschenfahrplan der Reichsbahndirektionen Danzig und Königsberg, 1944/45](https://archive.org/details/pbc.gda.pl.Amtlicher_Taschenfahrplan_1944_1945/page/n41/mode/1up) · DE  
    Rozkład ważny od 3 VII 1944 r., tabela 124m Ruhnow–Neustettin–Schlochau–Konitz, obraz 41. Objaśnienie znaków na obrazie 3. — Sprawdzono na obrazie strony · XII 2026
 
+160. [Deutsche Verlustlisten 1914–1919](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
+   Indeks i skany: Verein für Computergenealogie, licencja CC0, doi 10.5281/zenodo.18330751. 70 wpisów przypisanych w indeksie do Bärenwalde, z tego 12 pominięto z powodu innego powiatu lub nazwy. Na skanach obejrzano 31 wpisów, w tym wszystkie o śmierci. Oddziały podano za indeksem. — Sprawdzono na obrazie strony · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie trzecie, 20 grudnia 2026 To niezależna kronika lokalna. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. W wydaniu trzecim dodano pięć skanów i osiemnaście pozycji bibliograficznych, uzupełniono dzieje szkoły i powojennej wsi oraz sprostowano biogram Rudolpha von Kocha. 22 grudnia 2026 roku dodano pozycje 144–154: grób i kamień z 1826 roku, ogłoszenia mleczarni z lat 1924–1929 oraz uwagę o mycie z 1863 roku. Pozycje 155–159 to właściciel dóbr w 1906 roku, polowanie z 1899 roku, licytacja z 1898 roku, odznaczenie z 1918 roku i rozkład jazdy z 1944 roku. Dla pozycji 1–125 zachowano wcześniejsze informacje o weryfikacji, uzupełniając m.in. opis planu z 2009 roku. Poprawiono między innymi przypisanie nadania z 1397 roku, opis wiadomości o przywileju z 1342 roku, daty pobytu botanika Caspary’ego i szczegóły hasła z leksykonu Meyersa. Tam, gdzie źródła się różnią, pokazujemy obie wersje. Nazwisk żyjących osób prywatnych nie podajemy. Pejzaż z kościołem jest ilustracją wykonaną z pomocą AI na podstawie fotografii Dawida Ożana. Rozmieszczenie zabudowań na ilustracji jest wyobrażone. Schemat okolicy opracowano na podstawie dawnej mapy. W czytelni zamieszczono wycinki dawnych druków, mapy i fotografię. Szczegóły pochodzenia podano w bibliografii. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie trzecie, 20 grudnia 2026 To niezależna kronika lokalna. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. W wydaniu trzecim dodano pięć skanów i osiemnaście pozycji bibliograficznych, uzupełniono dzieje szkoły i powojennej wsi oraz sprostowano biogram Rudolpha von Kocha. 22 grudnia 2026 roku dodano pozycje 144–154: grób i kamień z 1826 roku, ogłoszenia mleczarni z lat 1924–1929 oraz uwagę o mycie z 1863 roku. Pozycje 155–159 to właściciel dóbr w 1906 roku, polowanie z 1899 roku, licytacja z 1898 roku, odznaczenie z 1918 roku i rozkład jazdy z 1944 roku. Pozycja 160 to listy strat z lat 1914–1919. Dla pozycji 1–125 zachowano wcześniejsze informacje o weryfikacji, uzupełniając m.in. opis planu z 2009 roku. Poprawiono między innymi przypisanie nadania z 1397 roku, opis wiadomości o przywileju z 1342 roku, daty pobytu botanika Caspary’ego i szczegóły hasła z leksykonu Meyersa. Tam, gdzie źródła się różnią, pokazujemy obie wersje. Nazwisk żyjących osób prywatnych nie podajemy. Pejzaż z kościołem jest ilustracją wykonaną z pomocą AI na podstawie fotografii Dawida Ożana. Rozmieszczenie zabudowań na ilustracji jest wyobrażone. Schemat okolicy opracowano na podstawie dawnej mapy. W czytelni zamieszczono wycinki dawnych druków, mapy i fotografię. Szczegóły pochodzenia podano w bibliografii. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
