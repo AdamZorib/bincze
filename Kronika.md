@@ -254,6 +254,8 @@ E. Jacobson, 1868, powiat Schlochau, poz. 8. Zestawione fragmenty stron 126–12
 
 Po Johannie Joachimie von Brunn, właścicielu od 1781 roku, dobra pozostały w rodzinie przez dwa pokolenia. Almanach szlachecki z Gothy podaje, że 14 września 1812 roku urodziła się w Bińczu Pauline Josephine Theodore von Brunn. 2 sierpnia 1830 roku wyszła w Elblągu za Ernsta Friedricha Wilhelma von Zitzewitza, którego almanach nazywa panem na Bińczu. Podręcznik z 1858 roku potwierdza: właściciel v. Zitzewitz. Ernst zmarł w Bińczu w 1861 roku. [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114) [57](https://archive.org/details/gothaischesgenea1919goth) [55](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n343/mode/1up)
 
+Kto był formalnym właścicielem za życia Ernsta? Wykaz dóbr rycerskich Prus z 1857 roku podaje przy Bärenwalde „Frau v. Zitzewitz”, a nie jej męża. To najpewniej Pauline, bo dobra pochodziły z jej rodziny. Przy niej zapisano także Raciniewo. [186](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
+
 W 1848 roku von Zitzewitz z Bärenwalde podpisał z trzema sąsiadami protest przeciw trasie wielkiej Kolei Wschodniej. Rząd chciał poprowadzić ją doliną Noteci na Bydgoszcz. Właściciele żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe, a roboty wstrzymano. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. [178](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
 
 Po jego śmierci dobra się rozeszły. Syna Franza almanach nazywa „dawniejszym” panem na Bińczu. Część przy hucie została przy wdowie. Jej syn Konrad, urodzony w Bińczu w 1848 roku, zmarł w 1882 roku „w domu matki w Bärenwalder Hütte”. Wdowa rozporządzała jednak dużą częścią dóbr. W październiku 1872 roku ogłosiła z Bärenwalde dzierżawę dwóch majątków na dwanaście lat: Ruthenberg, około 2000 mórg roli, i Neuberg, około 1000 mórg. Neuberg to najpewniej późniejszy folwark Neubergen. W lipcu 1875 roku chciała oba majątki sprzedać. Podała wtedy 6000 mórg. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659579/page/n2/mode/1up) [165](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81645539/page/n2/mode/1up) W sierpniu 1883 roku wdowa, podpisana „von Zitzewitz, geb. von Brunn”, ogłosiła w szczecińskiej gazecie, że chce sprzedać dobra Bärenwalde i Ruthenberg, razem 6843 morgi, w tym 2016 mórg lasu. Zachwalała ogród, park, las bukowy i dziesięć minut jazdy do stacji. Dodała, że Bärenwalde jest posiadłością „stuletnią”. Zgadza się to z rokiem 1781, od którego księgi wymieniają von Brunna. [57](https://archive.org/details/gothaischesgenea1919goth) [59](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) [69](https://archive.org/details/jbc.bj.uj.edu.pl.0353_NDIGCZAS042923_103076022) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
@@ -829,6 +831,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1848** — Von Zitzewitz podpisuje protest przeciw trasie kolei. [178](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
 
 **1852–1853** — Bińcze przechodzi do parafii w Olszanowie. Źródła różnią się co do roku. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [47](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=600)
+
+**ok. 1856** — Wykaz dóbr rycerskich podaje przy Bińczu panią von Zitzewitz. [186](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 **I 1857** — Nauczyciel Neumann na liście uprawnionych do przygotowywania kandydatów do seminarium. [174](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up)
 
@@ -1830,6 +1834,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 185. [Ludność w miejscowościach statystycznych, spis powszechny 2011](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) · PL  
    Arkusz GUS, stan na 31 III 2011 r. Bińcze, symbol 0742486: 486 osób, w tym 249 mężczyzn i 237 kobiet. — Odczyt danych · XII 2026
+
+186. [Karl Friedrich Rauer, Hand-Matrikel der in sämmtlichen Kreisen des Preussischen Staats auf Kreis- und Landtagen vertretenen Rittergüter](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg) · DE  
+   Berlin 1857, s. 53, powiat Schlochau, nr 1: „Bärenwalde. Frau v. Zitzewitz.” S. 54, nr 37: „Ruthenburg. Frau v. Zitzewitz.” Stan z początku 1856 roku, częściowo uzupełniony później (przedmowa, s. V). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
