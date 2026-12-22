@@ -32,7 +32,7 @@ W 1830 roku Benwitz wspomniał o przywileju dla Bärenwalde z 1342 roku. W 1884 
 
 Paul Panske, wydając w 1921 roku przywileje komturstwa człuchowskiego, nie mógł tego sprawdzić. Napisał, że przywileju nie widział w żadnym odpisie. Dopowiedział, że chodziłoby o członka znanego pomorskiego rodu Beer, później pisanego Behr, i wskazał podobnie zbudowaną nazwę sąsiedniej Biskupnicy, *Bischofswalde*. Przytoczył też zapis z księgi skarbnika malborskiego: w 1408 roku występuje w niej Tunkel von Bernwalde z okręgu człuchowskiego. Friedrich Lorentz pisał w 1926 roku ostrożnie, że dobra „miały być” nadane w 1342 roku. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [3](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=54)
 
-Odpowiedź na pytanie z tytułu jest krótka. Według nauczyciela Priebego dokument był w Bińczu jeszcze na kilka lat przed 1884 rokiem. Potem ślad się urywa. Żaden z historyków, którzy o nim pisali, nie znał jego treści. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Odpowiedź na pytanie z tytułu jest krótka. Według nauczyciela Priebego dokument był w Bińczu jeszcze na kilka lat przed 1884 rokiem. Potem ślad się urywa. Żaden z historyków, którzy o nim pisali, nie znał jego treści. Sam artykuł Priebego też jej nie podaje i nie wymienia roku. Autor dodaje tylko, że zaginął również dokument dla sąsiedniego Hohenwalde. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 ![Zaginiony przywilej z 1342 roku](assets/beer.webp)
 
@@ -83,6 +83,14 @@ Gmina wymienia też F. Gockowskiego z 2 łanami. W żadnym z dwóch wpisów g
 > **Zasadzka nad Kamionką**  
 > Gmina opisuje wydarzenie z czerwca 1612 roku. Zaciężni pułkownika Denhoffa, zapewne nieopłaceni, grabili gospodarstwa. Chłopi z Bińcza, Barkowa, Chrząstkowa, Uniechowa, Biskupnicy i Strzeczony, uzbrojeni w kosy i widły, urządzili na nich zasadzkę w zaroślach koło młyna nad Kamionką. Zginąć miało 33 żołnierzy i markietanka. Strat chłopów opis nie zna. Sprawa trafiła na dwór królewski, ale do rozprawy nie doszło, bo pułk wyruszył pod Smoleńsk. Strona nie wskazuje źródła, a relacji współczesnej zdarzeniu nie znaleźliśmy. [4](https://czarne.pl/solectwo-bincze.html)
 
+### Cztery herby w oknach kościoła
+
+Nauczyciel Priebe zaczął szukać dziejów wsi, bo zaciekawiły go kościelne okna. W 1884 roku były w nich herby malowane na szkle. Dwa miały datę 1515 i ten sam znak, belkę na niebieskim polu przebitą strzałą. Przy jednym stało nazwisko „Silvester Wedelstädt”, przy drugim „Jürgen Wichel”, a może „Michel”, bo Priebe nie był pewien odczytu. Trzeci herb, dwa lisy rozdzielone srebrną wstęgą, podpisano „Egydius Kleist 1599”. Na czwartym był pień, z którego wyrasta młody pęd, i podpis „Maria Winter 1602”. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) Maria pochodziła najpewniej z tej samej rodziny co trzej Winterowie z rejestru z 1570 roku. [162](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=240)
+
+Jeszcze jedno okno mówiło o władzy starosty. Na środkowej tarczy kat szykował się do obcięcia skazańcowi ręki. Po bokach stały dwie postacie w zbrojach, jedna z krzyżem, druga z wężem owiniętym wokół ramienia. Z drugiej takiej szyby zostały tylko kawałki. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) Co stało się z tymi oknami później, nie wiemy.
+
+Priebe miał też w rękach pożółkły odpis o rodzinie von Wedelstädt. Według niego w 1520 roku tutejsze dobra i kilka sąsiednich należały do Balthasara, pułkownika w służbie cesarza. Około 1600 roku wieś miała przejść do Kleistów, a pod koniec XVII wieku do Wejherów. Rejestr z 1570 roku nie wymienia w Bińczu żadnego Wedelstädta, więc rodzina miała najwyżej część wsi albo odpis przesadza. Jej ślad jest jednak także na dzwonie z 1643 roku, przy nazwisku Adama Wedelstede. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) [162](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=240) [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
+
 ### Głosy dwóch dzwonów
 
 Gmina pisze, że po reformacji szlachta i chłopi przyjęli naukę Lutra, a pierwszym znanym pastorem był Joachim Pfefferkorn. Atlas dziedzictwa ewangelickiego zna starsze nazwisko. Johann Elard ze Szczecina, ordynowany w Słupsku w 1566 roku, był pomocnikiem pastora w Człuchowie i Bińczu, a w 1568 roku został zatwierdzony na urzędzie. Historyk Hermann Freytag opisał to w 1905 roku inaczej. Elard pomagał bratu w Człuchowie i przejął po nim urząd, gdy ten odszedł w 1569 roku. O Bińczu Freytag nie wspomina. [170](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) Pfefferkorn pochodził z Pasewalku. Wykazy różnią się co do niego szczegółem. Według jednego był w Bińczu przed 1600 rokiem i wtedy przeszedł do Człuchowa. Według drugiego w 1600 roku objął Człuchów i jeszcze tego roku także Bińcze. W 1609 roku odszedł na Żuławy. [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
@@ -113,19 +121,27 @@ Kiedy ojciec objął parafię? Beyer podaje lata 1746–1789. Atlas dziedzictwa 
 
 Atlas przytacza ustalenia Aleksandra Klempa z 1994 roku. Na początku XVIII wieku do zboru w Bińczu należały przede wszystkim wsie Wejherów: Bińcze, Jaromierz, Pawłowo, Płaszczyca, Kamień i Stołczno. Pastor z Bińcza obsługiwał też Jaromierz, a w latach 1718–1731 Krzemieniewo. Granica majątku nie wyznaczała granicy jego posługi. Jeszcze w 1789 roku Goldbeck zapisał kościół w Stołcznie jako filię Bińcza. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html) [12](https://archive.org/details/10000859bsb/page/n159/mode/1up)
 
-W kościele wisiało epitafium z portretem. Fotografia wydrukowana w powiatowym kalendarzu na 1932 rok pokazuje owalny wizerunek mężczyzny w peruce. Otaczają go panoplia: dwie zbroje, bębny, lufy armat, chorągwie i broń drzewcowa. U góry stoi hełm z pióropuszem, pod portretem kartusz z napisem. Atlas odczytuje podpis z kalendarza jako epitafium Georga Ernsta von Weihera, żyjącego w latach 1683–1716. Sami widzieliśmy tylko pomniejszony obraz strony. Słowa „von Weiher” da się na nim rozpoznać, imion i dat już nie. [6](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/86/) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
+W kościele wisiało epitafium z portretem. Fotografia wydrukowana w powiatowym kalendarzu na 1932 rok pokazuje owalny wizerunek mężczyzny w peruce. Otaczają go panoplia: dwie zbroje, bębny, lufy armat, chorągwie i broń drzewcowa. U góry stoi hełm z pióropuszem, pod portretem kartusz z napisem. Atlas odczytuje podpis z kalendarza jako epitafium Georga Ernsta von Weihera, żyjącego w latach 1683–1716. Sami widzieliśmy tylko pomniejszony obraz strony. Słowa „von Weiher” da się na nim rozpoznać, imion i dat już nie. Cały napis przepisał jednak w 1884 roku nauczyciel Priebe i potwierdza on odczyt atlasu. [6](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/86/) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
 ![Epitafium von Weihera z kościoła w Bińczu](assets/epit.webp)
 
 Fotografia z działu „Die Heimat im Bilde” powiatowego kalendarza na 1932 rok, s. 83. Autor zdjęcia nieznany. Pod portretem kartusz z inskrypcją, na zdjęciu nieczytelną. [6](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/86/)
 
-Inne źródła mówią w tym miejscu o Franciszku Wejherze. Gmina pisze, że na początku XVIII wieku wieś należała do starosty hamersztyńskiego, czyli czarneńskiego, Franciszka Teodora Wejhera, pochowanego w kościele w Bińczu 31 maja 1735 roku. Że był starostą, potwierdza rejestr królewskiej kancelarii. 27 listopada 1714 roku prawo do starostwa dostała wspólnie z nim żona, Albertyna z Jackowskich. Starostwo to dobra królewskie oddane w zarząd. Takie prawo pozwalało żonie trzymać je razem z mężem. O Bińczu ani o pochówku ten wpis nie mówi. [193](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) Kronika Biernatki podaje, że w 1717 roku Bińcze należało do starosty Franciszka Wejhera. [50](https://adamzorib.github.io/biernatka/) Karta cmentarza przykościelnego z 1992 roku przypisuje właśnie jemu epitafium „znane z przedwojennej fotografii”. Podpis z 1932 roku jest starszy i bliższy przedmiotowi, więc jemu dajemy pierwszeństwo. Możliwe też, że w kościele były dwie tablice. Karta dodaje, że przy przebudowie świątyni epitafia wywieziono. Dokąd, nie podaje. Według atlasu epitafium Franciszka oglądano jeszcze po wojnie. [4](https://czarne.pl/solectwo-bincze.html) [51](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze-cmentarz.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
+Łaciński napis mówi, że Georg Ernst von Weiher był pułkownikiem piechoty króla polskiego i Rzeczypospolitej. Wsławił się w wojnach z Francuzami nad Renem, w Brabancji i we Włoszech. Urodził się 1 stycznia 1683 roku w Mirachowie, a zmarł 31 sierpnia 1716 roku w Gdańsku. Żył więc 33 lata. Wojenne ozdoby wokół portretu były z drewna. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388)
+
+![Napis z epitafium, przepisany w 1884 roku](assets/epit84.webp)
+
+Artykuł nauczyciela Priebego, s. 56. Tekst łaciński zaczyna się w połowie siódmego wiersza od słów „Magnificus Ac Generosus Dominus”. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388)
+
+Priebe uważał Georga Ernsta za syna i następcę starosty Ernsta Magnusa von Weihera, „sławnego z walk z Turkami i Tatarami”, który zmarł w 1693 roku. Według ksiąg kościelnych byli to pierwsi Wejherowie w Bińczu. Sam napis nie nazywa jednak Georga Ernsta starostą, a w królewskim rejestrze starostą jest od 1702 roku Franciszek. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) W kościele wisiała kiedyś także chorągiew „Ernsta de Weiher”, starosty hamersztyńskiego i dowódcy królewskiej straży. Zniszczono ją przy jakimś remoncie na długo przed 1884 rokiem, ale zachował się odpis napisu. Priebe łączył ją z Georgiem Ernstem. Równie dobrze mogła należeć do Ernsta Magnusa albo do Ernsta, starosty z 1739 roku. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) [196](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2025/pages/PL_1_4_3-25_0086.htm)
+
+Inne źródła mówią w tym miejscu o Franciszku Wejherze. Gmina pisze, że na początku XVIII wieku wieś należała do starosty hamersztyńskiego, czyli czarneńskiego, Franciszka Teodora Wejhera, pochowanego w kościele w Bińczu 31 maja 1735 roku. Że był starostą, potwierdza rejestr królewskiej kancelarii. 27 listopada 1714 roku prawo do starostwa dostała wspólnie z nim żona, Albertyna z Jackowskich. Starostwo to dobra królewskie oddane w zarząd. Takie prawo pozwalało żonie trzymać je razem z mężem. O Bińczu ani o pochówku ten wpis nie mówi. [193](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) Kronika Biernatki podaje, że w 1717 roku Bińcze należało do starosty Franciszka Wejhera. [50](https://adamzorib.github.io/biernatka/) Karta cmentarza przykościelnego z 1992 roku przypisuje właśnie jemu epitafium „znane z przedwojennej fotografii”. Napis przepisany w 1884 roku rozstrzyga, że tablica z portretem należała do Georga Ernsta. O epitafium Franciszka Priebe nie wspomina. Pisze tylko, że następni starostowie leżą w rodzinnym grobie pod ołtarzem. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) Karta dodaje, że przy przebudowie świątyni epitafia wywieziono. Dokąd, nie podaje. Według atlasu epitafium Franciszka oglądano jeszcze po wojnie. [4](https://czarne.pl/solectwo-bincze.html) [51](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze-cmentarz.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
 ### Siostry dzielą majątek
 
 Max Bär streścił w 1911 roku wpisy pruskich ksiąg hipotecznych. Pod numerem 1241 stoi Bärenwalde z pustkowiem Neuberg. Pierwszy na liście jest „starosta Franz v. Weiher”, bez drugiego imienia. Po nim syn Franz Karl, zmarły w 1763 roku, oraz pozostałe dzieci: Ernst Albrecht, zmarły w 1749 roku, Franziska Albertine, Sophia Constantia i Margaretha Veronika. Mężczyźni zmarli pierwsi i o losach dóbr zdecydowały siostry. [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
 
-Starosta Franz to najpewniej Franciszek Teodor, wymieniony w 1714 roku. Jego żona miała na imię Albertyna, a jedna z córek Franziska Albertine. [193](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114) Synowie też byli najpewniej starostami. W 1739 roku starostą w Czarnem był Ernst Weyher, w latach 1754–1762 Franciszek Weyher. Pasują imiona, a daty śmierci temu nie przeczą. Żaden wpis nie nazywa jednak starostów Ernsta i Franciszka braćmi ani synami Franciszka Teodora. [196](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2025/pages/PL_1_4_3-25_0086.htm) [197](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2027/pages/PL_1_4_3-27_0311.htm) [198](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0344.htm) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
+Starosta Franz to najpewniej Franciszek Teodor, wymieniony w 1714 roku. Jego żona miała na imię Albertyna, a jedna z córek Franziska Albertine. [193](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114) Syn Franz Karl też był starostą. Mówił o tym niemiecki napis na wieku jego miedzianej trumny pod ołtarzem: generał lejtnant króla polskiego, starosta Hammerstein, urodzony 21 grudnia 1719 roku, zmarły 11 czerwca 1763 roku. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) To Franciszek Weyher z rejestrów z lat 1754–1762. W 1739 roku starostą był Ernst Weyher, najpewniej drugi syn, Ernst Albrecht. Pasuje imię, a data śmierci temu nie przeczy, ale żaden wpis nie nazywa go bratem Franciszka. [196](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2025/pages/PL_1_4_3-25_0086.htm) [197](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2027/pages/PL_1_4_3-27_0311.htm) [198](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0344.htm) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
 
 W 1767 roku siostry podzieliły majątek. Bińcze wzięła Franziska Albertine, zamężna von Somnitz. Jej siostra Sophia Constantia też wyszła za Somnitza, podkomorzego dziedzicznego. Margaretha Veronika zmarła w 1769 roku. Franziska Albertine zmarła w 1777 roku i dobra odziedziczył jej syn Johann Friedrich von Somnitz. Od 1781 roku właścicielem był już Johann Joachim von Brunn. W rubryce hipotek Bär zanotował jeszcze Juliane z domu Marchand, rozwiedzioną żonę Johanna Friedricha. [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
 
@@ -848,6 +864,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1511–1512** — Wieś zapisana jako Berwolth. [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
+**1515** — Najstarsza data na herbach w oknach kościoła, przy nazwisku Silvestra Wedelstädta. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388)
+
 **1566** — Johann Elard zostaje pomocnikiem pastora w Człuchowie i Bińczu. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
 **1570** — Rejestr poborowy wymienia trzech Winterów, panią „Darringsche” i Michała „Mrawskiego”. [162](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=240)
@@ -859,6 +877,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1653** — Wizytacja wymienia kościół w Bińczu tylko na liście świątyń protestanckich. [175](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
 **1682** — Bärenwalde wśród wsi szlacheckich w rejestrze podatkowym. [175](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+
+**31 VIII 1716** — W Gdańsku umiera pułkownik Georg Ernst von Weiher. W kościele wieszają jego epitafium. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388)
 
 **31 V 1735** — W kościele zostaje pochowany Franciszek Teodor Wejher. [4](https://czarne.pl/solectwo-bincze.html)
 
@@ -1191,9 +1211,11 @@ Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 
 
 **Weiher, Ernst Albrecht von** — Syn starosty Franza, zmarł w 1749 roku. Najpewniej starosta wymieniony w 1739 roku.
 
-**Weiher, Franz Karl von** — Syn starosty Franza, zmarł w 1763 roku. Najpewniej starosta z lat 1754–1762.
+**Weiher, Franz Karl von** — Starosta czarneński i generał, 1719–1763. Leżał w miedzianej trumnie pod ołtarzem.
 
-**Weiher, Georg Ernst von** — Według atlasu upamiętniony na epitafium, 1683–1716.
+**Weiher, Ernst Magnus von** — Według Priebego starosta i pierwszy Wejher w Bińczu, zmarł w 1693 roku.
+
+**Weiher, Georg Ernst von** — Pułkownik piechoty z epitafium, 1683–1716.
 
 **Wejher, Franciszek Teodor** — Starosta czarneński, wymieniony w 1714 roku. Według gminy pochowany w Bińczu w 1735 roku.
 
@@ -1203,7 +1225,9 @@ Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 
 
 **Willissen, von** — Rotmistrz, nabywca dóbr w 1899 roku, właściciel w 1903 roku. W księdze z 1906 roku Max Freiherr von Willisen.
 
-**Winter, Baltazar, Marcin i Paweł** — Szlachta z rejestru z 1570 roku, razem 20 osiadłych łanów. Paweł miał też młyn.
+**Wedelstädt, Silvester i Balthasar von** — Nazwisko z herbu w oknie z 1515 roku i z rodzinnego odpisu o roku 1520.
+
+**Winter, Baltazar, Marcin i Paweł** — Szlachta z rejestru z 1570 roku, razem 20 osiadłych łanów. Paweł miał też młyn.
 
 **Zitzewitz, Ernst Friedrich Wilhelm von** — Pan na Bińczu, zmarł tu w 1861 roku.
 
@@ -1256,13 +1280,13 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Pomóc
 
 1. Indeks tomu Panskego, s. 228. Przy Hohenwalde stoi liczba włók i rok, których tekst rozpoznany maszynowo nie oddaje. Trzeba obejrzeć obraz strony. Może wyjaśnić, skąd w gminnym opisie 84 włóki. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-2. Artykuł nauczyciela Priebego z 1884 roku w czasopiśmie towarzystwa historycznego rejencji kwidzyńskiej, zeszyt 14, s. 54. Znamy z niego jedno zdanie, a może mówić więcej o dokumencie z 1342 roku i o „najstarszych księgach kościelnych”. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+2. Herby z okien kościoła, malowane na szkle, z lat 1515–1602. W 1884 roku były na miejscu. Nie wiemy, czy ktoś je sfotografował i kiedy zniknęły. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388)
 
 3. Lustracja z 1565 roku. Gmina cytuje ją bez wskazania wydania. Warto sprawdzić, skąd pochodzą 72 włóki wsi. Działy szlacheckie odnaleźliśmy w rejestrze z 1570 roku, oprócz 2 łanów Gockowskiego. [162](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=240) [4](https://czarne.pl/solectwo-bincze.html) [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
 4. Źródło opisu zasadzki z 1612 roku. [4](https://czarne.pl/solectwo-bincze.html)
 
-5. Podpis pod fotografią epitafium w kalendarzu na 1932 rok, w pełnej rozdzielczości. Rozstrzygnie, czy tablica upamiętniała Georga Ernsta, czy Franciszka. [6](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/86/) [51](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze-cmentarz.html)
+5. Dokąd wywieziono epitafium Georga Ernsta von Weihera i czy pod ołtarzem jest jeszcze miedziana trumna Franza Karla. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) [51](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze-cmentarz.html)
 
 6. Rękopis katastru z lat 1772–1773. Przy każdym gospodarzu ma siedem rubryk, których indeks nie podaje. [11](https://www.odessa3.org/collections/land/wprussia/)
 
@@ -2039,6 +2063,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 222. [Gutachten über „Porcosan”, 1899](https://www.digitale-sammlungen.de/de/view/bsb12026415?page=72) · DE  
    S. 70, przedruk listu Bernstena z „Deutsche Landwirthschaftliche Presse”, nr 96 z 2 XII 1896. — Odczyt ze skanu · XII 2026
+
+223. [Lehrer Priebe, Bärenwalde in Westpreußen, Kreis Schlochau, 1884](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) · DE  
+   „Zeitschrift des Historischen Vereins für den Regierungsbezirk Marienwerder”, z. 11/14, s. 54–57, obrazy 386–389. Herby w oknach, napis z epitafium, chorągiew, trumna Franza Karla von Weihera. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
