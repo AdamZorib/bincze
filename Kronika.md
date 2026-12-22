@@ -294,6 +294,8 @@ Dobra przy wsi miały wtedy już innego pana. W marcu 1881 roku dziennik urzędo
 
 Sześć lat później urząd ten objął ktoś inny. W styczniu 1894 roku naczelnikiem obwodu mianowano barona von der Goltza, właściciela dóbr w Bärenwalde. W 1897 roku baron wszedł do sejmiku powiatowego, a almanach parafii, przytoczony w atlasie, wymienia go jako patrona kościoła obok panny von Zitzewitz. Jak dobra przeszły z Wilkensa na Goltza, mówią dwa druki. 23 maja 1891 roku Hans Wilckens zmarł. Gazety podały przyczynę: założył się, że wjedzie konno do pokoju, i uderzył przy tym głową tak mocno, że odtąd chorował. Ciało przewieziono do Gothy. Wdowa, Emmy z domu Langner, wyszła 26 marca 1893 roku w Iłowie za mąż za Paula von der Goltza, urodzonego w 1863 roku podporucznika kawalerii Landwehry. Almanach rodów baronowskich nazywa go odtąd „panem na Bärenwalde”. Majątek przeszedł więc przez małżeństwo, nie przez sprzedaż. Dlatego w 1899 roku sprzedawała baronowa, a nie baron. Już w 1895 roku to ona, jako spadkobierczyni ojca, sprzedała rodzinne Iłowo. [82](https://archive.org/details/pbc.gda.pl.Nr_03_75094) [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_283_264824) [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html) [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_120_155452) [104](https://archive.org/details/gothaischesgenea481unse) [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_304_158725)
 
+W 1896 roku wśród świń barona wybuchła różyca. Landrat Kersten zaproponował próbę. Z Domisławia przywieziono dwie zaszczepione świnie i zamknięto je na kilka tygodni z chorymi. Dostały nawet krew i mięso padłej sztuki. Nie zachorowały, a ich właściciel Bernsten ogłosił to w prasie jako dowód, że szczepionka działa. [222](https://www.digitale-sammlungen.de/de/view/bsb12026415?page=72)
+
 Paul von der Goltz nie był tu jednak obcy. Jego matką była Albertine von Zitzewitz, córka dawnych właścicieli Bińcza i Pauline z domu von Brunn. 26 marca 1862 roku wyszła w Bärenwalde za Albrechta Sigismunda von der Goltza z Pagdanzig. Paul, ich pierwszy syn, urodził się 5 stycznia 1863 roku. Tę samą datę podaje przy panu na Bärenwalde almanach z 1898 roku. Baron ożenił się więc z właścicielką dóbr, które wcześniej należały do jego dziadków. [182](https://archive.org/details/bub_gb_k29TAAAAcAAJ/page/n363/mode/1up)
 
 Z tych lat pochodzą pierwsze wiadomości o zakładach przy dworze. W sierpniu 1894 roku nadinspektor Kaul szukał przez gazetę mleczarza do mleczarni z napędem parowym, przerabiającej około 500 litrów na masło. W październiku 1898 roku zarządca Krause przyjmował ucznia do „nowo zbudowanej gorzelni”. We wrześniu 1891 roku, kilka miesięcy po śmierci Wilckensa, podczas manewrów II Korpusu Armijnego we dworze miał kwaterować książę Albrecht pruski. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_178_247430) [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_237_259298) [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_205_245776)
@@ -2034,6 +2036,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 221. [Verhandlungen des Reichstages. Stenographische Berichte, t. 428](https://www.digitale-sammlungen.de/de/view/bsb00000112?page=575) · DE  
    S. 5789, 183. posiedzenie, 25 VI 1930. Mowa posła Putza o osiedlach „Bärenwalde und Domslaff”. Głos przeciwnika rządu. — Odczyt ze skanu · XII 2026
+
+222. [Gutachten über „Porcosan”, 1899](https://www.digitale-sammlungen.de/de/view/bsb12026415?page=72) · DE  
+   S. 70, przedruk listu Bernstena z „Deutsche Landwirthschaftliche Presse”, nr 96 z 2 XII 1896. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
