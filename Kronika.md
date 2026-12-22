@@ -97,6 +97,8 @@ Gmina pisze, że po reformacji szlachta i chłopi przyjęli naukę Lutra, a pier
 
 O następnym półwieczu druki prawie milczą. Atlas przytacza pierwszą wzmiankę o kościele z akt synodu w 1628 roku i wizytację z 1653 roku, według której świątynię mieli „innowiercy”. W 1654 roku pastorem został Johann Fabricius z Chojnic. W latach 1656–1660 pastor Schmidt z Bińcza odprawiał nabożeństwa w kaplicy zamkowej w Człuchowie. Nie zgadza się to z wykazem duchownych, w którym na te lata przypada Fabricius. Od 1660 roku aż do śmierci w 1697 roku urzędował tu Jacob Stephani z Białogardu, a po nim, do 1730 roku, Joachim Gottfried Hoffmann. Wszystkie te dane atlas bierze z dawnych wykazów duchownych, których sami nie czytaliśmy. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
+O dawnych pastorach z Bińcza mówi dokument z 1740 roku. Trzej starzy mieszkańcy Debrzna zeznali pod przysięgą, że od dawna przyjeżdżali do nich pastorzy z okolicy, także z Bährenwalde. Chrzcili, dawali śluby i chowali zmarłych, gdy miejscowy pastor chorował albo wyjechał. [230](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=26)
+
 Ernst Bahr, który w 1938 roku odtwarzał granice dekanatów, miał z Bińczem kłopot. Wśród kościołów przydzielonych w 1617 roku do Czarnego Bärenwalde nie ma. W wizytacji z 1653 roku kościół stoi tylko na liście świątyń protestanckich. Bahr uznał więc, że dekanatu nie da się ustalić. W rejestrze podatkowym z 1682 roku znalazł Bärenwalde wśród wsi szlacheckich. [175](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
 Z XVII wieku pochodziły dwa dzwony z brązu, opisane jeszcze w niemieckim inwentarzu ogłoszonym w 1942 roku. Starszy odlał Jochim Carstede w 1610 roku. Zostawił na nim dolnoniemieckie słowa *Godt der Here schop mi*, „Bóg, Pan, stworzył mnie”. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
@@ -303,6 +305,8 @@ Kto był formalnym właścicielem za życia Ernsta, nie jest pewne. Wykaz dóbr 
 Pod koniec życia Ernst ciężko chorował. W maju 1860 roku właściciel z Bińcza zamówił w Berlinie sześć butelek modnego wtedy wyciągu słodowego Hoffa. Pisał, że choroba prawie rok trzymała go w łóżku i że po wyciągu wracają mu siły, czego nie dały najlepsze wina. Podpisał się samym nazwiskiem, ale najpewniej był to on. Fabrykant użył listu jako reklamy. Wydrukowano go jeszcze w Wigilię 1861 roku, gdy Ernst już nie żył. [224](https://www.digitale-sammlungen.de/de/view/bsb10487701?page=1248)
 
 Po śmierci Ernsta w 1861 roku dobra się rozeszły. Syna Franza almanach nazywa „dawniejszym” panem na Bińczu. Część przy hucie została przy wdowie. Jej syn Konrad, urodzony w Bińczu w 1848 roku, zmarł w 1882 roku „w domu matki w Bärenwalder Hütte”. Wdowa rozporządzała jednak dużą częścią dóbr. W październiku 1872 roku ogłosiła z Bärenwalde dzierżawę dwóch majątków na dwanaście lat: Ruthenberg, około 2000 mórg roli, i Neuberg, około 1000 mórg. Neuberg to najpewniej późniejszy folwark Neubergen. W lipcu 1875 roku chciała oba majątki sprzedać. Podała wtedy 6000 mórg. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659579/page/n2/mode/1up) [165](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81645539/page/n2/mode/1up) W sierpniu 1883 roku wdowa, podpisana „von Zitzewitz, geb. von Brunn”, ogłosiła w szczecińskiej gazecie, że chce sprzedać dobra Bärenwalde i Ruthenberg, razem 6843 morgi, w tym 2016 mórg lasu. Zachwalała ogród, park, las bukowy i dziesięć minut jazdy do stacji. Dodała, że Bärenwalde jest posiadłością „stuletnią”. Zgadza się to z rokiem 1781, od którego księgi wymieniają von Brunna. [57](https://archive.org/details/gothaischesgenea1919goth) [59](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) [69](https://archive.org/details/jbc.bj.uj.edu.pl.0353_NDIGCZAS042923_103076022) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
+
+Konrad zdał maturę w gimnazjum w Szczecinku. Wymienia go szkolny program z 1869 roku. Uczył się tam sześć lat i wybrał studia prawnicze. [231](https://www.digitale-sammlungen.de/de/view/bsb10215132?page=20)
 
 29 grudnia 1883 roku wydział powiatowy przesunął granicę. Majątek Pauline von Zitzewitz, 862,86 hektara, oraz grunt jej córki Marie, 92,89 hektara, odłączono od obszaru dworskiego Bärenwalde i przyłączono do obszaru Raciniewo. Od tego dnia dawna huta i dobra przy wsi należały do dwóch różnych jednostek. Tu zaczyna się osobna historia Biernatki. Dlatego liczb ze spisów sprzed 1884 roku i późniejszych nie wolno zestawiać wprost. [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248) [50](https://adamzorib.github.io/biernatka/)
 
@@ -2095,6 +2099,12 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 229. [Georg Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) · DE  
    S. 128, poz. 460: „Bärenwalde”, właściciel „F. v. Somnitz”, 25 włók, 185 mieszkańców. S. 15 i 25–26: kościół, szkoła i właściciel. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
+
+230. [Program progimnazjum w Pr. Friedland (Debrzno), 1885/86](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=26) · DE  
+   S. 22 i 26: zeznania zapisane w Chojnicach 16 XII 1740 r., punkt 16. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+231. [Program gimnazjum w Neustettin (Szczecinek), 1869](https://www.digitale-sammlungen.de/de/view/bsb10215132?page=20) · DE  
+   S. 16: matura Conrada von Zitzewitz z Bärenwalde. Odczyt z tekstu cyfrowego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
