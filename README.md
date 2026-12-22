@@ -22,7 +22,7 @@ Po publikacji warto sprawdzić [dawny arkusz](https://adamzorib.github.io/bincze
 
 ## Co się zmieniło
 
-- 22 grudnia 2026: pozycje 199–209. Nowy podrozdział o transportach akcji „Wisła” na stacji w maju 1947 roku. Dodano spis telefonów z 1954 roku, gromadzką radę, przewozy PKS, opis wsi z około 1836 roku, ogłoszenie z 1815 roku i liczby ludności z lat 1998–2011.
+- 22 grudnia 2026: pozycje 199–209. Nowy podrozdział o transportach akcji „Wisła” na stacji w maju 1947 roku. Dodano spis telefonów z 1954 roku, gromadzką radę, przewozy PKS, opis wsi z 1835 roku, ogłoszenie z 1815 roku i liczby ludności ze spisów z 1988, 2002 i 2011 roku.
 - 22 grudnia 2026: pozycje 162–170. Nowy podrozdział o rejestrze poborowym z 1570 roku, z ryciną. Rozdzielono dwa pożary lasu z maja 1900 roku, dodano wypadek na szosie z 1893 roku, sprawę zaginionego robotnika z 1889 roku, sikawkę z 1896 roku i ogłoszenia o dobrach z 1872 i 1875 roku.
 - 22 grudnia 2026: pozycja 161. Nowy podrozdział o transformatorze na planie sieci elektrycznej z 1907 roku. Poprawiono numer wiersza w podpisie ryciny z zapisem Byntsche i opis wiadomości o sprzedaży dóbr z 1899 roku.
 - 22 grudnia 2026: pozycja 160. Nowy podrozdział o urodzonych w Bińczu na listach strat z lat 1914–1919, z tabelą poległych i ryciną.
