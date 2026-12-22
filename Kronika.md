@@ -571,6 +571,10 @@ Z tego samego lata pochodzi wiadomość o dzwonie. Urząd likwidacyjny rozdziela
 
 ### Gdy Bińcze było siedzibą gromady
 
+W styczniu 1947 roku na liście przedsiębiorstw przechodzących na własność państwa znalazł się parowy tartak przy majątku w Bińczu. W rubryce właściciela jest kreska. Zakładem zarządzał Urząd Ziemski. W lutym wpis powtórzono. [171](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n12/mode/1up)
+
+Dwa pobliskie majątki dostały wtedy nowe nazwy. Nowa Góra, dawniej Neubergen, została urzędowo Przygórzem, a Dziesięcinów, dawniej Zehnruthen, Wygonkami. Szczeciński dziennik ogłosił tę zmianę w czerwcu 1950 roku. [172](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
+
 Powiat człuchowski zmieniał w tych latach województwa. Od lipca 1945 roku należał do pomorskiego ze stolicą w Bydgoszczy, od maja 1946 roku do szczecińskiego, od czerwca 1950 roku do koszalińskiego. W marcu 1949 roku rada powiatowa prosiła o powrót do Bydgoszczy. Wniosku nie uwzględniono. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
 
 W 1948 roku Bińcze było jedną z ośmiu gromad gminy Cierznie, obok Cierzni, Domisławia, Krzemieniewa, Prusinowa, Rozwor, Sokola i Sierpowa. Jesienią 1954 roku gminy zastąpiono mniejszymi gromadami. W powiecie utworzono ich dwadzieścia dwie. Gromada Bińcze objęła Bińcze, Biernatkę i Olszanowo. Pięć lat później każda z tych wsi trafiła gdzie indziej. Uchwałami z 30 września 1959 roku Biernatkę włączono do Wyczech, Olszanowo do Rzeczenicy, a samo Bińcze do Barkowa. Uchwały weszły w życie 31 grudnia 1959 roku. Opracowanie historyka podaje 1 stycznia 1960 roku. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2) [60](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [116](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
@@ -853,6 +857,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **25–26 II 1945** — Walki o stację, a dzień później o wieś. [111](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
 **24 II 1946** — Poświęcenie dawnego zboru na kościół katolicki. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze)
+
+**I 1947** — Tartak przy majątku w wykazie zakładów przejmowanych przez państwo. [171](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n12/mode/1up)
 
 **15 III 1947** — Rozporządzenie ustala urzędową nazwę Bińcze. [37](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=1)
 
@@ -1725,6 +1731,12 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 170. [Hermann Freytag, Die Reformation in der Starostei Schlochau](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) · DE  
    Zeitschrift des Westpreußischen Geschichtsvereins, z. 48, 1905, s. 73–74. Johannes Elard w Człuchowie, bez wzmianki o Bińczu. — Odczyt ze skanu · XII 2026
+
+171. [Szczeciński Dziennik Wojewódzki, nr 1 z 14 I 1947 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n12/mode/1up) · PL  
+   Poz. 7, czwarty wykaz przedsiębiorstw przechodzących na własność państwa, nr 1221: „Tartak przy majątku roln., Boerwalde. Bincz”. Powtórzony w nr 3 z 14 II 1947 r., poz. 19, nr 1509. — Odczyt ze skanu · XII 2026
+
+172. [Szczeciński Dziennik Wojewódzki, nr 11 z 5 VI 1950 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up) · PL  
+   Ogłoszenie o zmianie nazw miejscowości. Trzy kolumny: nazwa dotychczasowa, nowa i niemiecka. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
