@@ -262,6 +262,8 @@ W 1823 roku w dobrach wybuchł pożar. Spłonęły stodoła i dwa budynki dla
 
 Kto był formalnym właścicielem za życia Ernsta? Wykaz dóbr rycerskich Prus z 1857 roku podaje przy Bärenwalde „Frau v. Zitzewitz”, a nie jej męża. To najpewniej Pauline, bo dobra pochodziły z jej rodziny. Drugi spis tego samego autora, też z 1857 roku, podaje Bärenwalde dwa razy: przy panu i przy pani von Zitzewitz. Kto był formalnym właścicielem, nie jest więc pewne. [187](https://archive.org/details/bub_gb_4rFAAAAAcAAJ/page/n276/mode/1up) Przy niej zapisano także Raciniewo. [186](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
+W sierpniu 1851 roku właściciela dóbr von Zitzewitza z Bärenwalde zatwierdzono jako dyrektora specjalnego towarzystwa ubezpieczeń w Schwedt. Ubezpieczało ono od gradu i od pożaru ruchomości. [195](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=285)
+
 Dwór najpewniej chciał ulepszyć łąki. W 1838 roku dobra Bärenwalde koło Hammersteinu były związane ze spółką akcyjną do melioracji łąk, z zarządem w Słupsku. Akcja kosztowała 15 talarów. Wiosną inspektor Hennig miał objechać grunty członków i ustalić na miejscu, gdzie odwadniać, a gdzie nawadniać. Bińcze zapisano jako ostatni przystanek. Nazwiska właściciela ogłoszenie nie podaje. Czy prace przeprowadzono, nie wiemy. [192](https://www.digitale-sammlungen.de/de/view/bsb10795748?page=209)
 
 W 1848 roku von Zitzewitz z Bärenwalde podpisał z trzema sąsiadami protest przeciw trasie wielkiej Kolei Wschodniej. Rząd chciał poprowadzić ją doliną Noteci na Bydgoszcz. Właściciele żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe, a roboty wstrzymano. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. [178](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
@@ -849,6 +851,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **21 III 1838** — Bińcze na trasie inspektora od melioracji łąk. [192](https://www.digitale-sammlungen.de/de/view/bsb10795748?page=209)
 
 **1848** — Von Zitzewitz podpisuje protest przeciw trasie kolei. [178](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
+
+**VIII 1851** — Von Zitzewitz dyrektorem w towarzystwie ubezpieczeń od gradu i ognia. [195](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=285)
 
 **1852–1853** — Bińcze przechodzi do parafii w Olszanowie. Źródła różnią się co do roku. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [47](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=600)
 
@@ -1885,6 +1889,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 194. [Erinnerungsbuch für Alle, welche in den Jahren 1813, 1814, 1815 Theil genommen haben an dem heiligen Kampf](https://www.digitale-sammlungen.de/de/view/bsb10409618?page=568) · DE  
    Halle, ok. 1816 (rok według katalogu). Lista prenumeratorów, obraz 568. — Odczyt ze skanu · XII 2026
+
+195. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1851](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=285) · DE  
+   S. 213 (obraz 285), kronika personalna. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
