@@ -812,7 +812,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1852–1853** — Bińcze przechodzi do parafii w Olszanowie. Źródła różnią się co do roku. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [47](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=600)
 
-**I 1857** — Nauczyciel Neumann przygotowuje kandydatów do seminarium. [174](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up)
+**I 1857** — Nauczyciel Neumann na liście uprawnionych do przygotowywania kandydatów do seminarium. [174](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up)
 
 **1858** — Podręcznik adresowy: dobra von Zitzewitza, fabryka szkła, smolarnia i podleśnictwo. [55](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n343/mode/1up)
 
