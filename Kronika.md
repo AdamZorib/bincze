@@ -256,6 +256,8 @@ Po Johannie Joachimie von Brunn, właścicielu od 1781 roku, dobra pozostały w 
 
 Kto był właścicielem między nimi? Imiona podaje wezwanie sądowe z 1836 roku. 27 grudnia 1804 roku Johann Theodor Leopold von Brunn wystawił żonie Reginie z domu Lesse zapis dłużny na 10 000 talarów. W styczniu 1805 roku dług wpisano do księgi hipotecznej Bärenwalde. Dokument potem zaginął i sąd szukał jego posiadacza. W 1836 roku Regina była już wdową. Johann Theodor Leopold był najpewniej synem Johanna Joachima, ojcem Pauline i tym von Brunnem, który w 1826 roku znalazł kamień ze znakami. Pokrewieństwa wezwanie jednak nie podaje. [190](https://archive.org/details/bub_gb_vKwDAAAAcAAJ/page/n573/mode/1up)
 
+W 1823 roku w dobrach wybuchł pożar. Spłonęły stodoła i dwa budynki dla zwierząt. Właściciel von Brunn dostał z ubezpieczenia 1700 talarów. [191](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n68/mode/1up)
+
 Kto był formalnym właścicielem za życia Ernsta? Wykaz dóbr rycerskich Prus z 1857 roku podaje przy Bärenwalde „Frau v. Zitzewitz”, a nie jej męża. To najpewniej Pauline, bo dobra pochodziły z jej rodziny. Drugi spis tego samego autora, też z 1857 roku, podaje Bärenwalde dwa razy: przy panu i przy pani von Zitzewitz. Kto był formalnym właścicielem, nie jest więc pewne. [187](https://archive.org/details/bub_gb_4rFAAAAAcAAJ/page/n276/mode/1up) Przy niej zapisano także Raciniewo. [186](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 W 1848 roku von Zitzewitz z Bärenwalde podpisał z trzema sąsiadami protest przeciw trasie wielkiej Kolei Wschodniej. Rząd chciał poprowadzić ją doliną Noteci na Bydgoszcz. Właściciele żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe, a roboty wstrzymano. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. [178](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
@@ -829,6 +831,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1818** — Powstaje powiat człuchowski. Przy hucie szkła mieszka 130 osób. [13](https://www.his-data.de/objekt/1/2/8/5/schlochau%2Ckrs%2Crahmen.htm) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
 **26 VII 1821** — Dekret parafialny dla Bińcza, Stołczna i Klausfelde. [173](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n43/mode/1up)
+
+**1823** — Pożar w dobrach von Brunna, 1700 talarów odszkodowania. [191](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n68/mode/1up)
 
 **lato 1826** — W grobie przy folwarku Bergen von Brunn znajduje urny i kamień ze znakami. [144](https://archive.org/details/jahresberichtvo00kunsgoog/page/n345/mode/1up)
 
@@ -1861,6 +1865,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 190. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1836](https://archive.org/details/bub_gb_vKwDAAAAcAAJ/page/n573/mode/1up) · DE  
    S. 352–353. Wezwanie wyższego sądu krajowego w Kwidzynie z 28 czerwca 1836 r. w sprawie zaginionego dokumentu, „Allodial-Ritter-Gut Bärenwalde Nro. 2”. — Odczyt ze skanu · XII 2026
+
+191. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1824](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n68/mode/1up) · DE  
+   S. 55, wykaz pożarów z 1823 roku, dobra szlacheckie, nr 3: „Schlochauer Kreis, Bärenwalde, Besitzer v. Brunn”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
