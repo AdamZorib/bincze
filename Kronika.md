@@ -260,6 +260,8 @@ W 1823 roku w dobrach wybuchł pożar. Spłonęły stodoła i dwa budynki dla
 
 Kto był formalnym właścicielem za życia Ernsta? Wykaz dóbr rycerskich Prus z 1857 roku podaje przy Bärenwalde „Frau v. Zitzewitz”, a nie jej męża. To najpewniej Pauline, bo dobra pochodziły z jej rodziny. Drugi spis tego samego autora, też z 1857 roku, podaje Bärenwalde dwa razy: przy panu i przy pani von Zitzewitz. Kto był formalnym właścicielem, nie jest więc pewne. [187](https://archive.org/details/bub_gb_4rFAAAAAcAAJ/page/n276/mode/1up) Przy niej zapisano także Raciniewo. [186](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
+Dwór próbował ulepszać łąki. W 1838 roku dobra Bärenwalde koło Hammersteinu były związane ze spółką akcyjną do melioracji łąk, założoną w Słupsku. Akcja kosztowała 15 talarów. Wiosną inspektor Hennig miał objechać grunty członków i ustalić na miejscu, gdzie odwadniać, a gdzie nawadniać. Bińcze zapisano jako ostatni przystanek. Nazwiska właściciela ogłoszenie nie podaje. Czy prace przeprowadzono, nie wiemy. [192](https://www.digitale-sammlungen.de/de/view/bsb10795748?page=209)
+
 W 1848 roku von Zitzewitz z Bärenwalde podpisał z trzema sąsiadami protest przeciw trasie wielkiej Kolei Wschodniej. Rząd chciał poprowadzić ją doliną Noteci na Bydgoszcz. Właściciele żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe, a roboty wstrzymano. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. [178](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
 
 Po jego śmierci dobra się rozeszły. Syna Franza almanach nazywa „dawniejszym” panem na Bińczu. Część przy hucie została przy wdowie. Jej syn Konrad, urodzony w Bińczu w 1848 roku, zmarł w 1882 roku „w domu matki w Bärenwalder Hütte”. Wdowa rozporządzała jednak dużą częścią dóbr. W październiku 1872 roku ogłosiła z Bärenwalde dzierżawę dwóch majątków na dwanaście lat: Ruthenberg, około 2000 mórg roli, i Neuberg, około 1000 mórg. Neuberg to najpewniej późniejszy folwark Neubergen. W lipcu 1875 roku chciała oba majątki sprzedać. Podała wtedy 6000 mórg. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659579/page/n2/mode/1up) [165](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81645539/page/n2/mode/1up) W sierpniu 1883 roku wdowa, podpisana „von Zitzewitz, geb. von Brunn”, ogłosiła w szczecińskiej gazecie, że chce sprzedać dobra Bärenwalde i Ruthenberg, razem 6843 morgi, w tym 2016 mórg lasu. Zachwalała ogród, park, las bukowy i dziesięć minut jazdy do stacji. Dodała, że Bärenwalde jest posiadłością „stuletnią”. Zgadza się to z rokiem 1781, od którego księgi wymieniają von Brunna. [57](https://archive.org/details/gothaischesgenea1919goth) [59](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) [69](https://archive.org/details/jbc.bj.uj.edu.pl.0353_NDIGCZAS042923_103076022) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
@@ -839,6 +841,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1826** — Parafia ewangelicka zostaje połączona z Człuchowem. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
 **2 VIII 1830** — Pauline von Brunn, urodzona w Bińczu, wychodzi za Ernsta von Zitzewitza. [57](https://archive.org/details/gothaischesgenea1919goth)
+
+**21 III 1838** — Bińcze na trasie inspektora od melioracji łąk. [192](https://www.digitale-sammlungen.de/de/view/bsb10795748?page=209)
 
 **1848** — Von Zitzewitz podpisuje protest przeciw trasie kolei. [178](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
 
@@ -1868,6 +1872,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 191. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1824](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n68/mode/1up) · DE  
    S. 55, wykaz pożarów z 1823 roku, dobra szlacheckie, nr 3: „Schlochauer Kreis, Bärenwalde, Besitzer v. Brunn”. — Odczyt ze skanu · XII 2026
+
+192. [Amts-Blatt der Königlichen Regierung zu Cöslin, 1838, ogłoszenia](https://www.digitale-sammlungen.de/de/view/bsb10795748?page=209) · DE  
+   S. 101–102 (obrazy 209–210). Hennigscher Wiesen-Meliorations-Actien-Verein: „Baerenwalde bei Hammerstein”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
