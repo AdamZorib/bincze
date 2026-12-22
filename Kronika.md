@@ -164,13 +164,25 @@ W 1998 roku podczas wykopalisk przy dzisiejszym Urzędzie Wojewódzkim w Bydgosz
 
 Wojciech Siwiak opisał osiemnaście odcisków pieczęci. Dwanaście przypisał hucie, którą nazywa Biernatką, przy czym sześć odczytów opatrzył znakiem zapytania. Znaleziska datuje „wstępnie” na przełom XVIII i XIX wieku. Hutę umieścił koło dzisiejszej Biernatki, powołując się na mapę W. Liebenowa przechowywaną w Bydgoszczy. Zaznaczył, że czasu jej powstania i końca produkcji dotąd nie ustalono. Szkło pozwala rozpoznać wytwórnię. Nie mówi, kto kupił butelkę, co do niej nalano i którędy trafiła nad Brdę. [14](https://czasopisma.ukw.edu.pl/index.php/kronika-bydgoska/article/download/1760/1847/2986#page=19) [50](https://adamzorib.github.io/biernatka/)
 
-Druki pozwalają zawęzić daty. Goldbeck w 1789 roku huty nie zna. Atlas dziedzictwa ewangelickiego podaje za urzędowym wykazem miejscowości, że w 1818 roku przy hucie mieszkało 130 osób, a w głównym majątku 154, w 21 dymach. Po jednym dymie miały młyn, tartak, leśniczówka i smolarnia. Leksykon Huhna z 1848 roku liczy 197 osób w dobrach i 189 przy „fabryce szkła”. Podręcznik adresowy z 1858 roku ma 158 osób w dobrach rycerskich i 198 przy fabryce szkła z folwarkiem. Osobno wymienia smolarnię i podleśnictwo. Księga adresowa z 1885 roku huty już nie zna. Przy Bińczu notuje za to cegielnię. [12](https://archive.org/details/10000859bsb/page/n159/mode/1up) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [56](https://archive.org/details/bub_gb_EKvC8C-s3LAC) [55](https://archive.org/details/WestPrussia-AddressBooks) [58](https://archive.org/details/17524144128888bsb-11654085)
+Druki pozwalają zawęzić daty. Goldbeck w 1789 roku huty nie zna. Atlas dziedzictwa ewangelickiego podaje za urzędowym wykazem miejscowości, że w 1818 roku przy hucie mieszkało 130 osób, a w głównym majątku 154, w 21 dymach. Po jednym dymie miały młyn, tartak, leśniczówka i smolarnia. Ten sam wykaz, wydrukowany w 1821 roku, obejrzeliśmy na skanie. Obie duże liczby się zgadzają. Przy młynie mieszkały cztery osoby, w leśniczówce trzy, przy tartaku i smolarni po dwie. Leksykon Huhna z 1848 roku liczy 197 osób w dobrach i 189 przy „fabryce szkła”. Podręcznik adresowy z 1858 roku ma 158 osób w dobrach rycerskich i 198 przy fabryce szkła z folwarkiem. Osobno wymienia smolarnię i podleśnictwo. Księga adresowa z 1885 roku huty już nie zna. Przy Bińczu notuje za to cegielnię. [146](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n61/mode/1up) [12](https://archive.org/details/10000859bsb/page/n159/mode/1up) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [56](https://archive.org/details/bub_gb_EKvC8C-s3LAC) [55](https://archive.org/details/WestPrussia-AddressBooks) [58](https://archive.org/details/17524144128888bsb-11654085)
 
 ![Dobra, fabryka szkła, smolarnia i podleśnictwo](assets/adresy1858.webp)
 
 Statistisch-Topographisches Adress-Handbuch von Westpreussen, 1858. Cztery wiersze Bärenwalde. W pierwszym właściciel v. Zitzewitz i 158 mieszkańców, w drugim fabryka szkła z folwarkiem i 198 mieszkańców. [55](https://archive.org/details/WestPrussia-AddressBooks)
 
 Przez większą część XIX wieku pod nazwą Bärenwalde żyły więc dwie osady podobnej wielkości, oddalone od siebie o kilka kilometrów: wieś z dworem i kościołem oraz huta w lesie. Dzieje tej drugiej opisuje [Kronika Biernatki](https://adamzorib.github.io/biernatka/). [55](https://archive.org/details/WestPrussia-AddressBooks) [50](https://adamzorib.github.io/biernatka/)
+
+### Dziesięć znaków na kamieniu z grobu
+
+Latem 1826 roku właściciel dóbr Bärenwalde, pan von Brunn, znalazł w kopcu kamieni stary grób. Kopiec leżał przy folwarku Bergen, pół mili na zachód od huty szkła i cztery i pół mili na zachód od Chojnic. Był już w większej części rozebrany. W środku stała skrzynia z czterech płyt, przykryta piątą, a w niej dwie jednakowe urny z szarej gliny, obie z pokrywami. Jedna rozbiła się przy wyjmowaniu i miała w środku same kości. W drugiej na kościach leżały grudka czerwonej glinki i krzemień z dziesięcioma znakami. [144](https://archive.org/details/jahresberichtvo00kunsgoog/page/n345/mode/1up)
+
+Opis przygotował doktor Brillowski, a wydrukowało go w 1828 roku szczecińskie Towarzystwo Historii i Starożytności Pomorza. Brillowski porównał znaki z runami i z alfabetami Wschodu i Zachodu. Najbliższe wydały mu się litery etruskie. Profesor von Bohlen z Królewca odpisał, że tego napisu chyba nikt nigdy nie odczyta. Historyk Johannes Voigt przyjął wiadomość chłodno. Brillowski ręczył za wiarygodność von Brunna. Towarzystwo zauważyło jednak, że kopiec był naruszony, a kamień leżał na wierzchu kości. [144](https://archive.org/details/jahresberichtvo00kunsgoog/page/n345/mode/1up)
+
+![Kamień z Bärenwalde](assets/kamien1826.webp)
+
+Litografia dołączona do szczecińskiego raportu z 1828 roku. Ten sam kamień z dwóch stron. Podpis: „Stein mit Charakteren aus Bärenwalde”, kamień ze znakami z Bińcza. [144](https://archive.org/details/jahresberichtvo00kunsgoog/page/n345/mode/1up)
+
+Rok później zagadkę rozwiązał von Hagenow z Loitz. Jego zdaniem znaki są śladami skamieniałych koralowców, które zostały na krzemieniu, gdy zwietrzała wapienna powłoka. Towarzystwo przyjęło to wyjaśnienie. Napisu więc najpewniej nie było. Pozostaje opis grobu skrzynkowego z dwiema urnami i uwaga, że kilka urn wykopano już wcześniej przy samej hucie. Raport nie podaje imienia właściciela. Nie wiemy też, gdzie dokładnie leżał folwark Bergen. Nazwa przypomina Neubergen, dzisiejsze Przygórze, ale to za mało, żeby połączyć oba miejsca. Dalszych losów kamienia nie znamy. [145](https://archive.org/details/jahresberichtvo00kunsgoog/page/n492/mode/1up) [144](https://archive.org/details/jahresberichtvo00kunsgoog/page/n345/mode/1up)
 
 ### Jedna nazwa w urzędzie, druga w parafii
 
@@ -200,7 +212,7 @@ Sumę policzyliśmy sami. W samym Bińczu ewangelicy i katolicy dają razem 154 
 
 Jacobson podaje też wspólny areał: 11 451,45 morgi magdeburskiej, czyli nieco ponad 2900 hektarów. Gminna strona ma w tym miejscu 11 541,45. To zapewne przestawione cyfry. Policję sprawowało dominium, szkoła była na miejscu, sprawy sądowe prowadziła komisja w Czarnem, a najbliższa poczta mieściła się w Barkowie. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) [4](https://czarne.pl/solectwo-bincze.html)
 
-Przez dobra biegła już wtedy bita droga. Od 1 grudnia 1863 roku na szosie powiatowej z Debrzna przez Czarne do granicy Pomorza pobierano opłaty w trzech miejscach: w Strzeczonie, przy hucie Bärenwalde i w samym Bińczu. [63](https://archive.org/details/pbc.gda.pl.Nr_47_75012)
+Przez dobra biegła już wtedy bita droga. Od 1 grudnia 1863 roku na szosie powiatowej z Debrzna przez Czarne do granicy Pomorza pobierano opłaty w trzech miejscach: w Strzeczonie, przy hucie Bärenwalde i w samym Bińczu. Tak podaje tekst obwieszczenia. Rejestr tego samego rocznika ma na trzecim miejscu nie Bärenwalde, lecz *Hasselberg*. Możliwe, że to rejestr ma rację. Od huty do wsi jest kilka kilometrów, a każdy punkt pobierał opłatę za półtorej mili, czyli ponad jedenaście. [147](https://archive.org/details/pbc.gda.pl.Register_75155/page/n7/mode/1up) [63](https://archive.org/details/pbc.gda.pl.Nr_47_75012)
 
 ![Bińcze i huta w dwóch wierszach](assets/statystyka.webp)
 
@@ -382,6 +394,20 @@ Obok nazwy wsi stoi mała piątka. Wyjaśnienie znajduje się pod tabelą. W obr
 > **Skąd w opracowaniach 420 osób**  
 > W zestawieniu Michaela Rademachera przy roku 1925 widnieje 420. Przyjmujemy liczbę z urzędowego druku. Potwierdza ją również suma trzech rubryk wyznaniowych. Dla 1933 i 1939 roku przytaczamy za Rademacherem odpowiednio 462 i 449 osób. Jego lista obejmuje gminy według stanu z 1939 roku, a Bińcze przestało być obszarem dworskim 1 stycznia 1931 roku. Liczby sprzed tej daty i po niej opisują więc różne jednostki. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [31](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [53](http://www.territorial.de/pommern/schlocha/loosen.htm)
 
+### Ser z kminkiem z Bärenwalde
+
+W latach dwudziestych mleczarnia w Bińczu ogłaszała się w fachowym tygodniku „Molkerei-Zeitung”. Na początku lutego 1924 roku E. Behling z Bärenwalde w powiecie człuchowskim szukał młodszej mleczarki. Miała znać się na maśle, kwadratowym serze i odtłuszczaniu mleka, a do tego w pełni pracować w domu, w gospodzie i w sklepie z towarami kolonialnymi. W marcu szukał dziewczyny do domu, która przy okazji nauczyłaby się mleczarstwa i sprzedaży. Latem „Molkerei Bärenwalde” miała stale na zbyciu masło, a Behling chciał kupić ser i używane piece. [148](https://archive.org/details/molkereizeitung381unse/page/n184/mode/1up)
+
+W listopadzie 1925 roku Behling przyjmował ucznia. W grudniu 1926 roku „Dampfmolkerei Bärenwalde”, mleczarnia parowa, oferowała co tydzień dwa do trzech cetnarów kwadratowego sera z kminkiem. W maju 1927 roku sprzedawała wyrabiacz masła i stulitrową masielnicę na napęd ręczny i mechaniczny. W rozliczeniu chętnie wzięłaby chłodnicę do mleka o wydajności 500 litrów na godzinę. W marcu 1928 roku Behling szukał pomocnika, który umiałby zastąpić szefa. Niedługo potem ogłosił, że posada jest zajęta. [149](https://archive.org/details/molkereizeitung392unse/page/n440/mode/1up) [150](https://archive.org/details/molkereizeitung402unse/page/n1293/mode/1up) [151](https://archive.org/details/molkereizeitung411unse/page/n1460/mode/1up) [152](https://archive.org/details/molkereizeitung421unse/page/n626/mode/1up)
+
+W lipcu 1928 roku podpis się zmienił. Pomocnika do „mleczarni dworskiej” szukał zarząd majątku i dawał 70 marek z utrzymaniem. W marcu 1929 roku ten sam zarząd szukał od kwietnia człowieka do „naszej małej mleczarni parowej”. [153](https://archive.org/details/molkereizeitung422unse/page/n173/mode/1up) [154](https://archive.org/details/molkereizeitung431unse/page/n515/mode/1up)
+
+![Mleczarnia w ogłoszeniach](assets/mleczarnia.webp)
+
+Cztery wycinki z „Molkerei-Zeitung”. U góry Behling szuka mleczarki, luty 1924, i mleczarnia parowa oferuje ser z kminkiem, grudzień 1926. U dołu dwa ogłoszenia zarządu majątku: lipiec 1928 i marzec 1929. [148](https://archive.org/details/molkereizeitung381unse/page/n184/mode/1up) [150](https://archive.org/details/molkereizeitung402unse/page/n1293/mode/1up) [153](https://archive.org/details/molkereizeitung422unse/page/n173/mode/1up) [154](https://archive.org/details/molkereizeitung431unse/page/n515/mode/1up)
+
+Czy Behling prowadził mleczarnię dworską, znaną z 1894 i 1903 roku, czy własną? Tego nie da się rozstrzygnąć. Kolejność ogłoszeń pasuje do dzierżawy, która skończyła się w 1928 roku. Gospoda i sklep wskazują raczej na osobny zakład we wsi. Ogłoszenia mleczarni parowej z lat 1926–1927 nie wymieniają żadnego nazwiska. W 1942 roku telefon numer 36 miała „Molkerei” Heinricha Feuerbacha. Tu też nie wiemy, o który budynek chodzi. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_178_247430) [23](https://archive.org/details/WestPrussia-AddressBooks) [150](https://archive.org/details/molkereizeitung402unse/page/n1293/mode/1up) [151](https://archive.org/details/molkereizeitung411unse/page/n1460/mode/1up) [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
+
 ### Od folwarku do gospodarstw
 
 Kto po rotmistrzu von Willisenie? Atlas dziedzictwa ewangelickiego podaje kolejno: 1906 Willisen, 1909 bank ziemski, 1913 von Koch. Druki z epoki układają się nieco inaczej. Wykaz pruskich nobilitacji z 1908 roku wymienia pod datą 30 października Rudolpha Kocha, radcę handlowego z Berlina, „właściciela dóbr Bärenwalde w powiecie człuchowskim”. Koch miał więc majątek najpóźniej jesienią 1908 roku. Daty i ceny kupna nie znaleźliśmy. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [94](https://archive.org/details/archivfurstammun10rheu)
@@ -418,11 +444,13 @@ Ten sam arkusz w powiększeniu. Po wschodniej stronie głównej drogi park i pod
 
 Katalog pałaców wiąże rok 1930 z zakupem rezydencji przez zgromadzenie zakonne. Ten sam rok podaje gminny program opieki nad zabytkami: dwór sprzedano wtedy Kościołowi. Początek domu zakonnego źródła datują różnie. Gmina pisze o styczniu 1938 roku, atlas dziedzictwa ewangelickiego o 1 października 1938 roku. Zakup nieruchomości i uruchomienie domu mogły dzielić lata. Aktu kupna nie znamy. Dom należał do wschodnioniemieckiej prowincji Misjonarzy Świętej Rodziny. [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze) [15](https://bip.czarne.pl/dokumenty/2671) [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436)
 
-Historyk seminarium pisze, że w czasie wojny w budynku mieściła się Hitlerjugend. Urzędowa książka telefoniczna Rzeszy na 1942 rok notuje jednak pod centralą w Barkowie abonenta „Missionshaus-Cor Jesu, Bärenwalde”, numer 23. Dom misyjny figurował więc pod własną nazwą jeszcze w trzecim roku wojny. Obie wiadomości da się pogodzić, jeśli budynek zajęto później albo tylko w części. To domysł. [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436) [121](https://archive.org/details/rtb-1-aach-berlichingen)
+Historyk seminarium pisze, że w czasie wojny w budynku mieściła się Hitlerjugend. Urzędowa książka telefoniczna Rzeszy na 1942 rok notuje jednak pod centralą w Barkowie abonenta „Missionshaus-Cor Jesu, Bärenwalde”, numer 23. Dom misyjny figurował więc pod własną nazwą jeszcze w trzecim roku wojny. Obie wiadomości da się pogodzić, jeśli budynek zajęto później albo tylko w części. To domysł. [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436) [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
+
+W 1914 roku Bärenwalde miało własną sieć z jedenastoma numerami. W 1942 roku trzeba go szukać pod centralą w Barkowie. Pięć wpisów ma tam dopisek Bärenwalde: gospoda Emila Reddiesa, dom misyjny, ekspedycja towarowa kolei, mleczarnia Heinricha Feuerbacha i leśniczówka. Inni mieszkańcy wsi mogli figurować bez dopisku, więc liczby telefonów z obu lat nie da się porównać. [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610) [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
 
 ![Bińcze w książce telefonicznej z 1942 roku](assets/telefon42.webp)
 
-Centrala Barkenfelde, czyli Barkowo. Numer 23: dom misyjny. Numer 36: mleczarnia. Numer 32: ekspedycja towarowa kolei. Numer 41: leśniczówka. Numer 22: gospoda. Nazwiska abonentów to dane sprzed ponad osiemdziesięciu lat. [121](https://archive.org/details/rtb-1-aach-berlichingen)
+Centrala Barkenfelde, czyli Barkowo. Numer 23: dom misyjny. Numer 36: mleczarnia Heinricha Feuerbacha. Numer 32: ekspedycja towarowa kolei. Numer 41: leśniczówka. Numer 22: gospoda Emila Reddiesa. Nazwiska abonentów to dane sprzed ponad osiemdziesięciu lat. [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
 
 ## 1945–1989 · Wieś zmienia nazwę, pałac zmienia przeznaczenie
 
@@ -665,6 +693,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1818** — Powstaje powiat człuchowski. Przy hucie szkła mieszka 130 osób. [13](https://www.his-data.de/objekt/1/2/8/5/schlochau%2Ckrs%2Crahmen.htm) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
+**lato 1826** — W grobie przy folwarku Bergen von Brunn znajduje urny i kamień ze znakami. [144](https://archive.org/details/jahresberichtvo00kunsgoog/page/n345/mode/1up)
+
 **1826** — Parafia ewangelicka zostaje połączona z Człuchowem. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
 **2 VIII 1830** — Pauline von Brunn, urodzona w Bińczu, wychodzi za Ernsta von Zitzewitza. [57](https://archive.org/details/gothaischesgenea1919goth)
@@ -713,9 +743,13 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **11 II 1914** — Gazeta ogłasza odznaczenie emerytowanego nauczyciela Priebego. [26](https://kpbc.umk.pl/Content/168587/PDF/KM_01427_1914_035.pdf#page=6)
 
+**1924–1928** — E. Behling z Bärenwalde ogłasza się w „Molkerei-Zeitung”. Mleczarnia sprzedaje masło i ser z kminkiem. [148](https://archive.org/details/molkereizeitung381unse/page/n184/mode/1up) [150](https://archive.org/details/molkereizeitung402unse/page/n1293/mode/1up) [152](https://archive.org/details/molkereizeitung421unse/page/n626/mode/1up)
+
 **16 VI 1925** — Spis ludności: 422 osoby w pięciu miejscach obszaru dworskiego. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 **1 V 1927** — W szkole w Bińczu jest 64 uczniów, w szkole przy dawnej hucie 56. [128](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+**VII 1928** — Pracownika do mleczarni szuka zarząd majątku. [153](https://archive.org/details/molkereizeitung422unse/page/n173/mode/1up)
 
 **1930** — Parcelacja dóbr według historii sołectwa. [4](https://czarne.pl/solectwo-bincze.html)
 
@@ -723,7 +757,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1938** — W dawnym dworze powstaje dom Misjonarzy Świętej Rodziny. [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
-**1942** — Książka telefoniczna notuje dom misyjny, mleczarnię i gospodę. [121](https://archive.org/details/rtb-1-aach-berlichingen)
+**1942** — Książka telefoniczna notuje dom misyjny, mleczarnię i gospodę. [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
 
 **25–26 II 1945** — Walki o stację, a dzień później o wieś. [111](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
@@ -832,9 +866,15 @@ Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 
 
 **Beer** — Według Priebego wieś wzięła od niego nazwę. Nic więcej o nim nie wiadomo.
 
+**Behling, E.** — Szukał ludzi do mleczarni, gospody i sklepu w Bärenwalde. Ogłoszenia z lat 1924–1928.
+
 **Benwitz** — W 1830 roku wspomniał o przywileju z 1342 roku i wskazał położenie Hohenwalde.
 
 **Beyer, Theodor** — Przytoczył wpis o chrzcie syna pastora.
+
+**Brillowski, dr** — Opisał grób i kamień ze znakami znalezione w 1826 roku.
+
+**Brunn, von** — Właściciel dóbr w 1826 roku, znalazca kamienia. Imienia raport nie podaje.
 
 **Brunn, Johann Joachim von** — Właściciel dóbr od 1781 roku, w 1789 roku baron i patron kościoła.
 
@@ -857,6 +897,8 @@ Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 
 **Goltz, von der** — Baron. Zapis z grudnia 1899 roku: „sprzedał swój majątek”. Zob. Goltz, Paul.
 
 **Gotzendorff, Steffan von** — Odbiorca nadania z 1397 roku.
+
+**Hagenow, von** — Badacz z Loitz. Znaki na kamieniu z Bärenwalde uznał za ślady koralowców.
 
 **Herman von dem Walde** — Odbiorca dziewięciu włók w Olszanowie w 1376 roku.
 
@@ -975,13 +1017,17 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Pomóc
 
 15. Książka Tadeusza Gasztolda o roku 1945 na Pomorzu Zachodnim, wydana w Koszalinie w 1976 roku. Może być źródłem gminnych wiadomości o jeńcach i lotnisku. Nie jest dostępna w sieci. [4](https://czarne.pl/solectwo-bincze.html)
 
-16. Akt kupna dworu przez Misjonarzy Świętej Rodziny. Źródła podają 1930 albo 1938 rok. [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze) [4](https://czarne.pl/solectwo-bincze.html) [121](https://archive.org/details/rtb-1-aach-berlichingen)
+16. Akt kupna dworu przez Misjonarzy Świętej Rodziny. Źródła podają 1930 albo 1938 rok. [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze) [4](https://czarne.pl/solectwo-bincze.html) [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
 
 17. Wyładunek transportów akcji „Wisła” na stacji Bińcze w maju 1947 roku. Znamy tylko urywki wydawnictwa źródłowego z 1993 roku. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
 
 18. Kronika szkolna i fotografie z lat 1985–2020. Kiedy wykonano pierwsze zdjęcie po remoncie w 2001 roku? Które sale zajmowały klasy łączone? Pomóc może porównanie rodzinnych odbitek z prasową fotografią zerówki i pierwszej klasy. [131](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8) [139](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2) [141](https://bip.czarne.pl/dokumenty/6023)
 
 19. Szatnia Skry, boisko i pomalowane przystanki. Na odwrocie zdjęć z turnieju warto szukać nazwy miejscowości. W 1988 roku gospodarzem było Bińcze, rok później Sokole. [133](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8) [134](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
+
+20. Położenie folwarku Bergen i losy kamienia znalezionego w 1826 roku. Pomóc mogą zbiory szczecińskiego towarzystwa historycznego. [144](https://archive.org/details/jahresberichtvo00kunsgoog/page/n345/mode/1up)
+
+21. Czy mleczarnia Behlinga i mleczarnia dworska to jeden zakład. Pomóc mogą akta podatkowe, umowa dzierżawy albo rodzinne zdjęcia z lat dwudziestych. [148](https://archive.org/details/molkereizeitung381unse/page/n184/mode/1up) [153](https://archive.org/details/molkereizeitung422unse/page/n173/mode/1up)
 
 ## Mapa okolicy
 
@@ -1048,6 +1094,8 @@ Die Volkszählung vom 16. Juni 1925 ergab für den Gutsbezirk Bärenwalde 422 Ei
 Für die Familienforschung sind die evangelische Gemeinde Elsenau, zwischen etwa 1826 und 1853 Schlochau, die katholische Pfarrei Heinrichswalde und das Standesamt Loosen wichtig, um 1905 bis 1912 auch Gotzkau. Ein evangelisches Kirchenbuch für Bärenwalde aus den Jahren 1902–1926 liegt im Diözesanarchiv in Koszalin unter der Signatur 1. Die älteren Bücher gelten als verloren. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [47](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=600) [49](https://czasopisma.kul.pl/index.php/abmk/article/view/18379) [48](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [28](https://www.meyersgaz.org/place/10108074)
 
 Nach dem Zweiten Weltkrieg kam der Ort zu Polen. 1946 wurde die ehemalige evangelische Kirche für den katholischen Gottesdienst geweiht. Von 1958 bis 1961 unterhielten die Missionare von der Heiligen Familie im früheren Gutshaus ein Kleines Seminar für Erwachsene, das die Behörden im August 1961 schließen ließen. Das Gutshaus brannte nach einem Katalog der Herrenhäuser 1973 ab und wurde 1981 abgetragen. Die Pfarrgemeinde zur Heiligen Familie besteht seit 1974. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436) [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze)
+
+1826 fand der Gutsbesitzer von Brunn beim Vorwerk Bergen ein Steinkistengrab mit zwei Urnen und einem Feuerstein mit zehn „Charakteren”. Die Stettiner Gesellschaft bildete ihn 1828 ab. Von Hagenow erklärte die Zeichen als Spuren versteinerter Korallen. [144](https://archive.org/details/jahresberichtvo00kunsgoog/page/n345/mode/1up) [145](https://archive.org/details/jahresberichtvo00kunsgoog/page/n492/mode/1up) Zwischen 1924 und 1928 warb E. Behling in Bärenwalde in der Molkerei-Zeitung um Personal, 1928 und 1929 suchte die Gutsverwaltung Gehilfen für ihre Molkerei. Ob es derselbe Betrieb war, ist offen. [148](https://archive.org/details/molkereizeitung381unse/page/n184/mode/1up) [152](https://archive.org/details/molkereizeitung421unse/page/n626/mode/1up) [153](https://archive.org/details/molkereizeitung422unse/page/n173/mode/1up) [154](https://archive.org/details/molkereizeitung431unse/page/n515/mode/1up)
 
 1886 führte Paul Emil Richter den Lehrer Paul Priebe in Bärenwalde als Kenner der Ortsgeschichte und Volkskunde. Das Schulverzeichnis von 1887 nennt sein Geburtsdatum, den 21. Juli 1856. Damals hatte die einklassige Schule 100 Kinder. 1896 wurde die Hütte aus dem Schulverband ausgegliedert. Am 1. Mai 1927 besuchten 28 Jungen und 36 Mädchen die Schule in Bärenwalde. [126](https://archive.org/details/verzeichnisvonfo00richuoft/page/n75/mode/1up) [127](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF%20czarno-bia%C5%82y/34856_cz-b_300.pdf#page=131) [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_188_257751) [128](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
@@ -1419,8 +1467,8 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 120. [Uchwała nr XXIII/77/72 Wojewódzkiej Rady Narodowej w Koszalinie](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) · PL  
    9 XII 1972. Dziennik Urzędowy WRN 1972, nr 13, poz. 76, § 3: gmina Czarne z dziewięciu sołectw. Odczyt drugiej osoby na obrazie strony. — Obraz strony sprawdzony w XII 2026 przez drugą osobę z zespołu
 
-121. [Amtliches Fernsprechbuch für das Deutsche Reich 1942, t. 1](https://archive.org/details/rtb-1-aach-berlichingen) · DE  
-   Obraz 424 skanu, centrala Barkenfelde: Missionshaus-Cor Jesu, mleczarnia, ekspedycja towarowa kolei, leśniczówka i gospoda w Bärenwalde. — Sprawdzono na obrazie strony · XII 2026
+121. [Amtliches Fernsprechbuch für das Deutsche Reich 1942, t. 1](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up) · DE  
+   S. 217, obraz 424 skanu, centrala Barkenfelde: Missionshaus-Cor Jesu, mleczarnia, ekspedycja towarowa kolei, leśniczówka i gospoda w Bärenwalde. — Sprawdzono na obrazie strony · XII 2026
 
 122. [Plan Odnowy Miejscowości Bińcze na lata 2009–2016](https://bip.czarne.pl/dokumenty/1609) · PL  
    Załącznik do uchwały Rady Miejskiej w Czarnem nr XXX/201/09 z 9 VI 2009 r. Skan. Na skanach sprawdzono s. 11, 15–16 i 21. W punkcie 2.2.7 i w tabeli 6 są rozbieżne dane o szkole. Część historyczna zawiera błędy, na przykład pałac „z końca XX wieku”. — S. 11, 15–16 i 21 na obrazie · reszta w odczycie maszynowym
@@ -1488,6 +1536,39 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 143. [Czarneńskie Centrum Kultury, Dożynki Gminy Czarne – Bińcze 2025](https://cckczarne.pl/dozynki-gminy-czarne-bincze-2025%2C770%2Cpl) · PL  
    Fotorelacja z gminnego święta plonów w Bińczu, 30 VIII 2025. Zob. również raport gminy w poz. 45. — Sprawdzono na stronie · XII 2026
 
+144. [Dritter Jahresbericht der Gesellschaft für Pommersche Geschichte und Alterthumskunde](https://archive.org/details/jahresberichtvo00kunsgoog/page/n345/mode/1up) · DE  
+   Szczecin 1828, raport przedłożony 14 VI 1828, s. 79–82 (obrazy 345–348) i tablica litograficzna z podpisem „Stein mit Charakteren aus Bärenwalde” (obraz 256). Opis grobu z 1826 roku według dr. Brillowskiego. — Sprawdzono na obrazie strony · XII 2026
+
+145. [Vierter Jahresbericht der Gesellschaft für Pommersche Geschichte und Alterthumskunde](https://archive.org/details/jahresberichtvo00kunsgoog/page/n492/mode/1up) · DE  
+   Szczecin 1830, raport przedłożony 15 VI 1829, s. 42–43 (obrazy 492 i 493). Von Hagenow o śladach skamieniałych koralowców na kamieniu z Bärenwalde. Ten sam plik co poz. 144. — Sprawdzono na obrazie strony · XII 2026
+
+146. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 1](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n61/mode/1up) · DE  
+   Halle 1821, s. 50, poz. 204–209. Sześć wierszy Bärenwalde w powiecie Schlochau: dobra główne 154 osoby, fabryka szkła 130, młyn zbożowy 4, tartak 2, smolarnia 2, podleśnictwo 3. — Sprawdzono na obrazie strony · XII 2026
+
+147. [Amts-Blatt Marienwerder, rejestr rocznika 1863](https://archive.org/details/pbc.gda.pl.Register_75155/page/n7/mode/1up) · DE  
+   Wpis do nr. 47, obwieszczenie z 17 XI: punkty poboru myta „zu Stretzin, Glashütte Bärenwalde und Hasselberg”. Tekst samego obwieszczenia ma na trzecim miejscu Bärenwalde. — Sprawdzono na obrazie strony · XII 2026
+
+148. [Molkerei-Zeitung, 1924](https://archive.org/details/molkereizeitung381unse/page/n184/mode/1up) · DE  
+   T. 38, cz. 1, ogłoszenia 1871 (początek lutego) i 3939 (marzec, obraz 424): E. Behling, Bärenwalde Krs. Schlochau. W cz. 2 „Molkerei Bärenwalde” oferuje masło (ogł. 1296, obraz 164), Behling szuka sera i pieców (nr 64, s. 1403, obraz 298), a mleczarka z Bärenwalde posady (ogł. 5149, obraz 600). Daty numerów przybliżone. — Sprawdzono na obrazie strony · XII 2026
+
+149. [Molkerei-Zeitung, 1925](https://archive.org/details/molkereizeitung392unse/page/n440/mode/1up) · DE  
+   T. 39, cz. 2, ogłoszenie 7455, początek listopada. Behling z Bärenwalde szuka ucznia mleczarskiego. — Sprawdzono na obrazie strony · XII 2026
+
+150. [Molkerei-Zeitung, 1926](https://archive.org/details/molkereizeitung402unse/page/n1293/mode/1up) · DE  
+   T. 40, cz. 2, ogłoszenie 8581, grudzień. Dampfmolkerei Bärenwalde, Kreis Schlochau, Grenzmark: kwadratowy ser z kminkiem. — Sprawdzono na obrazie strony · XII 2026
+
+151. [Molkerei-Zeitung, 1927](https://archive.org/details/molkereizeitung411unse/page/n1460/mode/1up) · DE  
+   T. 41, cz. 1, ogłoszenie 10868, koniec maja: Dampfmolkerei Bärenwalde sprzedaje wyrabiacz masła i masielnicę. W cz. 2 ogłoszenie 2489 z lata, obraz 136: szuka ucznia albo młodego pracownika. — Sprawdzono na obrazie strony · XII 2026
+
+152. [Molkerei-Zeitung, 1928, pierwsze półrocze](https://archive.org/details/molkereizeitung421unse/page/n626/mode/1up) · DE  
+   T. 42, cz. 1, s. 611, ogłoszenie 4542, marzec: Behling szuka samodzielnego pomocnika. Ogłoszenie 5266, przełom marca i kwietnia, obraz 726: posada zajęta. — Sprawdzono na obrazie strony · XII 2026
+
+153. [Molkerei-Zeitung, 1928, drugie półrocze](https://archive.org/details/molkereizeitung422unse/page/n173/mode/1up) · DE  
+   T. 42, cz. 2, ogłoszenie 1112, lipiec. „Gutsmolkerei”, podpis: Gutsverwaltung Bärenwalde, Krs. Schlochau. — Sprawdzono na obrazie strony · XII 2026
+
+154. [Molkerei-Zeitung, 1929, nr 28](https://archive.org/details/molkereizeitung431unse/page/n515/mode/1up) · DE  
+   T. 43, cz. 1, ogłoszenie 3219, początek marca. Zarząd majątku szuka pomocnika do „naszej małej mleczarni parowej”. — Sprawdzono na obrazie strony · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie trzecie, 20 grudnia 2026 To niezależna kronika lokalna. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. W wydaniu trzecim dodano pięć skanów i osiemnaście pozycji bibliograficznych, uzupełniono dzieje szkoły i powojennej wsi oraz sprostowano biogram Rudolpha von Kocha. Dla pozycji 1–125 zachowano wcześniejsze informacje o weryfikacji, uzupełniając m.in. opis planu z 2009 roku. Poprawiono między innymi przypisanie nadania z 1397 roku, opis wiadomości o przywileju z 1342 roku, daty pobytu botanika Caspary’ego i szczegóły hasła z leksykonu Meyersa. Tam, gdzie źródła się różnią, pokazujemy obie wersje. Nazwisk żyjących osób prywatnych nie podajemy. Pejzaż z kościołem jest ilustracją wykonaną z pomocą AI na podstawie fotografii Dawida Ożana. Rozmieszczenie zabudowań na ilustracji jest wyobrażone. Schemat okolicy opracowano na podstawie dawnej mapy. W czytelni zamieszczono wycinki dawnych druków, mapy i fotografię. Szczegóły pochodzenia podano w bibliografii. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie trzecie, 20 grudnia 2026 To niezależna kronika lokalna. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. W wydaniu trzecim dodano pięć skanów i osiemnaście pozycji bibliograficznych, uzupełniono dzieje szkoły i powojennej wsi oraz sprostowano biogram Rudolpha von Kocha. 22 grudnia 2026 roku dodano pozycje 144–154: grób i kamień z 1826 roku, ogłoszenia mleczarni z lat 1924–1929 oraz uwagę o mycie z 1863 roku. Dla pozycji 1–125 zachowano wcześniejsze informacje o weryfikacji, uzupełniając m.in. opis planu z 2009 roku. Poprawiono między innymi przypisanie nadania z 1397 roku, opis wiadomości o przywileju z 1342 roku, daty pobytu botanika Caspary’ego i szczegóły hasła z leksykonu Meyersa. Tam, gdzie źródła się różnią, pokazujemy obie wersje. Nazwisk żyjących osób prywatnych nie podajemy. Pejzaż z kościołem jest ilustracją wykonaną z pomocą AI na podstawie fotografii Dawida Ożana. Rozmieszczenie zabudowań na ilustracji jest wyobrażone. Schemat okolicy opracowano na podstawie dawnej mapy. W czytelni zamieszczono wycinki dawnych druków, mapy i fotografię. Szczegóły pochodzenia podano w bibliografii. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
