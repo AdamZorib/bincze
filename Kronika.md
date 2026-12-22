@@ -475,7 +475,7 @@ Czy Behling prowadził mleczarnię dworską, znaną z 1894 i 1903 roku, czy w�
 
 ### Od folwarku do gospodarstw
 
-Kto po rotmistrzu von Willisenie? Atlas dziedzictwa ewangelickiego podaje kolejno: 1906 Willisen, 1909 bank ziemski, 1913 von Koch. Druki z epoki układają się nieco inaczej. Księga adresowa z 1906 roku także wymienia Willisena: „rotmistrz w stanie spoczynku Max baron von Willisen”. Wykaz pruskich nobilitacji z 1908 roku wymienia pod datą 30 października Rudolpha Kocha, radcę handlowego z Berlina, „właściciela dóbr Bärenwalde w powiecie człuchowskim”. Koch miał więc majątek najpóźniej jesienią 1908 roku. Daty i ceny kupna nie znaleźliśmy. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [94](https://archive.org/details/archivfurstammun10rheu) [155](https://archive.org/details/Posen)
+Kto po rotmistrzu von Willisenie? Atlas dziedzictwa ewangelickiego podaje kolejno: 1906 Willisen, 1909 bank ziemski, 1913 von Koch. Druki z epoki układają się nieco inaczej. Księga adresowa z 1906 roku także wymienia Willisena: „rotmistrz w stanie spoczynku Max baron von Willisen”. Wykaz pruskich nobilitacji z 1908 roku wymienia pod datą 30 października Rudolpha Kocha, radcę handlowego z Berlina, „właściciela dóbr Bärenwalde w powiecie człuchowskim”. Koch miał więc majątek najpóźniej jesienią 1908 roku. Daty i ceny kupna nie znaleźliśmy. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [94](https://archive.org/details/archivfurstammun10rheu) [155](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
 Kim był nowy właściciel? Urodził się w 1847 roku w Gandersheim. W księdze rodów z 1913 roku widnieje jako dziedzic Bärenwalde i członek dyrekcji Banku Rzeszy. Tu trzeba sprostować księgę. Według biografa Manfreda Pohla Koch w latach 1878–1909 zasiadał w zarządzie **Deutsche Banku**. W Banku Rzeszy należał do komitetu centralnego. W 1914 roku stanął na czele rady nadzorczej Deutsche Banku. [106](https://archive.org/details/deutschesgeschle241koer) [129](https://www.deutsche-biographie.de/gnd136109608.html)
 
@@ -1104,7 +1104,7 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Pomóc
 
 6. Rękopis katastru z lat 1772–1773. Przy każdym gospodarzu ma siedem rubryk, których indeks nie podaje. [11](https://www.odessa3.org/collections/land/wprussia/)
 
-7. Data, cena i kolejni uczestnicy sprzedaży dóbr. W księgach adresowych z 1903 i 1906 roku figuruje von Willisen, w październiku 1908 roku właścicielem jest już Koch. Atlas wymienia po drodze bank ziemski. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_207_160978) [94](https://archive.org/details/archivfurstammun10rheu) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [155](https://archive.org/details/Posen)
+7. Data, cena i kolejni uczestnicy sprzedaży dóbr. W księgach adresowych z 1903 i 1906 roku figuruje von Willisen, w październiku 1908 roku właścicielem jest już Koch. Atlas wymienia po drodze bank ziemski. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_207_160978) [94](https://archive.org/details/archivfurstammun10rheu) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [155](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
 8. Akta gospodarstw rentowych z lat 1927–1942 w Szczecinie i teczka nauczycieli z lat 1845–1919 w Pile. Znamy tylko ich opisy. [32](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=12&_Seria_delta=60&_Seria_id_serii=382736&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [27](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=117&_Seria_delta=20&_Seria_id_serii=486204&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
@@ -1674,7 +1674,7 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 154. [Molkerei-Zeitung, 1929, nr 28](https://archive.org/details/molkereizeitung431unse/page/n515/mode/1up) · DE  
    T. 43, cz. 1, ogłoszenie 3219, początek marca. Zarząd majątku szuka pomocnika do „naszej małej mleczarni parowej”. — Sprawdzono na obrazie strony · XII 2026
 
-155. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen) · DE  
+155. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) · DE  
    Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich, s. 614, wykaz właścicieli ziemskich, powiat Schlochau: „Bärenwalde. (R.) Rittmeister a. D. Max Frhr. v. Willisen”. — Sprawdzono na obrazie strony · XII 2026
 
 156. [Der Gesellige, nr 296 z 17 XII 1899 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_296_259541/page/n4/mode/1up) · DE  
