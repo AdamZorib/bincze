@@ -62,7 +62,19 @@ Po pokoju toruńskim z 1466 roku okolica znalazła się w granicach Królestwa P
 
 W spisie są trzy karczmy. Przed wsią pracował młyn „na rzeczce płynącej z błota”. Przy młynie był staw, w którym prawo połowu mieli tylko niektórzy chłopi. Kościół lustratorzy nazwali kościołem „podawania królewskiego”, czyli takim, do którego plebana przedstawiał król. Gburzy i sołtys płacili plebanowi po ćwiertni zboża od osiadłej włóki, a dziesięcina szła do arcybiskupa, do Kamienia. [4](https://czarne.pl/solectwo-bincze.html)
 
-Ta sama strona wylicza dla drugiej połowy XVI wieku szlacheckich posiadaczy. F. Gockowski miał 2 łany, trzech Winterów 20 łanów i dwa folwarki, Doręgowska 2 łany, M. Mrowski 7 łanów i folwark. Atlas dziedzictwa ewangelickiego dodaje Macieja Ostkowskiego. Jak te działy mają się do wsi z sołtysem i trzydziestoma gburami, gminny tekst nie wyjaśnia. Nie mówi też, z których ksiąg pochodzą oba zestawienia. Słownik nazw odsyła przy roku 1565 do wydania lustracji, a przy roku 1570 do tomu *Źródeł dziejowych*. Od nich trzeba by zacząć sprawdzanie. [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
+### Kto płacił pobór w 1570 roku?
+
+Gminna strona wylicza dla drugiej połowy XVI wieku szlacheckich posiadaczy: trzech Winterów z 20 łanami i dwoma folwarkami, Doręgowską z 2 łanami i M. Mrowskiego z 7 łanami i folwarkiem. Źródła nie podaje. To rejestr poborowy z 1570 roku, wydany drukiem w 1911 roku. Imiona i liczby się w nim zgadzają. [4](https://czarne.pl/solectwo-bincze.html) [162](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=240)
+
+Bińcze ma tam dwa osobne wpisy. Pierwszy, „Berwaldt”, liczy 50 łanów. Paweł Winter miał folwark, 6 osiadłych łanów, dwóch zagrodników i młyn o jednym kole. Baltazar Winter miał 8 łanów, z tego 2 przy folwarku. Marcin Winter płacił od 8 łanów i jednego zagrodnika, a pani „Darringsche” od 2. Razem wyszło 15 florenów i 26 groszy. Drugi wpis, „Berenwaldt”, wymienia Michała „Mrawskiego”. Miał 7 łanów, z tego 5 przy folwarku, i zapłacił floren i 10 groszy. Obie sumy przeliczyliśmy i się zgadzają. Floren miał 30 groszy. [162](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=240)
+
+![Bińcze w rejestrze z 1570 roku](assets/pobor1570.webp)
+
+Dwa wpisy z wydania z 1911 roku, s. 220 i 237. U góry trzej Winterowie i pani „Darringsche”, u dołu Michał „Mrawski”. [162](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=240)
+
+Wpisy różnią się co do kościoła. Pierwszy zalicza wieś do parafii w Chrząstowie, po niemiecku Christfelde. Drugi mówi o wsi, „w której jest kościół”. Skąd ta różnica, nie wiemy. Wydawca w indeksie połączył oba wpisy. [162](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=240)
+
+Gmina wymienia też F. Gockowskiego z 2 łanami. W żadnym z dwóch wpisów go nie ma, więc tej wiadomości nie potwierdzamy. Atlas dziedzictwa ewangelickiego dodaje Macieja Ostkowskiego. Jak działy szlacheckie mają się do wsi z sołtysem i trzydziestoma gburami, żadne z tych źródeł nie wyjaśnia. Słownik nazw odsyła przy roku 1565 do wydania lustracji. Tego wydania jeszcze nie sprawdziliśmy. [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
 > **Zasadzka nad Kamionką**  
 > Gmina opisuje wydarzenie z czerwca 1612 roku. Zaciężni pułkownika Denhoffa, zapewne nieopłaceni, grabili gospodarstwa. Chłopi z Bińcza, Barkowa, Chrząstkowa, Uniechowa, Biskupnicy i Strzeczony, uzbrojeni w kosy i widły, urządzili na nich zasadzkę w zaroślach koło młyna nad Kamionką. Zginąć miało 33 żołnierzy i markietanka. Strat chłopów opis nie zna. Sprawa trafiła na dwór królewski, ale do rozprawy nie doszło, bo pułk wyruszył pod Smoleńsk. Strona nie wskazuje źródła, a relacji współczesnej zdarzeniu nie znaleźliśmy. [4](https://czarne.pl/solectwo-bincze.html)
@@ -222,7 +234,7 @@ E. Jacobson, 1868, powiat Schlochau, poz. 8. Zestawione fragmenty stron 126–12
 
 Po Johannie Joachimie von Brunn, właścicielu od 1781 roku, dobra pozostały w rodzinie przez dwa pokolenia. Almanach szlachecki z Gothy podaje, że 14 września 1812 roku urodziła się w Bińczu Pauline Josephine Theodore von Brunn. 2 sierpnia 1830 roku wyszła w Elblągu za Ernsta Friedricha Wilhelma von Zitzewitza, którego almanach nazywa panem na Bińczu. Podręcznik z 1858 roku potwierdza: właściciel v. Zitzewitz. Ernst zmarł w Bińczu w 1861 roku. [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114) [57](https://archive.org/details/gothaischesgenea1919goth) [55](https://archive.org/details/WestPrussia-AddressBooks)
 
-Po jego śmierci dobra się rozeszły. Syna Franza almanach nazywa „dawniejszym” panem na Bińczu. Część przy hucie została przy wdowie. Jej syn Konrad, urodzony w Bińczu w 1848 roku, zmarł w 1882 roku „w domu matki w Bärenwalder Hütte”. W sierpniu 1883 roku wdowa, podpisana „von Zitzewitz, geb. von Brunn”, ogłosiła w szczecińskiej gazecie, że chce sprzedać dobra Bärenwalde i Ruthenberg, razem 6843 morgi, w tym 2016 mórg lasu. Zachwalała ogród, park, las bukowy i dziesięć minut jazdy do stacji. Dodała, że Bärenwalde jest posiadłością „stuletnią”. Zgadza się to z rokiem 1781, od którego księgi wymieniają von Brunna. [57](https://archive.org/details/gothaischesgenea1919goth) [59](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) [69](https://archive.org/details/jbc.bj.uj.edu.pl.0353_NDIGCZAS042923_103076022) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
+Po jego śmierci dobra się rozeszły. Syna Franza almanach nazywa „dawniejszym” panem na Bińczu. Część przy hucie została przy wdowie. Jej syn Konrad, urodzony w Bińczu w 1848 roku, zmarł w 1882 roku „w domu matki w Bärenwalder Hütte”. Wdowa rozporządzała jednak dużą częścią dóbr. W październiku 1872 roku ogłosiła z Bärenwalde dzierżawę dwóch majątków na dwanaście lat: Ruthenberg, około 2000 mórg roli, i Neuberg, około 1000 mórg. Neuberg to najpewniej późniejszy folwark Neubergen. [165](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81645539/page/n2/mode/1up) W sierpniu 1883 roku wdowa, podpisana „von Zitzewitz, geb. von Brunn”, ogłosiła w szczecińskiej gazecie, że chce sprzedać dobra Bärenwalde i Ruthenberg, razem 6843 morgi, w tym 2016 mórg lasu. Zachwalała ogród, park, las bukowy i dziesięć minut jazdy do stacji. Dodała, że Bärenwalde jest posiadłością „stuletnią”. Zgadza się to z rokiem 1781, od którego księgi wymieniają von Brunna. [57](https://archive.org/details/gothaischesgenea1919goth) [59](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) [69](https://archive.org/details/jbc.bj.uj.edu.pl.0353_NDIGCZAS042923_103076022) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
 
 29 grudnia 1883 roku wydział powiatowy przesunął granicę. Majątek Pauline von Zitzewitz, 862,86 hektara, oraz grunt jej córki Marie, 92,89 hektara, odłączono od obszaru dworskiego Bärenwalde i przyłączono do obszaru Raciniewo. Od tego dnia dawna huta i dobra przy wsi należały do dwóch różnych jednostek. Tu zaczyna się osobna historia Biernatki. Dlatego liczb ze spisów sprzed 1884 roku i późniejszych nie wolno zestawiać wprost. [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248) [50](https://adamzorib.github.io/biernatka/)
 
@@ -321,7 +333,9 @@ W maju 1900 roku „Der Gesellige” donosił o pożarze, który strawił przesz
 
 Jedenaście lat później inna gazeta pozwala prześledzić przebieg jednego popołudnia. 14 sierpnia 1911 roku około drugiej wybuchł pożar w lesie między Bińczem a Olszanowem. Las należał do von Zitzewitza z Bärenwalderhütte, czyli właściciela majątku przy dawnej hucie, nie dóbr w Bińczu. O szóstej nadeszła wieść, że spłonęło około stu mórg, a ogień ugaszono. Kiedy korespondent kończył notatkę, znowu było widać wielką łunę, tym razem w stronie Biskupnicy. [24](https://kpbc.umk.pl/Content/166291/PDF/KM_01427_1911_II_193.pdf#page=6) [50](https://adamzorib.github.io/biernatka/)
 
-Toruńska gazeta z 30 maja 1900 roku podała o pożarze przy przystanku Bärenwalde inne szczegóły: około 240 mórg lasu i iskry z parowozu pociągu roboczego, w środę w południe. Obie gazety piszą o dwudziestoletnim młodniku, ale ich numery dzielą prawie trzy tygodnie. Mogło chodzić o to samo zdarzenie albo o dwa pożary. Rok zaczął się zresztą od ognia. Na początku stycznia gazeta doniosła o pożarze domu mistrza ceglarskiego. Jego żona wbiegła do płonącego mieszkania po 140 marek oszczędności i została przysypana, gdy dom runął. Ciężko poparzoną odwieziono do szpitala. To jedyny ślad cegielni w prasie tych lat. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72311860) [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_002_260101) [22](https://kpbc.umk.pl/Content/260207/PDF/KM_02475_1900_110.pdf#page=2)
+Niecałe dwa tygodnie po tej wiadomości zapaliło się znowu. 23 maja 1900 roku, w środę w południe, przy przystanku Bärenwalde spłonęło około 240 mórg dwudziestoletniego młodnika. Zapalił go parowóz pociągu roboczego. Doniosły o tym gazety z Gdańska i Torunia. O pierwszym pożarze „Der Gesellige” pisał już 12 maja, więc były to dwa różne pożary. [163](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635360/page/n5/mode/1up) Rok zaczął się zresztą od ognia. Na początku stycznia gazeta doniosła o pożarze domu mistrza ceglarskiego. Jego żona wbiegła do płonącego mieszkania po 140 marek oszczędności i została przysypana, gdy dom runął. Ciężko poparzoną odwieziono do szpitala. To jedyny ślad cegielni w prasie tych lat. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72311860) [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_002_260101) [22](https://kpbc.umk.pl/Content/260207/PDF/KM_02475_1900_110.pdf#page=2)
+
+Z tych lat jest też wiadomość o śmierci na drodze. 18 stycznia 1893 roku na szosie między Barkowem a Bińczem zginął robotnik Nitz ze Strzeczony. Zsiadał z wozu, gdy w plecy uderzył go dyszel wozu jadącego za nim. Według gazety zmarł na miejscu. [164](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77411268/page/n0/mode/1up)
 
 ![Wiadomość dopisywana w trakcie pożaru](assets/pozar.webp)
 
@@ -730,6 +744,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1566** — Johann Elard zostaje pomocnikiem pastora w Człuchowie i Bińczu. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
+**1570** — Rejestr poborowy wymienia trzech Winterów, panią „Darringsche” i Michała „Mrawskiego”. [162](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=240)
+
 **1610 i 1643** — Carstede i Dubois odlewają dzwony opisane w inwentarzu z 1942 roku. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
 **VI 1612** — Zasadzka chłopów na zaciężnych nad Kamionką, według gminnej historii. [4](https://czarne.pl/solectwo-bincze.html)
@@ -780,6 +796,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **23 V 1891** — Umiera Hans Wilckens, właściciel dóbr. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_120_155452)
 
+**18 I 1893** — Robotnik Nitz ginie na szosie z Barkowa, uderzony dyszlem. [164](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77411268/page/n0/mode/1up)
+
 **26 III 1893** — Wdowa po Wilckensie wychodzi za barona Paula von der Goltza. [104](https://archive.org/details/gothaischesgenea481unse)
 
 **I 1894** — Baron von der Goltz naczelnikiem obwodu Łoża. [82](https://archive.org/details/pbc.gda.pl.Nr_03_75094)
@@ -787,6 +805,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **31 VIII 1899** — Wiadomość z Człuchowa: baronowa von der Goltz sprzedała dobra rotmistrzowi von Willisenowi za 525 000 marek. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_207_160978)
 
 **V 1900** — Pożar ponad 300 mórg młodnika sosnowego koło Bińcza. [22](https://kpbc.umk.pl/Content/260207/PDF/KM_02475_1900_110.pdf#page=2)
+
+**23 V 1900** — Drugi pożar lasu w tym miesiącu, około 240 mórg przy przystanku. [163](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635360/page/n5/mode/1up)
 
 **1903** — Księga adresowa: 1898 hektarów, właściciel von Willissen, parowa mleczarnia i telefon numer 1. [23](https://archive.org/details/WestPrussia-AddressBooks)
 
@@ -947,6 +967,8 @@ Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 
 
 **Caspary, Robert (1818–1887)** — Botanik z Królewca, gość w Bińczu w sierpniu 1887 roku.
 
+**„Darringsche”, pani** — Szlachcianka, w 1570 roku płaciła od 2 łanów. Gminna strona pisze Doręgowska.
+
 **Dubois, Franz** — Ludwisarz, twórca dzwonu z 1643 roku.
 
 **Elard, Johann** — Pomocnik pastora w Człuchowie i Bińczu od 1566 roku.
@@ -981,7 +1003,11 @@ Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 
 
 **Maske, Johann i Johann Gottlieb** — Pastor i jego syn, późniejszy student teologii.
 
+**Mrawski (Mrowski), Michał** — Szlachcic, w 1570 roku miał 7 łanów, z tego 5 przy folwarku.
+
 **Panske, Paul** — Wydawca przywilejów komturstwa człuchowskiego, 1921.
+
+**Nitz** — Robotnik ze Strzeczony, zginął w styczniu 1893 roku na szosie pod Bińczem.
 
 **Pfefferkorn, Joachim** — Pastor z Pasewalku, w Bińczu około 1600 roku.
 
@@ -1008,6 +1034,8 @@ Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 
 **Wilkens, Hans** — Podporucznik rezerwy, pan na Bińczu. Zmarł 23 maja 1891 roku. W drukach także Wilckens.
 
 **Willissen, von** — Rotmistrz, nabywca dóbr w 1899 roku, właściciel w 1903 roku. W księdze z 1906 roku Max Freiherr von Willisen.
+
+**Winter, Baltazar, Marcin i Paweł** — Szlachta z rejestru z 1570 roku, razem 20 osiadłych łanów. Paweł miał też młyn.
 
 **Zitzewitz, Ernst Friedrich Wilhelm von** — Pan na Bińczu, zmarł tu w 1861 roku.
 
@@ -1058,7 +1086,7 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Pomóc
 
 2. Artykuł nauczyciela Priebego z 1884 roku w czasopiśmie towarzystwa historycznego rejencji kwidzyńskiej, zeszyt 14, s. 54. Znamy z niego jedno zdanie, a może mówić więcej o dokumencie z 1342 roku i o „najstarszych księgach kościelnych”. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-3. Lustracja z 1565 roku i rejestr z 1570 roku. Gmina cytuje je bez wskazania wydania. Warto sprawdzić, skąd pochodzą 72 włóki wsi i działy szlacheckie. [4](https://czarne.pl/solectwo-bincze.html) [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
+3. Lustracja z 1565 roku. Gmina cytuje ją bez wskazania wydania. Warto sprawdzić, skąd pochodzą 72 włóki wsi. Działy szlacheckie odnaleźliśmy w rejestrze z 1570 roku, oprócz 2 łanów Gockowskiego. [162](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=240) [4](https://czarne.pl/solectwo-bincze.html) [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
 4. Źródło opisu zasadzki z 1612 roku. [4](https://czarne.pl/solectwo-bincze.html)
 
@@ -1657,6 +1685,18 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 161. [Adolf Ludin, Die Wasserkräfte, t. 1](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up) · DE  
    Berlin 1913, s. 364, ryc. 179, plan sieci elektrowni Lottin; s. 368, stan z 1 lipca 1906 r. Ten sam plan: „Elektrotechnische Zeitschrift”, z. 43 z 24 X 1907, s. 1028. Przy Bärenwalde transformator 30 KW. — Sprawdzono na obrazie strony · XII 2026
 
+162. [Ignacy T. Baranowski (wyd.), Prusy Królewskie, cz. I, Źródła dziejowe, t. XXIII](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=240) · PL  
+   Warszawa 1911. Rejestr poborowy z 1570 roku. S. 220: „Berwaldt ad parochiam Kriestveldt”. S. 237, obraz 257: „Berenwaldt villa in qua templum”. Indeks wydawcy łączy oba wpisy. — Sprawdzono na obrazie strony · XII 2026
+
+163. [Danziger Courier, nr 122 z 27 V 1900 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635360/page/n5/mode/1up) · DE  
+   Wiadomość ze Szczecinka z 24 maja: w południe poprzedniego dnia przy przystanku Bärenwalde spłonęło około 240 mórg lasu. — Sprawdzono na obrazie strony · XII 2026
+
+164. [Thorner Zeitung, nr 20 z 24 I 1893 r., drugi arkusz](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77411268/page/n0/mode/1up) · DE  
+   Wiadomość z Człuchowa z 20 stycznia: śmierć robotnika Nitza na szosie między Barkowem a Bińczem. — Sprawdzono na obrazie strony · XII 2026
+
+165. [Danziger Zeitung, nr 7558 z 20 X 1872 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81645539/page/n2/mode/1up) · DE  
+   Ogłoszenie o dzierżawie dóbr Ruthenberg i Neuberg, podpisane w Bärenwalde „v. Zitzewitz, geb. v. Brunn”. — Sprawdzono na obrazie strony · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie trzecie, 20 grudnia 2026 To niezależna kronika lokalna. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. W wydaniu trzecim dodano pięć skanów i osiemnaście pozycji bibliograficznych, uzupełniono dzieje szkoły i powojennej wsi oraz sprostowano biogram Rudolpha von Kocha. 22 grudnia 2026 roku dodano pozycje 144–154: grób i kamień z 1826 roku, ogłoszenia mleczarni z lat 1924–1929 oraz uwagę o mycie z 1863 roku. Pozycje 155–159 to właściciel dóbr w 1906 roku, polowanie z 1899 roku, licytacja z 1898 roku, odznaczenie z 1918 roku i rozkład jazdy z 1944 roku. Pozycja 160 to listy strat z lat 1914–1919, a 161 plan sieci elektrycznej z 1907 roku. Dla pozycji 1–125 zachowano wcześniejsze informacje o weryfikacji, uzupełniając m.in. opis planu z 2009 roku. Poprawiono między innymi przypisanie nadania z 1397 roku, opis wiadomości o przywileju z 1342 roku, daty pobytu botanika Caspary’ego i szczegóły hasła z leksykonu Meyersa. Tam, gdzie źródła się różnią, pokazujemy obie wersje. Nazwisk żyjących osób prywatnych nie podajemy. Pejzaż z kościołem jest ilustracją wykonaną z pomocą AI na podstawie fotografii Dawida Ożana. Rozmieszczenie zabudowań na ilustracji jest wyobrażone. Schemat okolicy opracowano na podstawie dawnej mapy. W czytelni zamieszczono wycinki dawnych druków, mapy i fotografię. Szczegóły pochodzenia podano w bibliografii. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie trzecie, 20 grudnia 2026 To niezależna kronika lokalna. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. W wydaniu trzecim dodano pięć skanów i osiemnaście pozycji bibliograficznych, uzupełniono dzieje szkoły i powojennej wsi oraz sprostowano biogram Rudolpha von Kocha. 22 grudnia 2026 roku dodano pozycje 144–154: grób i kamień z 1826 roku, ogłoszenia mleczarni z lat 1924–1929 oraz uwagę o mycie z 1863 roku. Pozycje 155–159 to właściciel dóbr w 1906 roku, polowanie z 1899 roku, licytacja z 1898 roku, odznaczenie z 1918 roku i rozkład jazdy z 1944 roku. Pozycja 160 to listy strat z lat 1914–1919, 161 plan sieci elektrycznej z 1907 roku, a 162–165 rejestr poborowy z 1570 roku i trzy wiadomości prasowe z lat 1872–1900. Dla pozycji 1–125 zachowano wcześniejsze informacje o weryfikacji, uzupełniając m.in. opis planu z 2009 roku. Poprawiono między innymi przypisanie nadania z 1397 roku, opis wiadomości o przywileju z 1342 roku, daty pobytu botanika Caspary’ego i szczegóły hasła z leksykonu Meyersa. Tam, gdzie źródła się różnią, pokazujemy obie wersje. Nazwisk żyjących osób prywatnych nie podajemy. Pejzaż z kościołem jest ilustracją wykonaną z pomocą AI na podstawie fotografii Dawida Ożana. Rozmieszczenie zabudowań na ilustracji jest wyobrażone. Schemat okolicy opracowano na podstawie dawnej mapy. W czytelni zamieszczono wycinki dawnych druków, mapy i fotografię. Szczegóły pochodzenia podano w bibliografii. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
