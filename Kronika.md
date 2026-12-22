@@ -296,6 +296,8 @@ W październiku 1852 roku von Zitzewitz, właściciel dóbr rycerskich w Bärenw
 
 Kto był formalnym właścicielem za życia Ernsta, nie jest pewne. Wykaz dóbr rycerskich z 1857 roku podaje przy Bärenwalde „Frau v. Zitzewitz”, najpewniej Pauline, bo dobra pochodziły z jej rodziny. Drugi spis tego samego autora, też z 1857 roku, wymienia Bärenwalde dwa razy: przy panu i przy pani von Zitzewitz. [187](https://archive.org/details/bub_gb_4rFAAAAAcAAJ/page/n276/mode/1up) Przy pani von Zitzewitz zapisano także Raciniewo. [186](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
+Pod koniec życia Ernst ciężko chorował. W maju 1860 roku właściciel z Bińcza zamówił w Berlinie sześć butelek modnego wtedy wyciągu słodowego Hoffa. Pisał, że choroba prawie rok trzymała go w łóżku i że po wyciągu wracają mu siły, czego nie dały najlepsze wina. Podpisał się samym nazwiskiem, ale najpewniej był to on. Fabrykant użył listu jako reklamy. Wydrukowano go jeszcze w Wigilię 1861 roku, gdy Ernst już nie żył. [224](https://www.digitale-sammlungen.de/de/view/bsb10487701?page=1248)
+
 Po śmierci Ernsta w 1861 roku dobra się rozeszły. Syna Franza almanach nazywa „dawniejszym” panem na Bińczu. Część przy hucie została przy wdowie. Jej syn Konrad, urodzony w Bińczu w 1848 roku, zmarł w 1882 roku „w domu matki w Bärenwalder Hütte”. Wdowa rozporządzała jednak dużą częścią dóbr. W październiku 1872 roku ogłosiła z Bärenwalde dzierżawę dwóch majątków na dwanaście lat: Ruthenberg, około 2000 mórg roli, i Neuberg, około 1000 mórg. Neuberg to najpewniej późniejszy folwark Neubergen. W lipcu 1875 roku chciała oba majątki sprzedać. Podała wtedy 6000 mórg. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659579/page/n2/mode/1up) [165](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81645539/page/n2/mode/1up) W sierpniu 1883 roku wdowa, podpisana „von Zitzewitz, geb. von Brunn”, ogłosiła w szczecińskiej gazecie, że chce sprzedać dobra Bärenwalde i Ruthenberg, razem 6843 morgi, w tym 2016 mórg lasu. Zachwalała ogród, park, las bukowy i dziesięć minut jazdy do stacji. Dodała, że Bärenwalde jest posiadłością „stuletnią”. Zgadza się to z rokiem 1781, od którego księgi wymieniają von Brunna. [57](https://archive.org/details/gothaischesgenea1919goth) [59](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) [69](https://archive.org/details/jbc.bj.uj.edu.pl.0353_NDIGCZAS042923_103076022) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
 
 29 grudnia 1883 roku wydział powiatowy przesunął granicę. Majątek Pauline von Zitzewitz, 862,86 hektara, oraz grunt jej córki Marie, 92,89 hektara, odłączono od obszaru dworskiego Bärenwalde i przyłączono do obszaru Raciniewo. Od tego dnia dawna huta i dobra przy wsi należały do dwóch różnych jednostek. Tu zaczyna się osobna historia Biernatki. Dlatego liczb ze spisów sprzed 1884 roku i późniejszych nie wolno zestawiać wprost. [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248) [50](https://adamzorib.github.io/biernatka/)
@@ -332,6 +334,8 @@ W wyborach 1893 roku mieszkańcy Neubergen, dzisiejszego Przygórza, głosowali 
 
 Za koleją przyszła poczta. 15 grudnia 1885 roku dotychczasowy punkt pomocniczy zastąpiła agencja pocztowa „Bärenwalde (Westpreußen)”, położona dwa kilometry na południe od stacji, czyli we wsi. W styczniu 1886 roku otwarto przy niej placówkę telegraficzną. [72](https://archive.org/details/pbc.gda.pl.Nr_51_75649) [73](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_020_138963)
 
+Nie była to pierwsza próba. Agencję pocztową o nazwie Bärenwalde otwarto już około 1878 roku, a w 1882 roku ją zamknięto. Dlaczego, urzędowy dziennik nie podał. [226](https://www.digitale-sammlungen.de/de/view/bsb11363618?page=35) [227](https://www.digitale-sammlungen.de/de/view/bsb11501996?page=398)
+
 Stację postawiono na północny zachód od wsi, na skraju lasu. Tor biegnie tam granicą pól i boru. Od dworu dzieliło ją według księgi adresowej z 1903 roku półtora kilometra, według leksykonu Meyersa dwa. Dla podróżnego, który miał w papierach adres Bärenwalde, wysiadka z pociągu oznaczała więc jeszcze kawałek drogi. Dla rachmistrza spisowego budynki stacji były osobną pozycją wśród zamieszkanych miejsc obszaru dworskiego. [34](http://igrek.amzp.pl/details.php?id=7233) [23](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) [28](https://www.meyersgaz.org/place/10108074) [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 ### Wizyta profesora z Królewca
@@ -362,6 +366,8 @@ Sprawozdanie dr. Abromeita z rękopiśmiennych notatek Roberta Caspary’ego, dr
 Thorner Presse z 3 września 1899 roku. „Das Rittergut Bärenwalde (Dorf) ist von der Baronin v. d. Goltz für 525 000 Mark an Herrn Rittmeister v. Willisen verkauft worden.” [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_207_160978)
 
 W grudniu 1899 roku grudziądzki „Der Gesellige” odnotował skutek uboczny. Baron, który „sprzedał swój majątek”, stracił miejsce w sejmiku powiatowym, a na jego miejsce wybrano asesora sądowego dr. Gausego. Księga adresowa z 1903 roku zapisuje właściciela jako von Willissen, przez dwa s. [21](https://kpbc.umk.pl/Content/259544/PDF/KM_02475_1899_299.pdf#page=2) [23](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up)
+
+Dziesięć lat wcześniej polowano tu z większym rozmachem. 7 grudnia 1889 roku szesnastu strzelców zabiło 122 zające i lisa. Królem polowania został landrat Kersten z Człuchowa, z piętnastoma zającami. Do saren gospodarz strzelać zabronił. Leśniczy Metzing pisał z dumą, że dawniej nie trafiano nawet pięćdziesięciu zajęcy. Zimą dokarmiał zwierzynę i tępił wszystko, co na nią polowało. W kilka lat zginęło 61 lisów, 254 ptaki drapieżne, 27 psów i 14 kotów. [225](https://www.digitale-sammlungen.de/de/view/bsb11661007?page=517)
 
 Z pierwszej zimy po sprzedaży została w tej samej gazecie krótka wiadomość z polowań. W grudniu 1899 roku na dobrach rycerskich Bärenwalde siedmiu strzelców upolowało 43 zające. W pobliskim Olszanowie padło ich dwadzieścia i jeden lis. [156](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_296_259541/page/n4/mode/1up)
 
@@ -2066,6 +2072,18 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 223. [Lehrer Priebe, Bärenwalde in Westpreußen, Kreis Schlochau, 1884](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) · DE  
    „Zeitschrift des Historischen Vereins für den Regierungsbezirk Marienwerder”, z. 11/14, s. 54–57, obrazy 386–389. Herby w oknach, napis z epitafium, chorągiew, trumna Franza Karla von Weihera. — Odczyt ze skanu · XII 2026
+
+224. [Magdeburgische Zeitung, dodatek do nr 301 z 24 XII 1861](https://www.digitale-sammlungen.de/de/view/bsb10487701?page=1248) · DE  
+   Reklama „Hoff’scher Malzextract” z listem v. Zitzewitza, Bärenwalde bei Peterswalde, 12 V 1860. — Odczyt ze skanu · XII 2026
+
+225. [Deutsche Jägerzeitung, t. 14, nr 24 z 22 XII 1889](https://www.digitale-sammlungen.de/de/view/bsb11661007?page=517) · DE  
+   List leśniczego W. Metzinga z leśniczówki Bärenwalde, 14 XII 1889 r. — Odczyt ze skanu · XII 2026
+
+226. [Die Hopfenlaube, 1878](https://www.digitale-sammlungen.de/de/view/bsb11363618?page=35) · DE  
+   Wiadomości pocztowe: „in Bärenwalde (Westpreußen) eine Postagentur”. — Odczyt ze skanu · XII 2026
+
+227. [Amtsblatt des Reichs-Postamts, 1882](https://www.digitale-sammlungen.de/de/view/bsb11501996?page=398) · DE  
+   „Die Postagentur in Bärenwalde (Westpr.) ist aufgehoben.” — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
