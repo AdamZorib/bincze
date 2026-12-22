@@ -2,7 +2,7 @@
 
 Kronika miejscowości w gminie Czarne, powiat człuchowski. Wydanie trzecie z 20 grudnia 2026 roku.
 
-- [Kronika](index.html) zawiera sześć części, kalendarium, indeks osób i nazw, wskazówki do poszukiwań rodzinnych, mapy, czytelnię z 39 materiałami, niemieckie streszczenie i 169 źródeł.
+- [Kronika](index.html) zawiera sześć części, kalendarium, indeks osób i nazw, wskazówki do poszukiwań rodzinnych, mapy, czytelnię z 39 materiałami, niemieckie streszczenie i 170 źródeł.
 - [Opowieść](opowiesc.html) ma prolog, 16 rozdziałów i epilog. Około 6800 słów tekstu głównego daje 31–34 minuty przy tempie 200–220 słów na minutę. Odsyłacze prowadzą do dokumentów w kronice. Opowieści można też posłuchać: odtwarzacz na stronie czyta nagrania z katalogu `audio/` (18 plików, ok. 60 minut); po zmianie tekstu rozdziału jego nagranie trzeba wykonać ponownie.
 - [Kronika.md](Kronika.md) i [Zrodla.csv](Zrodla.csv) to kopie redakcyjne tworzone na podstawie strony głównej. CSV jest zapisany w UTF-8 z separatorem średnikowym.
 
@@ -22,7 +22,7 @@ Po publikacji warto sprawdzić [dawny arkusz](https://adamzorib.github.io/bincze
 
 ## Co się zmieniło
 
-- 22 grudnia 2026: pozycje 162–169. Nowy podrozdział o rejestrze poborowym z 1570 roku, z ryciną. Rozdzielono dwa pożary lasu z maja 1900 roku, dodano wypadek na szosie z 1893 roku, sprawę zaginionego robotnika z 1889 roku, sikawkę z 1896 roku i ogłoszenia o dobrach z 1872 i 1875 roku.
+- 22 grudnia 2026: pozycje 162–170. Nowy podrozdział o rejestrze poborowym z 1570 roku, z ryciną. Rozdzielono dwa pożary lasu z maja 1900 roku, dodano wypadek na szosie z 1893 roku, sprawę zaginionego robotnika z 1889 roku, sikawkę z 1896 roku i ogłoszenia o dobrach z 1872 i 1875 roku.
 - 22 grudnia 2026: pozycja 161. Nowy podrozdział o transformatorze na planie sieci elektrycznej z 1907 roku. Poprawiono numer wiersza w podpisie ryciny z zapisem Byntsche i opis wiadomości o sprzedaży dóbr z 1899 roku.
 - 22 grudnia 2026: pozycja 160. Nowy podrozdział o urodzonych w Bińczu na listach strat z lat 1914–1919, z tabelą poległych i ryciną.
 - 22 grudnia 2026: pozycje 155–159. Właściciel dóbr w 1906 roku, polowanie z 1899 roku, licytacja z 1898 roku, odznaczenie z 1918 roku i rozkład jazdy z 1944 roku z ryciną. W opowieści jedno sprostowanie bez nagrania.
