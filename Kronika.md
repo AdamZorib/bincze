@@ -256,6 +256,8 @@ Po Johannie Joachimie von Brunn, właścicielu od 1781 roku, dobra pozostały w 
 
 Kto był właścicielem między nimi? Imiona podaje wezwanie sądowe z 1836 roku. 27 grudnia 1804 roku Johann Theodor Leopold von Brunn wystawił żonie Reginie z domu Lesse zapis dłużny na 10 000 talarów. W styczniu 1805 roku dług wpisano do księgi hipotecznej Bärenwalde. Dokument potem zaginął i sąd szukał jego posiadacza. W 1836 roku Regina była już wdową. Johann Theodor Leopold był najpewniej synem Johanna Joachima, ojcem Pauline i tym von Brunnem, który w 1826 roku znalazł kamień ze znakami. Pokrewieństwa wezwanie jednak nie podaje. [190](https://archive.org/details/bub_gb_vKwDAAAAcAAJ/page/n573/mode/1up)
 
+Około 1816 roku „Th. v. Brunn, auf Bärenwalde” zamówił w Halle książkę o uczestnikach wojen z lat 1813–1815. Skrót pasuje do drugiego imienia Theodor. To najpewniej ten sam właściciel, nadal na swoich dobrach. [194](https://www.digitale-sammlungen.de/de/view/bsb10409618?page=568)
+
 W 1823 roku w dobrach wybuchł pożar. Spłonęły stodoła i dwa budynki dla zwierząt. Właściciel von Brunn dostał z ubezpieczenia 1700 talarów. [191](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n68/mode/1up)
 
 Kto był formalnym właścicielem za życia Ernsta? Wykaz dóbr rycerskich Prus z 1857 roku podaje przy Bärenwalde „Frau v. Zitzewitz”, a nie jej męża. To najpewniej Pauline, bo dobra pochodziły z jej rodziny. Drugi spis tego samego autora, też z 1857 roku, podaje Bärenwalde dwa razy: przy panu i przy pani von Zitzewitz. Kto był formalnym właścicielem, nie jest więc pewne. [187](https://archive.org/details/bub_gb_4rFAAAAAcAAJ/page/n276/mode/1up) Przy niej zapisano także Raciniewo. [186](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
@@ -831,6 +833,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **24 V 1813** — W Hammersteinie zbiera się pięć kompanii Landwehry powiatu chojnickiego. [184](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
 **1818** — Powstaje powiat człuchowski. Przy hucie szkła mieszka 130 osób. [13](https://www.his-data.de/objekt/1/2/8/5/schlochau%2Ckrs%2Crahmen.htm) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
+
+**ok. 1816** — Th. von Brunn z Bärenwalde na liście prenumeratorów książki. [194](https://www.digitale-sammlungen.de/de/view/bsb10409618?page=568)
 
 **26 VII 1821** — Dekret parafialny dla Bińcza, Stołczna i Klausfelde. [173](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n43/mode/1up)
 
@@ -1878,6 +1882,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 193. [Metryka Koronna, Sigillata 18, lata 1712–1716](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. S. 102, 27 XI 1714, Franciszek Teodor Weyher starostą hamersztyńskim, prawo wspólne do starostwa dla jego żony Albertyny Jackowskiej. — Odczyt ze skanu · XII 2026
+
+194. [Erinnerungsbuch für Alle, welche in den Jahren 1813, 1814, 1815 Theil genommen haben an dem heiligen Kampf](https://www.digitale-sammlungen.de/de/view/bsb10409618?page=568) · DE  
+   Halle, ok. 1816 (rok według katalogu). Lista prenumeratorów, obraz 568. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
