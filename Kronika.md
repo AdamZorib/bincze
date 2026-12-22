@@ -151,7 +151,7 @@ Kataster z lat 1772–1773 jest pierwszym źródłem, które wymienia mieszkańc
 
 W indeksie trzeba wybrać *Berenwalde*, a przy nim *Hammerstein* i *Schlochau*. Znajdujemy wtedy **38 pozycji**, między innymi Andreasa Benfke, Frantza Bruna i Petera Hassa. Przy dwóch Andreasach Drat dopisano „Sr.” i „Jr.”, co pozwala odróżnić starszego od młodszego. Imię zapisane jako „Michat” to najpewniej źle odczytany Michael albo Michel. [11](https://www.odessa3.org/collections/land/wprussia/)
 
-Najczęstsze nazwisko to Zimerman. Na osiem jego wystąpień cztery to identyczne wpisy „Zimerman, Michat”. Po cztery razy występują Brun i Raytz. Ile konkretnych osób oznaczają powtórzone wpisy, pokaże dopiero porównanie z rękopisem. Dwa wpisy wymagają osobnej uwagi. „Maskke” bez imienia to być może pastor Johann Maske. Chłopscy Brunowie nie mają nic wspólnego z baronem von Brunn, który kupił dobra dopiero w 1781 roku. Zestawienie nazwisk znajdziesz w indeksie osobowym. [11](https://www.odessa3.org/collections/land/wprussia/) [9](https://kpbc.umk.pl/Content/236255/1693_Neustettin_programm_1909_001.pdf#page=18) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
+Najczęstsze nazwisko to Zimerman. Na osiem jego wystąpień cztery to identyczne wpisy „Zimerman, Michat”. Po cztery razy występują Brun i Raytz. Ile konkretnych osób oznaczają powtórzone wpisy, pokaże dopiero porównanie z rękopisem. Dwa wpisy wymagają osobnej uwagi. „Maskke” bez imienia to być może pastor Johann Maske. Chłopskich Brunów nie należy mylić z baronem von Brunn, który figuruje jako właściciel dopiero od 1781 roku. Zestawienie nazwisk znajdziesz w indeksie osobowym. [11](https://www.odessa3.org/collections/land/wprussia/) [9](https://kpbc.umk.pl/Content/236255/1693_Neustettin_programm_1909_001.pdf#page=18) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
 
 ### Co oznacza 38 u Goldbecka?
 
@@ -539,7 +539,7 @@ Spis abonentów sieci Bärenwalde, Westpr. Większość numerów należy do gosp
 
 W sierpniu 1912 roku parafia dostała nowego duchownego. Pastor Krickau z Schapen w prowincji hanowerskiej został powołany do kościołów w Olszanowie, Bińczu i Raciniewie. W grudniu 1914 roku wieczorny pociąg rozbił na przejeździe do Neubergen, tuż za stacją, wóz piwny ze składu szczecineckiego browaru w Czarnem. Zginęły oba konie, woźnica zdążył się uratować. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_203_166688) [97](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069575)
 
-Kiedy Biernatka oddzieliła się od Bińcza? Gmina wskazuje rok 1929, atlas dziedzictwa ewangelickiego rok 1928, a gminny program opieki nad zabytkami pisze, że była folwarkiem Bińcza do 1800 roku. Tymczasem już w 1903 roku wydawca księgi adresowej przypisywał Bärenwalder Glashütte do Raciniewa. Przy nazwach pochodzących od huty trzeba za każdym razem sprawdzić, czy mowa o własności, granicach jednostki urzędowej czy o osadzie. [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [15](https://bip.czarne.pl/dokumenty/2671) [23](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) [50](https://adamzorib.github.io/biernatka/)
+Kiedy Biernatka oddzieliła się od Bińcza? Gmina wskazuje rok 1929, atlas dziedzictwa ewangelickiego rok 1928, a gminny program opieki nad zabytkami pisze, że była folwarkiem Bińcza do 1800 roku. Urzędową granicę przesunięto wcześniej. 29 grudnia 1883 roku majątek przy hucie przyłączono do obszaru Raciniewo. [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248) Dlatego zapewne w 1903 roku wydawca księgi adresowej przypisywał Bärenwalder Glashütte do Raciniewa. Przy nazwach pochodzących od huty trzeba za każdym razem sprawdzić, czy mowa o własności, granicach jednostki urzędowej czy o osadzie. [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [15](https://bip.czarne.pl/dokumenty/2671) [23](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) [50](https://adamzorib.github.io/biernatka/)
 
 W 1930 roku, według gminnej kroniki, majątek w Bińczu rozparcelowano i powstały gospodarstwa chłopskie. Urzędowe kalendarium obwodu Łoża notuje następny krok: 1 stycznia 1931 roku obszar dworski Bińcze stał się gminą wiejską. Ze wszystkich obszarów dworskich obwodu przetrwał najdłużej. [4](https://czarne.pl/solectwo-bincze.html) [53](http://www.territorial.de/pommern/schlocha/loosen.htm)
 
@@ -631,7 +631,7 @@ Z tego samego lata pochodzi wiadomość o dzwonie. Urząd likwidacyjny rozdziela
 
 W styczniu 1947 roku na liście przedsiębiorstw przechodzących na własność państwa znalazł się parowy tartak przy majątku w Bińczu. W rubryce właściciela jest kreska. Zakładem zarządzał Urząd Ziemski. W lutym wpis powtórzono. [171](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n12/mode/1up)
 
-Dwa pobliskie majątki dostały wtedy nowe nazwy. Nowa Góra, dawniej Neubergen, została urzędowo Przygórzem, a Dziesięcinów, dawniej Zehnruthen, Wygonkami. Szczeciński dziennik ogłosił tę zmianę w czerwcu 1950 roku. [172](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
+W czerwcu 1950 roku szczeciński dziennik ogłosił zmianę nazw dwóch pobliskich majątków. Nowa Góra, dawniej Neubergen, została Przygórzem, a Dziesięcinów, dawniej Zehnruthen, Wygonkami. Obie nowe nazwy były już w wykazie z 1947 roku. [112](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [172](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
 
 W maju 1951 roku wagi i odważniki z gminy Cierznie, a więc i z Bińcza, miano sprawdzać w Lędyczku. Wyznaczono na to trzy dni, od 15 do 17 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [211](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
 
@@ -647,9 +647,9 @@ Spis telefonów na 1954 rok wymienia w centrali Bińcze dziewięć numerów. Po
 
 Jesienią 1954 roku nowej gromadzkiej radzie w Bińczu wyznaczono dziewięciu członków. Tyle samo miały Cierznie, a Przechlewo dwudziestu dwóch. [206](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109765/page/n1/mode/1up) W tym samym czasie przewóz ładunków wagonowych między Szczecinkiem a Bińczem przejęła od kolei Państwowa Komunikacja Samochodowa. Koleją miały nadal jeździć między innymi przesyłki zbyt długie lub zbyt ciężkie na samochód. [208](https://archive.org/details/pbc.gda.pl.Nr_021_114010/page/n2/mode/1up) W grudniu 1957 roku gromadzkiej radzie w Bińczu wyznaczono już piętnaście miejsc. [212](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038477_106109932/page/n1/mode/1up)
 
-W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać usługi dla całej okolicy. Bińcze znalazło się na tej liście przy Barkowie, razem z Chrząstowem i Uniechowem. Przewidywano w nich między innymi ośmioklasową szkołę, przedszkole, ośrodek zdrowia, pocztę i wodociąg. Co z tego planu wykonano w Bińczu, uchwała nie mówi. [179](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
-
 W spisie dróg lokalnych z końca 1966 roku trzy trasy zaczynają się lub kończą w Bińczu: przez Ostrów do Cierzni, przez Rogowo do Uniechowa i do Biskupnicy. Dwie kolejne, z Gwieździna i z Chrząstowa, dochodziły do szosy państwowej pod wsią. [180](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up)
+
+W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać usługi dla całej okolicy. Bińcze znalazło się na tej liście przy Barkowie, razem z Chrząstowem i Uniechowem. Przewidywano w nich między innymi ośmioklasową szkołę, przedszkole, ośrodek zdrowia, pocztę i wodociąg. Co z tego planu wykonano w Bińczu, uchwała nie mówi. [179](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
 Uchwałą z 29 września 1971 roku Bińcze wyłączono z gromady Barkowo i przyłączono do gromady Czarne, ze skutkiem od przełomu roku. Stąd w gminnej historii zdanie „od roku 1972 w gminie Czarne”. Samą gminę powołała uchwała z 9 grudnia 1972 roku. Weszły do niej Biernatka, Bińcze, Domisław, Krzemieniewo, Nadziejewo, Raciniewo, Sierpowo, Sokole i Wyczechy. Olszanowo zostało w gminie Rzeczenica. Te zmiany mają praktyczny skutek. Protokołów dotyczących jednej drogi lub szkoły można szukać w aktach kilku różnych rad. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2) [4](https://czarne.pl/solectwo-bincze.html) [119](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [120](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
@@ -683,7 +683,7 @@ Według katalogu dawnych rezydencji budynek użytkowany przez szkołę spłoną�
 
 Park wpisano do rejestru zabytków 23 kwietnia 1996 roku pod numerem 1594. Program opisuje go jako założenie w angielskim stylu krajobrazowym z połowy XIX wieku. Pałac stał na skraju południowej części parku. Oś widokowa prowadziła do sztucznego stawu. W opisie są jeszcze dwie piwniczki, kamienna kapliczka i mur z bramą wjazdową ozdobioną niedźwiedziami. W gminnej ewidencji figurują zabudowania folwarku: magazyn zbożowy, oficyna, obora, gorzelnia, mleczarnia i kuźnia. [15](https://bip.czarne.pl/dokumenty/2671) [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze)
 
-Folwark po wojnie użytkowało Państwowe Gospodarstwo Rolne w Wyczechach. Plan odnowy miejscowości z 2009 roku wylicza, co z niego zostało: budynek mieszkalny, mleczarnię, gorzelnię, magazyny zbożowe, chlewnię i stodołę. Ten sam plan podaje, że w parku postanowiono zbudować nową świetlicę. Dziś stoi tam Międzypokoleniowe Wiejskie Centrum Aktywności, a obok dwa boiska. [122](https://bip.czarne.pl/dokumenty/1609) [15](https://bip.czarne.pl/dokumenty/2671)
+Po wojnie folwark był państwowy. Druki z lat 1952–1961 piszą o PGR Bińcze [205](https://archive.org/details/bc.wbp.lodz.pl.GlosRobotniczy1952nr089_z_111111/page/n1/mode/1up) [118](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153), późniejsze o gospodarstwie w Wyczechach. Plan odnowy miejscowości z 2009 roku wylicza, co z niego zostało: budynek mieszkalny, mleczarnię, gorzelnię, magazyny zbożowe, chlewnię i stodołę. Ten sam plan podaje, że w parku postanowiono zbudować nową świetlicę. Dziś stoi tam Międzypokoleniowe Wiejskie Centrum Aktywności, a obok dwa boiska. [122](https://bip.czarne.pl/dokumenty/1609) [15](https://bip.czarne.pl/dokumenty/2671)
 
 Centrum aktywności kosztowało 1 050 338,61 zł. Pół miliona złotych pochodziło z unijnego programu dla wsi na lata 2007–2013. [189](https://bip.czarne.pl/dokumenty/2813)
 
@@ -794,7 +794,7 @@ Dwa dzwony wymieniał już inwentarz ogłoszony w czasie II wojny światowej. Sa
 
 ### Ile osób mieszka we wsi?
 
-W opisie sołectwa widnieje 538 mieszkańców z datą 2008. Plan odnowy miejscowości, oparty na danych urzędu z końca tego samego roku, podaje 547: 270 kobiet i 277 mężczyzn, w tym 150 osób przed osiemnastym rokiem życia. Najmniej, 521 osób, wieś liczyła według planu w 2003 roku. Spis powszechny z marca 2011 roku wykazał 486 mieszkańców [185](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx), a spis z 2021 roku 423. Nowsze zestawienia gminy podają liczbę osób zameldowanych na stałe i czasowo. Między końcem 2021 a końcem 2025 roku liczba ta zmniejszyła się o 13. Cała gmina straciła od końca 2021 roku do września 2025 roku sześć procent mieszkańców. [4](https://czarne.pl/solectwo-bincze.html) [122](https://bip.czarne.pl/dokumenty/1609) [124](https://bdl.stat.gov.pl/bdl/start) [44](https://bip.czarne.pl/dokumenty/8533) [45](https://bip.czarne.pl/dokumenty/8768)
+W opisie sołectwa widnieje 538 mieszkańców z datą 2008. Plan odnowy miejscowości, oparty na danych urzędu z końca tego samego roku, podaje 547: 270 kobiet i 277 mężczyzn, w tym 150 osób przed osiemnastym rokiem życia. W latach opisanych w planie najmniej osób, 521, było w 2003 roku. Spis z 2002 roku wykazał jednak 501. [209](https://bdl.stat.gov.pl/bdl/start) Spis powszechny z marca 2011 roku wykazał 486 mieszkańców [185](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx), a spis z 2021 roku 423. Nowsze zestawienia gminy podają liczbę osób zameldowanych na stałe i czasowo. Między końcem 2021 a końcem 2025 roku liczba ta zmniejszyła się o 13. Cała gmina straciła od końca 2021 roku do września 2025 roku sześć procent mieszkańców. [4](https://czarne.pl/solectwo-bincze.html) [122](https://bip.czarne.pl/dokumenty/1609) [124](https://bdl.stat.gov.pl/bdl/start) [44](https://bip.czarne.pl/dokumenty/8533) [45](https://bip.czarne.pl/dokumenty/8768)
 
 Plan z 2009 roku opisuje też ziemię. Obręb liczył 2019 hektarów, z czego 1216 zajmowały lasy, a 629 role. Dwanaście hektarów przypadało na tereny kolejowe. Było 57 gospodarstw, w tym 23 większe niż pięćdziesiąt hektarów. Przez obręb płyną dwa cieki, zapisane w planie jako rzeka Bińcze, długości 3,87 kilometra, i Szczyra. Jest też bezimienne jezioro o powierzchni około pięciu hektarów. Czy „rzeka Bińcze” to dawna Zahne albo Zierfließ ze starych map, plan nie mówi. [122](https://bip.czarne.pl/dokumenty/1609) [12](https://archive.org/details/10000859bsb/page/n159/mode/1up) [34](http://igrek.amzp.pl/details.php?id=7233)
 
@@ -868,9 +868,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **24 V 1813** — W Hammersteinie zbiera się pięć kompanii Landwehry powiatu chojnickiego. [184](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
-**1818** — Powstaje powiat człuchowski. Przy hucie szkła mieszka 130 osób. [13](https://www.his-data.de/objekt/1/2/8/5/schlochau%2Ckrs%2Crahmen.htm) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
-
 **ok. 1816** — Th. von Brunn z Bärenwalde na liście prenumeratorów książki. [194](https://www.digitale-sammlungen.de/de/view/bsb10409618?page=568)
+
+**1818** — Powstaje powiat człuchowski. Przy hucie szkła mieszka 130 osób. [13](https://www.his-data.de/objekt/1/2/8/5/schlochau%2Ckrs%2Crahmen.htm) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
 **26 VII 1821** — Dekret parafialny dla Bińcza, Stołczna i Klausfelde. [173](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n43/mode/1up)
 
@@ -904,7 +904,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **16 I 1878** — Otwarcie odcinka kolei Człuchów – Czarne ze stacją Bärenwalde. [17](https://www.bahnstatistik.de/Direktionen/RBD_Danzig.htm) [18](https://www.polrails.net/linia-kolejowa-nr-210-chojnice-runowo-pomorskie-2024r/4139)
 
-**9 III 1881** — Najstarsza wzmianka o Wilkensie jako patronie szkoły w Bińczu. [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280)
+**9 III 1881** — Wilkens patronem szkoły w Bärenwalde, najpewniej w Bińczu. [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280)
 
 **29 XII 1883** — Majątek przy hucie odłączony od obszaru dworskiego Bińcze i przyłączony do Raciniewa. [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248)
 
@@ -1262,7 +1262,7 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Pomóc
 
 11. Dokładna data i okoliczności pożaru pałacu oraz to, do kogo budynek należał w 1961 roku. [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze) [15](https://bip.czarne.pl/dokumenty/2671)
 
-12. Kiedy i od kogo dobra kupił Wilkens. Wiemy tylko, że przed marcem 1881 roku. [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280)
+12. Kiedy i od kogo dobra kupił Wilkens. Najpewniej przed marcem 1881 roku. [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280)
 
 13. Źródło przekazu o budowie kościoła w 1499 roku. [93](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181)
 
@@ -1302,7 +1302,7 @@ Siedziba obwodu urzędowego, do którego Bińcze należało od 1874 roku, i urz�
 
 ### Wyczechy (Geglenfelde)
 
-Przez Wyczechy prowadziła wyprawa profesora Caspary’ego w 1887 roku. W styczniu 1960 roku do miejscowej gromady włączono Biernatkę. [20](https://archive.org/details/schriftenderphys29phys/page/n102/mode/1up) [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
+Przez Wyczechy prowadziła wyprawa profesora Caspary’ego w 1887 roku. Z końcem 1959 roku do miejscowej gromady włączono Biernatkę. [116](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) [20](https://archive.org/details/schriftenderphys29phys/page/n102/mode/1up) [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
 
 ### Domisław (Domslaff)
 
