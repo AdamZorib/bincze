@@ -657,6 +657,12 @@ Po wojnie miejscowość znalazła się w granicach Polski. Dla niemieckich miesz
 
 Ile gospodarstw zajęli osadnicy w samej wsi i ilu Niemców stąd wysiedlono, nie wiemy. Znamy liczby dla całego powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [232](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [233](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
 
+### Z jedną walizką
+
+Czesław Badziński przyjechał do Bińcza 7 września 1946 roku. Tę datę pamiętał dokładnie. Od 1939 roku był w niewoli. Wcześniej osiadł tu jego ojciec, bo gospodarstwo pod Tucholą spłonęło. „Przyjeżdżam, patrzę, Bińcze wieś ładna, od razu mi się tu spodobało” – opowiadał po latach dziennikarzowi. On miał jedną walizkę i żona jedną. Dom był pusty, a ziemia zaniedbana. Rok później ojciec zmarł i syn przejął gospodarstwo. [242](http://bibliotekacyfrowa.eu/Content/1902/Image001.pdf#page=9)
+
+Ludzie zjeżdżali się z różnych stron, między innymi z Poznańskiego i spod Warszawy. Na początku byli wobec siebie nieufni. Straszono ich, że zostaną tu tylko na jakiś czas. Jedni po krótkim pobycie wyjechali, inni zostali. Badziński sądził, że zbliżyła ich bieda. Całe rodziny pracowały razem w polu, raz u jednego, raz u drugiego, a po pracy razem się bawiły. Nie było jeszcze ani klubu, ani świetlicy. [242](http://bibliotekacyfrowa.eu/Content/1902/Image001.pdf#page=9)
+
 ### Maj 1947 roku na stacji
 
 Wiosną 1947 roku wojsko wysiedlało ludność ukraińską i łemkowską z południowo-wschodniej Polski. Była to akcja „Wisła”. Do powiatu człuchowskiego skierowano w maju dziewiętnaście transportów, a w nich 5904 osoby. Siedemnaście przyjechało do 18 maja. Stacją rozdzielczą był Szczecinek. [202](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf)
@@ -770,6 +776,14 @@ Wygląd świątyni zmieniały kolejne remonty. W latach siedemdziesiątych otynk
 W kwietniu 1983 roku ktoś, komu zabrakło części do sadzarki, mógł przez miesiąc kupić ją po cenie z 1980 roku. Ogłoszenie dało Państwowe Gospodarstwo Rolne w Wyczechach. Po odbiór trzeba było przyjechać do Warsztatu Naprawczego w Bińczu. Na końcu krótkiej listy maszyn wydrukowano telefon „Bińcze 96”. [130](https://bibliotekacyfrowa.eu/Content/3801/Image001.pdf#page=7)
 
 Były wśród nich ciężarówka GAZ 53 A, kosiarka rotacyjna RŻS 160, dwurzędowa sadzarka, sieczkarnia E-67 i prasa K 442. Po części mogli się zgłaszać także gospodarze indywidualni, spółdzielnie i rzemieślnicy. [130](https://bibliotekacyfrowa.eu/Content/3801/Image001.pdf#page=7)
+
+### Krzesła w rzędach przed telewizorem
+
+Około 1967 roku zmarł poprzedni sołtys i zebranie wiejskie wybrało Badzińskiego. W marcu 1985 roku opowiedział o tym tygodnikowi „Zbliżenia”. Mówił, że nakłaniał sąsiadów do naprawiania płotów i malowania furtek. Mieszkańcy ogrodzili razem cmentarz, zrobili drogę do osiedla PGR i zbudowali przystanek. Kilka lat wcześniej Bińcze dostało tytuł najlepszego sołectwa w województwie słupskim. Tak wspominał to sołtys, dyplomu nie widzieliśmy. [242](http://bibliotekacyfrowa.eu/Content/1902/Image001.pdf#page=9)
+
+Jako jeden z pierwszych we wsi kupił telewizor. Sąsiadów przychodziło tylu, że krzesła ustawiał w rzędy, „jak w kinie”. Potem każdy miał własny odbiornik i każdy oglądał u siebie. Badziński uważał, że od tego czasu ludzie rzadziej bywali razem. Pamiętał też ciężką zimę sprzed kilku lat. Do wsi nie dało się dowieźć chleba i drogę odkopywano łopatami. [242](http://bibliotekacyfrowa.eu/Content/1902/Image001.pdf#page=9)
+
+Miał 12,6 hektara. Na poletkach wypróbowywał nowe odmiany, a w ogrodzie trzymał kiedyś pawia. W 1985 roku najbardziej martwił go wodociąg. Stare niemieckie rury nie wytrzymywały i nowych gospodarstw nie dało się podłączyć. Wieś podzieliła się na dwa obozy. Jedni chcieli budować nowy wodociąg, a ci, którzy mieli wodę, nie chcieli. [242](http://bibliotekacyfrowa.eu/Content/1902/Image001.pdf#page=9)
 
 ### Pierwsza zima na Wiśniowej Alei
 
@@ -1052,6 +1066,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **24 II 1946** — Poświęcenie dawnego zboru na kościół katolicki. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze)
 
+**7 IX 1946** — Czesław Badziński przyjeżdża do Bińcza. Później będzie tu sołtysem. [242](http://bibliotekacyfrowa.eu/Content/1902/Image001.pdf#page=9)
+
 **I 1947** — Tartak przy majątku w wykazie zakładów przejmowanych przez państwo. [171](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n12/mode/1up)
 
 **15 III 1947** — Rozporządzenie ustala urzędową nazwę Bińcze. [37](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=1)
@@ -1083,6 +1099,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **25 I 1974** — Erygowanie parafii Świętej Rodziny. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze)
 
 **IV 1983** — Wyprzedaż części w warsztacie PGR. Telefon Bińcze 96. [130](https://bibliotekacyfrowa.eu/Content/3801/Image001.pdf#page=7)
+
+**III 1985** — Sołtys opowiada tygodnikowi o wsi i o sporze o wodociąg. [242](http://bibliotekacyfrowa.eu/Content/1902/Image001.pdf#page=9)
 
 **1985–1986** — Mieszkańcy utwardzają Wiśniową Aleję. Pierwsze roztopy niszczą nawierzchnię. [131](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8)
 
@@ -2165,6 +2183,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 241. [„Witzgall’s Bienen-, Garten- und Hauskalender” na 1892 rok](https://www.digitale-sammlungen.de/de/view/bsb11560167?page=141) · DE  
    S. 137, powiat Schlochau: prezesi kół pszczelarskich. — Odczyt ze skanu · XII 2026
+
+242. [Jerzy Szych, „Sołtys”, „Zbliżenia” nr 12 (267) z 21 III 1985 r.](http://bibliotekacyfrowa.eu/Content/1902/Image001.pdf#page=9) · PL  
+   S. 9, pod nagłówkiem „…Bo przykład musi iść z góry”. Wspomnienia sołtysa Bińcza Czesława Badzińskiego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
