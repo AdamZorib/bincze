@@ -336,6 +336,8 @@ Dobra przy wsi miały wtedy już innego pana. W marcu 1881 roku dziennik urzędo
 
 Sześć lat później urząd ten objął ktoś inny. W styczniu 1894 roku naczelnikiem obwodu mianowano barona von der Goltza, właściciela dóbr w Bärenwalde. W 1897 roku baron wszedł do sejmiku powiatowego, a almanach parafii, przytoczony w atlasie, wymienia go jako patrona kościoła obok panny von Zitzewitz. Jak dobra przeszły z Wilkensa na Goltza, mówią dwa druki. 23 maja 1891 roku Hans Wilckens zmarł. Gazety podały przyczynę: założył się, że wjedzie konno do pokoju, i uderzył przy tym głową tak mocno, że odtąd chorował. Ciało przewieziono do Gothy. Wdowa, Emmy z domu Langner, wyszła 26 marca 1893 roku w Iłowie za mąż za Paula von der Goltza, urodzonego w 1863 roku podporucznika kawalerii Landwehry. Almanach rodów baronowskich nazywa go odtąd „panem na Bärenwalde”. Majątek przeszedł więc przez małżeństwo, nie przez sprzedaż. Dlatego w 1899 roku sprzedawała baronowa, a nie baron. Już w 1895 roku to ona, jako spadkobierczyni ojca, sprzedała rodzinne Iłowo. [82](https://archive.org/details/pbc.gda.pl.Nr_03_75094) [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_283_264824) [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html) [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_120_155452) [104](https://archive.org/details/gothaischesgenea481unse) [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_304_158725)
 
+W czerwcu 1897 roku baron dostał dyplom za owce na wystawie zwierząt w Człuchowie. [248](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507/page/n1/mode/2up)
+
 Paul von der Goltz nie był tu jednak obcy. Jego matką była Albertine von Zitzewitz, córka dawnych właścicieli Bińcza i Pauline z domu von Brunn. 26 marca 1862 roku wyszła w Bärenwalde za Albrechta Sigismunda von der Goltza z Pagdanzig. Paul, ich pierwszy syn, urodził się 5 stycznia 1863 roku. Tę samą datę podaje przy panu na Bärenwalde almanach z 1898 roku. Baron ożenił się więc z właścicielką dóbr, które wcześniej należały do jego dziadków. [182](https://archive.org/details/bub_gb_k29TAAAAcAAJ/page/n363/mode/1up)
 
 Z tych lat pochodzą pierwsze wiadomości o zakładach przy dworze. W sierpniu 1894 roku nadinspektor Kaul szukał przez gazetę mleczarza do mleczarni z napędem parowym, przerabiającej około 500 litrów na masło. W październiku 1898 roku zarządca Krause przyjmował ucznia do „nowo zbudowanej gorzelni”. We wrześniu 1891 roku, kilka miesięcy po śmierci Wilckensa, podczas manewrów II Korpusu Armijnego we dworze miał kwaterować książę Albrecht pruski. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_178_247430) [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_237_259298) [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_205_245776)
@@ -371,6 +373,8 @@ Latem 1887 roku profesor Robert Caspary z Królewca badał roślinność jezior 
 18 sierpnia profesor badał jezioro zapisane jako *See Schwan* koło Bińcza, wielkie jezioro i staw młyński w Barkowie oraz jezioro wiejskie w Uniechowie. Następnego dnia był w lesie bińczańskim i nad jeziorem w Krępsku. 21 sierpnia odpoczywał. 22 sierpnia pojechał do Czarnego, a wracał przez Nadziejewo, Wyczechy i hutę. 24 sierpnia przeniósł się do Przechlewa. W Bińczu spędził tydzień. [20](https://archive.org/details/schriftenderphys29phys/page/n102/mode/1up)
 
 Była to jedna z jego ostatnich wypraw. Caspary zmarł 18 września 1887 roku i nie zdążył opracować notatek. Sprawozdanie ułożył z nich dr Abromeit i przedstawił na zjeździe pruskiego towarzystwa botanicznego. W druku z 1888 roku gospodarz z Bińcza jest już gospodarzem „zmarłego”. Kronika Biernatki podaje, że profesor zmarł w Iłowie w powiecie złotowskim. Z Iłowa pochodziła żona Wilkensa. Być może to rodzinne znajomości gospodarzy wyznaczyły trasę ostatniej podróży uczonego. [20](https://archive.org/details/schriftenderphys29phys/page/n102/mode/1up) [50](https://adamzorib.github.io/biernatka/) [70](https://archive.org/details/pbc.gda.pl.Nr_52_72952)
+
+Rok później rośliny powiatu badał Taubert. Zapisał, że jeszcze kilka lat wcześniej na północ od Bińcza rosły piękne lasy bukowe. Właściciel kazał je wyciąć z chciwości i niczego nie posadził. Na dużym obszarze zostały setki potężnych pniaków. Taubert chciał, żeby rząd zakazał takiej gospodarki, bo wysusza i jałowi ziemię. Nazwiska właściciela nie podał. [247](https://archive.org/details/schriftender718881889natu/page/n504/mode/2up)
 
 > **Beczka w stawie**  
 > Miesiąc przed przyjazdem botanika gazeta doniosła o „osobliwym znalezisku” z Bińcza. Przy czyszczeniu stawu, który od lat się kurczył, znaleziono drewnianą beczkę. Były w niej trzy ołowiane dzbany, jakich używa się przy komunii, masywna mosiężna misa podobna do chrzcielnej, pięć metalowych tygli na nóżkach, miedziany kociołek, starodawny grot włóczni, wędzidła, części łańcuchów i kawałek pługa. Beczka stała pod warstwą torfu i grubą warstwą mułu. Kto i kiedy ją ukrył, gazeta nie zgaduje. Co stało się z przedmiotami, nie wiemy. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72202791)
@@ -1019,6 +1023,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **VII 1887** — W stawie znaleziono beczkę z ołowianymi dzbanami i mosiężną misą. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72202791)
 
 **17–24 VIII 1887** — Botanik Robert Caspary mieszka w Bińczu u właściciela dóbr Wilckensa. [20](https://archive.org/details/schriftenderphys29phys/page/n102/mode/1up)
+
+**VII–VIII 1888** — Botanik Taubert widzi pniaki po wyciętych lasach bukowych na północ od wsi. [247](https://archive.org/details/schriftender718881889natu/page/n504/mode/2up)
 
 **V 1889** — W jeziorze koło Skowarnek znaleziono ciało Bösego, robotnika z lasu koło Bińcza. [166](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72208823/page/n1/mode/1up)
 
@@ -2212,6 +2218,12 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 246. [Marian Fryda, Wspomnienia z lat 1945–1975 mieszkańca Rzeczenicy Jana Grugiela, „Zeszyty Chojnickie” 40, 2024](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=138) · PL  
    S. 137. Cegła z rozbiórek w gminie Rzeczenica. Rok 1951 dodał wydawca wspomnień. — Odczyt ze skanu · XII 2026
+
+247. [Taubert, Bericht über die im Kreise Schlochau im Juli und August 1888 unternommenen botanischen Excursionen, „Schriften der Naturforschenden Gesellschaft in Danzig”, nowa seria, t. 7](https://archive.org/details/schriftender718881889natu/page/n504/mode/2up) · DE  
+   S. 213. Wycięte lasy bukowe na północ od wsi. Właściciela autor nie wymienia z nazwiska. — Odczyt ze skanu · XII 2026
+
+248. [„Der Gesellige” nr 135, 12 VI 1897 · wystawa zwierząt w Człuchowie](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507/page/n1/mode/2up) · DE  
+   „Baron v. d. Goltz-Bärenwalde und Bernsten-Domslaff Ehrendiplome”. Wystawa kilku towarzystw rolniczych z okolicy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
