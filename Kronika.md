@@ -85,7 +85,7 @@ Wpisy różnią się co do kościoła. Pierwszy zalicza wieś do parafii w Chrz
 Gmina wymienia też F. Gockowskiego z 2 łanami. W żadnym z dwóch wpisów go nie ma, więc tej wiadomości nie potwierdzamy. Atlas dziedzictwa ewangelickiego dodaje Macieja Ostkowskiego. Jak działy szlacheckie mają się do wsi z sołtysem i trzydziestoma gburami, żadne z tych źródeł nie wyjaśnia. Słownik nazw odsyła przy roku 1565 do wydania lustracji. Tego wydania jeszcze nie sprawdziliśmy. [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
 > **Zasadzka nad Kamionką**  
-> Gmina opisuje wydarzenie z czerwca 1612 roku. Zaciężni pułkownika Denhoffa, zapewne nieopłaceni, grabili gospodarstwa. Chłopi z Bińcza, Barkowa, Chrząstkowa, Uniechowa, Biskupnicy i Strzeczony, uzbrojeni w kosy i widły, urządzili na nich zasadzkę w zaroślach koło młyna nad Kamionką. Zginąć miało 33 żołnierzy i markietanka. Strat chłopów opis nie zna. Sprawa trafiła na dwór królewski, ale do rozprawy nie doszło, bo pułk wyruszył pod Smoleńsk. Strona nie wskazuje źródła, a relacji współczesnej zdarzeniu nie znaleźliśmy. [4](https://czarne.pl/solectwo-bincze.html)
+> Gmina opisuje wydarzenie z czerwca 1612 roku. Zaciężni pułkownika Denhoffa, zapewne nieopłaceni, grabili gospodarstwa. Chłopi z Bińcza, Barkowa, Chrząstowa, Uniechowa, Biskupnicy i Strzeczony, uzbrojeni w kosy i widły, urządzili na nich zasadzkę w zaroślach koło młyna nad Kamionką. Zginąć miało 33 żołnierzy i markietanka. Strat chłopów opis nie zna. Sprawa trafiła na dwór królewski, ale do rozprawy nie doszło, bo pułk wyruszył pod Smoleńsk. Strona nie wskazuje źródła, a relacji współczesnej zdarzeniu nie znaleźliśmy. [4](https://czarne.pl/solectwo-bincze.html)
 
 ### Cztery herby w oknach kościoła
 
@@ -330,7 +330,7 @@ Almanach mówi też, co stało się z Franzem, najstarszym synem. Ożenił się 
 
 Dziennik urzędowy rejencji kwidzyńskiej z 30 stycznia 1884 roku. Punkt a: majątek owdowiałej Pauline von Zitzewitz z domu von Brunn. Punkt b: grunt panny Marie von Zitzewitz. Oba przechodzą z obszaru Bärenwalde do obszaru Ruthenberg. [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248)
 
-Dobra przy wsi miały wtedy już innego pana. W marcu 1881 roku dziennik urzędowy szukał nauczyciela dla Bärenwalde i kazał kandydatom zgłaszać się do patrona szkoły, właściciela dóbr Wilkensa, mieszkającego w Sypniewie. Powiatu ogłoszenie nie podaje, ale nazwisko pasuje do naszej wsi. Kupił majątek najpewniej po styczniu 1876 roku, bo wtedy jeszcze tu, w Bińczu, zmarła żona Franza von Zitzewitza. Umowy nie znamy. Księga adresowa z 1885 roku zapisuje przy Bińczu jeszcze nazwisko von Zitzewitz. Takie księgi drukowano jednak często z nieaktualnych wykazów. [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280) [58](https://archive.org/details/17524144128888bsb-11654085)
+Dobra przy wsi miały wtedy już innego pana. W marcu 1881 roku dziennik urzędowy szukał nauczyciela dla Bärenwalde i kazał kandydatom zgłaszać się do patrona szkoły, właściciela dóbr Wilkensa, mieszkającego w Sypniewie. W innych drukach to nazwisko ma pisownię Wilckens. Powiatu ogłoszenie nie podaje, ale nazwisko pasuje do naszej wsi. Kupił majątek najpewniej po styczniu 1876 roku, bo wtedy jeszcze tu, w Bińczu, zmarła żona Franza von Zitzewitza. Umowy nie znamy. Księga adresowa z 1885 roku zapisuje przy Bińczu jeszcze nazwisko von Zitzewitz. Takie księgi drukowano jednak często z nieaktualnych wykazów. [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280) [58](https://archive.org/details/17524144128888bsb-11654085)
 
 27 października 1883 roku podporucznik rezerwy Hans Wilkens z Bärenwalde zawarł umowę majątkową z narzeczoną, panną Emmy Langner z Iłowa. Katalog rezydencji podaje, że pałac wzniosła w 1884 roku rodzina Wilkens. Dokumentu budowy nie znamy, ale data pasuje do ślubu. W grudniu 1886 roku Wilkens został zastępcą naczelnika obwodu urzędowego Łoża, a w październiku 1887 roku naczelnikiem na sześć lat. [70](https://archive.org/details/pbc.gda.pl.Nr_52_72952) [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze) [74](https://archive.org/details/pbc.gda.pl.Nr_050_75704) [53](http://www.territorial.de/pommern/schlocha/loosen.htm)
 
@@ -605,7 +605,7 @@ Kiedy Biernatka oddzieliła się od Bińcza? Gmina wskazuje rok 1929, atlas dzie
 
 W 1930 roku, według gminnej kroniki, majątek w Bińczu rozparcelowano i powstały gospodarstwa chłopskie. Urzędowe kalendarium obwodu Łoża notuje następny krok: 1 stycznia 1931 roku obszar dworski Bińcze stał się gminą wiejską. Ze wszystkich obszarów dworskich obwodu przetrwał najdłużej. [4](https://czarne.pl/solectwo-bincze.html) [53](http://www.territorial.de/pommern/schlocha/loosen.htm)
 
-Skutki widać na mapie z lat 1934–1935. Przy drogach wychodzących ze wsi na północny wschód i południowy zachód oraz na jej południowym krańcu stoją rzędy jednakowych zagród. Tak zwykle wyglądają na mapach gospodarstwa osadnicze. W Szczecinie zachowały się opisy dwóch tomów akt dotyczących gospodarstw rentowych, z lat 1927–1937 oraz 1937–1942. Mogą pomóc w ustaleniu, komu przypadły poszczególne działki. [34](http://igrek.amzp.pl/details.php?id=7233) [32](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=12&_Seria_delta=60&_Seria_id_serii=382736&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+Skutki widać na mapie z lat 1934–1935. Przy drogach wychodzących ze wsi na północny wschód i południowy zachód oraz na jej południowym krańcu stoją rzędy jednakowych zagród. Tak zwykle wyglądają na mapach gospodarstwa osadnicze. W Szczecinie zachowały się opisy dwóch tomów akt dotyczących gospodarstw rentowych, czyli spłacanych w rocznych ratach, z lat 1927–1937 oraz 1937–1942. Mogą pomóc w ustaleniu, komu przypadły poszczególne działki. [34](http://igrek.amzp.pl/details.php?id=7233) [32](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=12&_Seria_delta=60&_Seria_id_serii=382736&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 O podziale mówiono też w Reichstagu. 25 czerwca 1930 roku komunistyczny poseł Putz nazwał Bińcze i Domisław „wzorcowymi osiedlami” założonymi latem 1929 roku. Osadnicy wprowadzali się od sierpnia do października. W maju 1930 roku mieli mu powiedzieć, że najchętniej zapytaliby kogoś, ile im zapłaci, żeby mogli wrócić do domu. Obiecano im ziemię pod koniczynę i dwukośne łąki, a zastali, według posła, lotny piasek i pokrzywy. Putz atakował rządową politykę osadniczą i nie rozdzielał, co widział w której wsi. Rok założenia, 1929, jest o rok wcześniejszy niż w gminnej kronice. [221](https://www.digitale-sammlungen.de/de/view/bsb00000112?page=575)
 
@@ -906,7 +906,7 @@ Sześć i pół wieku po tym, jak ktoś zanotował Byntsche na drodze wzdłuż g
 
 Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
-**1342** — Rok przywileju dla Bärenwalde, znanego tylko ze wzmianek z 1830 i 1884 roku. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+**1342** — Rok przywileju dla Bärenwalde. Podał go Benwitz w 1830 roku, samego dokumentu nie znamy. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 **1376** — Byntsche pojawia się dwukrotnie w opisie granic Olszanowa. Zachowany pergamin jest późniejszym odpisem. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
@@ -938,7 +938,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **7 I 1694** — Umiera starosta Ernst von Weiher, według Priebego pierwszy Wejher w Bińczu. [235](https://www.digitale-sammlungen.de/de/view/bsb11575769?page=114)
 
-**31 VIII 1716** — W Gdańsku umiera pułkownik Georg Ernst von Weiher. W kościele wieszają jego epitafium. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388)
+**31 VIII 1716** — W Gdańsku umiera pułkownik Georg Ernst von Weiher. Jego epitafium wisiało później w kościele w Bińczu. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388)
 
 **31 V 1735** — W kościele zostaje pochowany Franciszek Teodor Wejher. [4](https://czarne.pl/solectwo-bincze.html)
 
@@ -1054,9 +1054,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1 V 1927** — W szkole w Bińczu jest 64 uczniów, w szkole przy dawnej hucie 56. [128](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
-**VII 1928** — Pracownika do mleczarni szuka zarząd majątku. [153](https://archive.org/details/molkereizeitung422unse/page/n173/mode/1up)
-
 **1 III 1928** — Do Bińcza można zadzwonić z Krakowa. [244](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS001737_1928_058/page/n12/mode/1up)
+
+**VII 1928** — Pracownika do mleczarni szuka zarząd majątku. [153](https://archive.org/details/molkereizeitung422unse/page/n173/mode/1up)
 
 **1930** — Parcelacja dóbr według historii sołectwa. [4](https://czarne.pl/solectwo-bincze.html)
 
@@ -1443,7 +1443,7 @@ Jeśli od przejazdu podążysz drogą ku lewemu górnemu narożnikowi, dojdziesz
 
 ## Bärenwalde im Kreis Schlochau
 
-Bińcze, früher Bärenwalde im Kreis Schlochau, gehört heute zur Gemeinde Czarne in der polnischen Woiwodschaft Pommern. In der Grenzbeschreibung für Elsenau von 1376, die nur in einer späteren Abschrift erhalten ist, erscheint zweimal „der Byntsche“. Das polnische Ortsnamenbuch bezieht diese Form auf das Dorf. Der deutsche Name ist seit 1405 als Berewalt belegt. Eine Handfeste von 1342 war nach Lehrer Priebe (1884) noch wenige Jahre zuvor im Ort in Privatbesitz und ist seitdem verschollen. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
+Bińcze, früher Bärenwalde im Kreis Schlochau, gehört heute zur Gemeinde Czarne in der polnischen Woiwodschaft Pommern. In der Grenzbeschreibung für Elsenau von 1376, die nur in einer späteren Abschrift erhalten ist, erscheint zweimal „der Byntsche“. Das polnische Ortsnamenbuch bezieht diese Form auf das Dorf. Der deutsche Name ist seit 1405 als Berewalt belegt. Eine Handfeste, wohl die von 1342, war nach Lehrer Priebe (1884) noch wenige Jahre zuvor im Ort in Privatbesitz und ist seitdem verschollen. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
 Die Urkunde vom 25. Juli 1397 betrifft das Lehngut Hoginwalde mit 74 Hufen (lxxiiii), nicht 84. Nach Benwitz, den Paul Panske zitiert, lag es dort, wo später die Glashütte Bärenwalde stand, im heutigen Biernatka. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [3](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=54)
 
@@ -1847,7 +1847,7 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 126. [P. E. Richter, Verzeichnis von Forschern in wissenschaftlicher Landes- und Volkskunde Mittel-Europas](https://archive.org/details/verzeichnisvonfo00richuoft/page/n75/mode/1up) · DE  
    Drezno 1886. S. 66 (obraz 76), Paul Priebe i zakres jego zainteresowań. Zob. też s. 115 (obraz 125), Westpreussen, Bärenwalde. Egzemplarz University of Toronto, Biodiversity Heritage Library. — Sprawdzono na obrazie strony · XII 2026
 
-127. [Bernhard Pompei, Schul-Schematismus der Provinz Westpreußen](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF%20czarno-bia%C5%82y/34856_cz-b_300.pdf#page=131) · DE  
+127. [Bernhard Pompecki, Schul-Schematismus der Provinz Westpreußen](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF%20czarno-bia%C5%82y/34856_cz-b_300.pdf#page=131) · DE  
    Gdańsk 1887, s. 123 (obraz 131). XXI. Kreisschulinspektion Schlochau, poz. 1. Dane nauczyciela, klasy, uczniowie i nadzór. Znaczenie dat przy nazwie seminarium podaje karta tytułowa. Biblioteka Elbląska. — Sprawdzono na obrazie strony · XII 2026
 
 128. [Die öffentlichen Volksschulen in Preußen nach dem Stande vom 1. Mai 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up) · DE  
