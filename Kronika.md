@@ -250,6 +250,8 @@ Powiat człuchowski, *Kreis Schlochau*, powstał 1 kwietnia 1818 roku. Od tej da
 
 Dla tych trzech kościołów, w Bärenwalde, Stolzenfelde i Clausfelde, rejencja w Kwidzynie wydała 26 lipca 1821 roku dekret parafialny. Ukazał się w dzienniku urzędowym nr 33, na stronie 292. Znamy go na razie ze skorowidza. Taki dekret powinien wymieniać miejscowości należące do kościołów. [173](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n43/mode/1up)
 
+W 1852 roku ewangelicy z Bińcza i Człuchowa prosili o pomoc stowarzyszenie, które wspierało ubogie parafie. Przypomnieli, że Bińcze od 1820 roku przez kilka lat nie miało pastora. Potem jeden duchowny musiał obsłużyć obie gminy. Do Bińcza należało 1300 ewangelików w sześciu miejscowościach. Chcieli mieć znowu własnego pastora albo chociaż pomocnika dla człuchowskiego. [239](https://www.digitale-sammlungen.de/de/view/bsb10483878?page=73)
+
 W połowie stulecia przyszła następna zmiana, a jej data jest sporna. Harnoch pisze, że Bińcze było filią Człuchowa w latach 1826–1852, a od 1852 roku należało do Olszanowa. Przy haśle Człuchów ten sam autor ma rok 1853. Serwis z wykazem ksiąg metrykalnych podaje lata 1830–1853. Atlas przytacza królewiecką gazetę z maja 1853 roku: w dzień Wniebowstąpienia ordynowano Gustava Adolpha Schepkego na administratora gminy filialnej Bärenwalde, należącej jeszcze do Człuchowa. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [47](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=600) [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
 Gdańska gazeta z sierpnia 1853 roku tłumaczy, skąd wziął się ten etat. Ustanowienie administratora parafii w Bärenwalde opłacono z powszechnej kolekty kościelnej za 1852 rok. W grudniu ta sama gazeta doniosła, że z dobrowolnych datków gminy odmalowano obraz ołtarzowy, a ołtarz ze stopniami obito czerwonym suknem. Poszczególni parafianie podarowali dwa żeliwne lichtarze z białymi świecami, czarne nakrycia ołtarza i ambony ze srebrnymi frędzlami oraz żeliwny krucyfiks ze złoconą figurą Chrystusa. Harnoch, który kilkadziesiąt lat później pisał o „żałosnym ubóstwie” tutejszych budynków kościelnych, tych darów nie odnotował. [61](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67600205) [62](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67600355) [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
@@ -469,7 +471,9 @@ W pierwszej linii po nazwie Altbraa występują obie miejscowości. Na tej samej
 
 ### Priebe na konferencji i wśród pszczelarzy
 
-Posada w Bińczu wakowała od 1 lipca 1877 roku i ponownie od 1 kwietnia 1881 roku. Ogłoszenia nie podają, komu ją powierzono. W programie konferencji nauczycieli na 31 sierpnia 1887 roku w Debrznie widnieje referat nauczyciela Priebego z Bärenwalde. W styczniu 1893 roku osoba o tym samym nazwisku i zawodzie stanęła na czele towarzystwa pszczelarskiego w Barkowie. [64](https://archive.org/details/pbc.gda.pl.Nr_18_75193) [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280) [76](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689620) [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.018.10605978)
+Posada w Bińczu wakowała od 1 lipca 1877 roku i ponownie od 1 kwietnia 1881 roku. Ogłoszenia nie podają, komu ją powierzono. W programie konferencji nauczycieli na 31 sierpnia 1887 roku w Debrznie widnieje referat nauczyciela Priebego z Bärenwalde. W styczniu 1893 roku osoba o tym samym nazwisku i zawodzie stanęła na czele towarzystwa pszczelarskiego w Barkowie. Kalendarz na 1892 rok wymienia nauczyciela Priebego jako prezesa koła w Chrząstowie. Miejscowość zapisano tam „Bärwalde”. [241](https://www.digitale-sammlungen.de/de/view/bsb11560167?page=141) Czy to dwa koła, czy jedno pod inną nazwą, nie wiemy. [64](https://archive.org/details/pbc.gda.pl.Nr_18_75193) [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280) [76](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689620) [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.018.10605978)
+
+W połowie lat osiemdziesiątych Priebe mówił do nauczycieli z całej prowincji, zebranych w Iławie. Temat dobrze znał: jak uczyć w szkole, w której jest jedna klasa i jeden nauczyciel. Opisał, z czym się tam zmaga. Dzieci chodzą nieregularnie, klasy są przepełnione, a nauka trwa krócej. Jeśli nauczyciel chce prowadzić każdą grupę dokładnie według programu, ma dla niej tylko chwilę. Priebe radził więc patrzeć na to, ile dziecko potrafi przyjąć, i uczyć je samodzielności. „Możliwie jedno po drugim, możliwie rzadko jedno przez drugie”, mówił. Po wykładzie dyskutowano, ale niczego nie uchwalono. [240](https://www.digitale-sammlungen.de/de/view/bsb11870314?page=571)
 
 11 lutego 1914 roku toruńska „Die Presse” doniosła o przyznaniu emerytowanemu nauczycielowi Priebemu z Bińcza Orła Kawalerów Królewskiego Orderu Domowego Hohenzollernów. Czy wszystkie te wiadomości dotyczą Paula? Zgodność miejsca, zawodu i zainteresowań przemawia za połączeniem zwłaszcza wzmianek z lat 1884–1887. W notatce o odznaczeniu brakuje imienia. Jeszcze ostrożniej trzeba czytać wiadomość z 1916 roku. Podano w niej inne imię i inną pisownię nazwiska, „Georg Priede-Bärenwalde”. [26](https://kpbc.umk.pl/Content/168587/PDF/KM_01427_1914_035.pdf#page=6) [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_075_169684) [126](https://archive.org/details/verzeichnisvonfo00richuoft/page/n75/mode/1up) [127](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF%20czarno-bia%C5%82y/34856_cz-b_300.pdf#page=131)
 
@@ -2146,6 +2150,15 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 238. [„Germania” nr 235 z 10 października 1884 roku, pierwszy arkusz](https://www.digitale-sammlungen.de/de/view/bsb11459115?page=72) · DE  
    Ogłoszenie: pani von Zitzewitz z domu von Brunn sprzedaje Bärenwalde i Ruthenberg. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+239. [„Der Bote des Evangelischen Vereins der Gustav-Adolf-Stiftung”, 1852](https://www.digitale-sammlungen.de/de/view/bsb10483878?page=73) · DE  
+   S. 73, prośba o pomoc dla gminy w Człuchowie i Bińczu. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+240. [„Pädagogischer Jahresbericht” 38, 1885 (1886)](https://www.digitale-sammlungen.de/de/view/bsb11870314?page=571) · DE  
+   S. 555: wykład nauczyciela Priebego w Iławie. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+241. [„Witzgall’s Bienen-, Garten- und Hauskalender” na 1892 rok](https://www.digitale-sammlungen.de/de/view/bsb11560167?page=141) · DE  
+   S. 137, powiat Schlochau: prezesi kół pszczelarskich. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
