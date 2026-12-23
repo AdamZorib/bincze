@@ -633,9 +633,9 @@ Relacja na stronie gminy powtarza ten opis z tymi samymi numerami pułków i tą
 
 Po wojnie miejscowość znalazła się w granicach Polski. Dla niemieckich mieszkańców był to czas ucieczek i wysiedleń, dla przybywających tu polskich rodzin czas szukania domu i gospodarstwa. Jedną z dróg do odtworzenia tych losów są akta powiatowego oddziału Państwowego Urzędu Repatriacyjnego w Człuchowie. Opis zespołu pozwala wskazać materiały dla powiatu. Nie wystarcza do przypisania konkretnej rodzinie daty przyjazdu ani miejsca pochodzenia. [36](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
 
-### Maj 1947 roku na stacji
-
 Dla samej wsi nie znamy liczb, ale znamy je dla powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [232](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [233](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
+
+### Maj 1947 roku na stacji
 
 Wiosną 1947 roku wojsko wysiedlało ludność ukraińską i łemkowską z południowo-wschodniej Polski. Była to akcja „Wisła”. Do powiatu człuchowskiego skierowano w maju dziewiętnaście transportów, a w nich 5904 osoby. Siedemnaście przyjechało do 18 maja. Stacją rozdzielczą był Szczecinek. [202](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf)
 
