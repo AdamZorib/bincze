@@ -336,6 +336,8 @@ Linię zbudowała Pomorska Kolej Centralna, *Pommersche Centralbahn*. 1 listopad
 
 Dziennik urzędowy rejencji pokazuje pierwsze tygodnie z bliska. Jeszcze w październiku 1877 roku gazeta zapowiadała otwarcie na 1 grudnia. Ostatecznie dyrekcja Kolei Wschodniej ogłosiła dzień 16 stycznia 1878 roku i rozkład: dwa pociągi mieszane, towarowo-osobowe, dziennie w każdą stronę, z wagonami drugiej, trzeciej i czwartej klasy. Bärenwalde było przystankiem i na razie przyjmowało tylko podróżnych. Przesyłki wagonowe dopuszczono od 1 lutego. Zanim to nastąpiło, między Bińczem a Czarnem osunął się nasyp i podróżni przesiadali się w miejscu uszkodzenia. [67](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665436) [65](https://archive.org/details/pbc.gda.pl.Nr_04_74352) [66](https://archive.org/details/pbc.gda.pl.Nr_06_74354)
 
+Osunięć było więcej. Według rządowego sprawozdania na naprawę nasypów między Bińczem a Chojnicami zużyto 29 tysięcy metrów sześciennych ziemi. Na stacji w Bińczu postawiono wtedy dom dla kolejarzy z pomieszczeniem do obsługi podróżnych i przesyłek. [236](https://www.digitale-sammlungen.de/de/view/bsb11383457?page=874)
+
 Pieniądze na tę kolej zbierano już zimą z 1869 na 1870 rok. Na liście udziałowców jest panna Marie von Zitzewitz z Bińcza z kwotą trzech tysięcy talarów. Czy zapłaciła, nie wiemy, bo wielu podpisanych po cichu zwolniono z wpłaty. [219](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=63)
 
 Niecały miesiąc przed otwarciem linii, 20 grudnia 1877 roku, sąd z Czarnego miał licytować w Bińczu sprzęt budowlany: 32 wagoniki, taczki, ponad kilometr starych szyn oraz kuźnię ze stajnią postawioną z desek na terenie kolei. Czyje to było, nie wiemy. [217](https://www.digitale-sammlungen.de/de/view/bsb11355009?page=391)
@@ -2125,6 +2127,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 235. [R. v. Flanß, Die seit 1717 in Westpreußen stehenden Regimenter der polnischen Kron-Armee, „Zeitschrift des Historischen Vereins für den Regierungsbezirk Marienwerder” 32 (1894)](https://www.digitale-sammlungen.de/de/view/bsb11575769?page=114) · DE  
    S. 108, nr 69: Ernst von Weiher, starosta hamersztyński, zmarły 7 I 1694 r., jego żona Sophie Ursula i syn Nikolaus Albert. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+236. [Verhandlungen des Hauses der Abgeordneten, Sammlung sämmtlicher Drucksachen, 1878/79, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11383457?page=874) · DE  
+   S. 36 sprawozdania o budowie kolei: linia Wangerin–Konitz. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
