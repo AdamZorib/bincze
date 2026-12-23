@@ -627,6 +627,8 @@ Historyk seminarium pisze, że w czasie wojny w budynku mieściła się Hitlerju
 
 W 1914 roku Bärenwalde miało własną sieć z jedenastoma numerami. W 1942 roku trzeba go szukać pod centralą w Barkowie. Pięć wpisów ma tam dopisek Bärenwalde: gospoda Emila Reddiesa, dom misyjny, ekspedycja towarowa kolei, mleczarnia Heinricha Feuerbacha i leśniczówka. Inni mieszkańcy wsi mogli figurować bez dopisku, więc liczby telefonów z obu lat nie da się porównać. [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610) [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
 
+Od 1 marca 1928 roku do Bińcza można było zadzwonić z Krakowa. Krakowska gazeta wydrukowała listę niemieckich miejscowości, z którymi miasto dostało połączenie. Obok Hanoweru i Duisburga było na niej kilkanaście nazw z okolic Człuchowa, wśród nich Bärenwalde, Domslaff i Loosen, czyli Bińcze, Domisław i Łoża. Dlaczego wybrano akurat te miejsca, gazeta nie wyjaśnia. [244](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS001737_1928_058/page/n12/mode/1up)
+
 ![Bińcze w książce telefonicznej z 1942 roku](assets/telefon42.webp)
 
 Centrala Barkenfelde, czyli Barkowo. Numer 23: dom misyjny. Numer 36: mleczarnia Heinricha Feuerbacha. Numer 32: ekspedycja towarowa kolei. Numer 41: leśniczówka. Numer 22: gospoda Emila Reddiesa. Nazwiska abonentów to dane sprzed ponad osiemdziesięciu lat. [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
@@ -1053,6 +1055,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1 V 1927** — W szkole w Bińczu jest 64 uczniów, w szkole przy dawnej hucie 56. [128](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
 **VII 1928** — Pracownika do mleczarni szuka zarząd majątku. [153](https://archive.org/details/molkereizeitung422unse/page/n173/mode/1up)
+
+**1 III 1928** — Do Bińcza można zadzwonić z Krakowa. [244](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS001737_1928_058/page/n12/mode/1up)
 
 **1930** — Parcelacja dóbr według historii sołectwa. [4](https://czarne.pl/solectwo-bincze.html)
 
@@ -2193,6 +2197,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 243. [Tadeusz Martychewicz, „Skandal nad Brdą”, „Zbliżenia” nr 22 z maja 1981 r.](http://bibliotekacyfrowa.eu/Content/2174/Image001.pdf#page=9) · PL  
    S. 9: artykuł o niszczejącym pałacu w Płaszczycy. Pałacyk w Bińczu jako przykład budynku, który zniknął. — Odczyt ze skanu · XII 2026
+
+244. [„Ruch telefoniczny z Niemcami”, „Nowy Dziennik” (Kraków) z 27 II 1928 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS001737_1928_058/page/n12/mode/1up) · PL  
+   S. 13. Lista miejscowości, z którymi Kraków dostaje połączenie od 1 marca, między innymi Bärenwalde, Domslaff i Loosen. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
