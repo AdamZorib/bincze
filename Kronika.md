@@ -103,9 +103,9 @@ O następnym półwieczu druki prawie milczą. Atlas przytacza pierwszą wzmiank
 
 O dawnych pastorach z Bińcza mówi dokument z 1740 roku. Trzej starzy mieszkańcy Debrzna zeznali pod przysięgą, że od dawna przyjeżdżali do nich pastorzy z okolicy, także z Bährenwalde. Chrzcili, dawali śluby i chowali zmarłych, gdy miejscowy pastor chorował albo wyjechał. [230](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=26)
 
-Ernst Bahr, który w 1938 roku odtwarzał granice dekanatów, miał z Bińczem kłopot. Wśród kościołów przydzielonych w 1617 roku do Czarnego Bärenwalde nie ma. W wizytacji z 1653 roku kościół stoi tylko na liście świątyń protestanckich. Bahr uznał więc, że dekanatu nie da się ustalić. W rejestrze podatkowym z 1682 roku znalazł Bärenwalde wśród wsi szlacheckich. [175](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+Ernst Bahr, który w 1938 roku odtwarzał granice dekanatów, miał z Bińczem kłopot. Wśród kościołów przydzielonych w 1617 roku do Czarnego Bärenwalde nie ma. W wizytacji z 1653 roku kościół stoi tylko na liście świątyń protestanckich. Bahr uznał więc, że dekanatu nie da się ustalić. Ksiądz Paweł Panske w 1925 roku zaliczył Barenwalde do zborów, które szlachta założyła od nowa, bez starszego kościoła katolickiego. Dowodu nie podał. Przeciw temu przemawiają cztery włóki kościelne z lustracji, którą przytacza gmina. [260](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) [4](https://czarne.pl/solectwo-bincze.html) W rejestrze podatkowym z 1682 roku znalazł Bärenwalde wśród wsi szlacheckich. [175](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
-Z XVII wieku pochodziły dwa dzwony z brązu, opisane jeszcze w niemieckim inwentarzu ogłoszonym w 1942 roku. Starszy odlał Jochim Carstede w 1610 roku. Zostawił na nim dolnoniemieckie słowa *Godt der Here schop mi*, „Bóg, Pan, stworzył mnie”. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
+Z XVII wieku pochodziły dwa dzwony z brązu, opisane jeszcze w niemieckim inwentarzu ogłoszonym w 1942 roku. Starszy odlał Jochim Carstede w 1610 roku. Ksiądz Romuald Frydrychowicz, który w 1926 roku spisał dzwony diecezji chełmińskiej, podaje przy tym samym ludwisarzu i kościele rok 1613. Dzwonu nie widzieliśmy, więc daty nie rozstrzygamy. [259](https://polona.pl/preview/76fd95dc-aefb-45ca-9b66-db3ebd302dd2) Zostawił na nim dolnoniemieckie słowa *Godt der Here schop mi*, „Bóg, Pan, stworzył mnie”. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
 Młodszy odlał Franz Dubois w 1643 roku. Łaciński napis to wers psalmu: *Laudate Dominum in cimbalis bene sonantibus*, chwalcie Pana na cymbałach dźwięcznych. Obok znalazły się trzy nazwiska: Adam Wedelstede, Michael Becker i Andreas Wentzke. Opis dzwonu nie wyjaśnia, jaką rolę odegrał każdy z nich. O tym, co wiadomo o dzwonach po 1945 roku, piszemy w ostatnim rozdziale. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
@@ -1194,7 +1194,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1868 | 169 | Dobra rycerskie. Z hutą i dwoma folwarkami 376. Rok wydania. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) |
 | 1871 | 377 | Obszar dworski, 32 domy. Transkrypcja spisu. [30](https://agoff.de/?p=94682) |
 | 1885 | 371 | Obszar dworski, 27 domów, 350 ewangelików i 21 katolików. [30](https://agoff.de/?p=94682) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) |
-| 1890 | 347 | Obszar dworski, 316 ewangelików i 31 katolików. Za atlasem. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) |
+| 1890 | 347 | Obszar dworski, 316 ewangelików i 31 katolików. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [258](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
 | 1905 | 305 | Obszar dworski, 26 domów, 52 gospodarstwa domowe. Bez stacji, leśniczówki i dwóch folwarków: 193 osoby, rachunek własny. [108](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866) [30](https://agoff.de/?p=94682) |
 | 1910 | 401 | Obszar dworski, 35 domów, 335 ewangelików i 65 katolików. [109](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | ok. 1912 | 401 | Leksykon Meyersa. Powtarza ogół ze spisu z 1910 roku, a liczby dla Neubergen i Zehnruthen ze spisu z 1905 roku. [28](https://www.meyersgaz.org/place/10108074) [109](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [108](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866) |
@@ -2275,6 +2275,15 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 257. [Ks. Paweł Czaplewski, Senatorowie świeccy, podskarbiowie i starostowie Prus Królewskich](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de) · PL  
    Toruń 1921, s. 98–99, starostowie hamersztyńscy. Franciszek Teodor od 31 maja 1702 do sierpnia 1735 roku, z odesłaniem do akt sejmiku malborskiego. Ernest w 1740 i 1747 roku według ksiąg kościelnych. — Odczyt ze skanu · XII 2026
+
+258. [Stefan Ramułt, Statystyka ludności kaszubskiej](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) · PL  
+   Kraków 1899, s. 173 i 176. Bärenwalde, obwód dworski. Liczby ze spisu z 1 grudnia 1890 roku. — Odczyt ze skanu · XII 2026
+
+259. [Ks. Romuald Frydrychowicz, Dzwony kościelne w diecezji chełmińskiej](https://polona.pl/preview/76fd95dc-aefb-45ca-9b66-db3ebd302dd2) · PL  
+   1926, s. 176. Wykaz odlewników, Joachim Karstede. — Odczyt ze skanu · XII 2026
+
+260. [Ks. Paweł Panske, Chojnice i Człuchowo w czasach tak zwanej reformacji](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) · PL  
+   1925, s. 22–23. Autor nie podaje dowodów dla poszczególnych wsi. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
