@@ -1349,6 +1349,8 @@ Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po 
 
 Z ksiąg ewangelickich zachowało się niewiele. Niemiecki wykaz podaje, że księgi prowadzono od 1660 roku. Najstarsze, z lat 1660–1727, były jeszcze w 1939 roku w archiwum w Szczecinie i zaginęły. Roczniki 1731–1829 oraz te po 1853 roku zostały prawdopodobnie zniszczone w czasie wojny. W archiwum krajowym w Greifswaldzie są wykazy konfirmowanych z lat 1815–1867. Wykaz ostrzega też, że w latach 1855–1860 wielu czynności dla Bińcza dokonał katolicki proboszcz w Uniechowie. Ewangelickiego chrztu z tych lat warto więc szukać także w księgach katolickich. [47](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=600)
 
+W 1909 roku na miejscu były jeszcze księgi chrztów, ślubów i zgonów od 1731 roku. Tak podaje spis ułożony na podstawie doniesień parafii. [249](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34902_300.3251808/page/n15/mode/2up)
+
 W Archiwum Diecezji Koszalińsko-Kołobrzeskiej zachowała się jedna księga, sygnatura **1, Bińcze**: chrzty, śluby i zgony z lat 1902–1926. Ma 251 stron, brakuje jej ostatnich kart. Jest zdigitalizowana i udostępniana na miejscu tylko w postaci cyfrowej. Archiwum wykonuje też kwerendy na zlecenie. [49](https://czasopisma.kul.pl/index.php/abmk/article/view/18379)
 
 W aktach cywilnych szukaj **Standesamt Loosen**, czyli urzędu stanu cywilnego w Łoży. Zachowało się niewiele: urodzenia z lat 1903–1905, małżeństwa z 1939 roku oraz zgony z 1876 i 1939 roku w archiwum w Słupsku, urodzenia z 1939 roku w USC w Człuchowie, a roczniki 1940–1943 w Berlinie. Uwaga na lata około 1905–1912. Spis z 1905 roku i leksykon Meyersa przypisują wtedy Bińcze do urzędu w **Gotzkau**, czyli Gockowie. [48](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [30](https://agoff.de/?p=94682) [28](https://www.meyersgaz.org/place/10108074) [53](http://www.territorial.de/pommern/schlocha/loosen.htm)
@@ -2224,6 +2226,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 248. [„Der Gesellige” nr 135, 12 VI 1897 · wystawa zwierząt w Człuchowie](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507/page/n1/mode/2up) · DE  
    „Baron v. d. Goltz-Bärenwalde und Bernsten-Domslaff Ehrendiplome”. Wystawa kilku towarzystw rolniczych z okolicy. — Odczyt ze skanu · XII 2026
+
+249. [Richard Rose, Die Kirchenbücher der evangelischen Kirchen Ost- und West-Preussens, 1909](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34902_300.3251808/page/n15/mode/2up) · DE  
+   Spis według urzędowych doniesień parafii. Bärenwalde przy parafii Elsenau: chrzty, śluby i zgony od 1731 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
