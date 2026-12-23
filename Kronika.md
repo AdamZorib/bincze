@@ -675,6 +675,12 @@ Po wojnie miejscowość znalazła się w granicach Polski. Dla niemieckich miesz
 
 Ile gospodarstw zajęli osadnicy w samej wsi i ilu Niemców stąd wysiedlono, nie wiemy. Znamy liczby dla całego powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [232](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [233](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
 
+### Pochwała dla kolejarzy
+
+Pierwszy numer dziennika szczecińskiej dyrekcji kolei wyszedł 1 września 1945 roku. Na siódmej stronie wydrukowano pochwały. Listę otwiera Jan Nestoruk ze stacji Bärenwalde, czyli z Bińcza. Obok niego wymieniono Stanisława Kryka ze stacji w Człuchowie. Dyrektor dziękował im i wszystkim pracownikom obu stacji „za gorliwą pracę nad odbudową i zabezpieczeniem urządzeń stacyjnych”. Stacja miała więc już polską obsługę, ale w druku jeszcze niemiecką nazwę. [261](https://polona.pl/preview/9fc057af-0072-47e0-83e8-9d77d3426e58)
+
+Poczta działała najpóźniej 1 stycznia 1948 roku. Była to agencja najniższego, trzeciego stopnia, otwarta od ósmej do piętnastej. Listy przywożono pociągiem z linii Chojnice–Szczecinek. [262](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0)
+
 ### Z jedną walizką
 
 Czesław Badziński przyjechał do Bińcza 7 września 1946 roku. Tę datę pamiętał dokładnie. Od 1939 roku był w niewoli. Wcześniej osiadł tu jego ojciec, bo gospodarstwo pod Tucholą spłonęło. „Przyjeżdżam, patrzę, Bińcze wieś ładna, od razu mi się tu spodobało” – opowiadał po latach dziennikarzowi. On miał jedną walizkę i żona jedną. Dom był pusty, a ziemia zaniedbana. Rok później ojciec zmarł i syn przejął gospodarstwo. [242](http://bibliotekacyfrowa.eu/Content/1902/Image001.pdf#page=9)
@@ -1101,6 +1107,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **3 VII 1944** — Rozkład jazdy: po pięć pociągów w każdą stronę. [159](https://archive.org/details/pbc.gda.pl.Amtlicher_Taschenfahrplan_1944_1945/page/n41/mode/1up)
 
 **25–26 II 1945** — Walki o stację, a dzień później o wieś. [111](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
+
+**1 IX 1945** — Dyrektor kolei w Szczecinie chwali załogę stacji w Bińczu za odbudowę. [261](https://polona.pl/preview/9fc057af-0072-47e0-83e8-9d77d3426e58)
 
 **24 II 1946** — Poświęcenie dawnego zboru na kościół katolicki. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze)
 
@@ -2284,6 +2292,12 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 260. [Ks. Paweł Panske, Chojnice i Człuchowo w czasach tak zwanej reformacji](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) · PL  
    1925, s. 22–23. Autor nie podaje dowodów dla poszczególnych wsi. — Odczyt ze skanu · XII 2026
+
+261. [Dziennik Zarządzeń Dyrekcji Okręgowej Kolei Państwowych w Szczecinie, nr 1 z 1 września 1945 roku](https://polona.pl/preview/9fc057af-0072-47e0-83e8-9d77d3426e58) · PL  
+   S. 7, poz. 6, „Pochwały i nagrody”. — Odczyt ze skanu · XII 2026
+
+262. [Spis placówek pocztowo-telekomunikacyjnych, Dyrekcja Okręgu Poczt i Telegrafów w Szczecinie, stan z 1 stycznia 1948 roku](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0) · PL  
+   S. 4 i 32. Bińcze, agencja trzeciego stopnia. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
