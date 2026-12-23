@@ -605,6 +605,8 @@ Kim był nowy właściciel? Urodził się w 1847 roku w Gandersheim. W księdze 
 
 Berlin znał Kocha jako bankiera, a miejscowa gazeta pisała o nim jako o konsulu generalnym. Biogram wyjaśnia dlaczego. Przez dziesięć lat kierował tureckim konsulatem generalnym, po czym otrzymał godność honorowego konsula generalnego. Jego dobra obejmowały także sąsiednie Adelig Rutenberg i Neuberge. [129](https://www.deutsche-biographie.de/gnd136109608.html) [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_213_166711)
 
+Koch ma też udział w jednym z najsłynniejszych znalezisk z okolicy. Podarował muzeum w Gdańsku dużą czarną urnę z Olszanowa, pokrytą rysunkami ludzi i zwierząt. 7 kwietnia 1914 roku pokazał ją tam profesor Kumm. Uznał, że to „bez wątpienia” sceny myśliwskie. Jak wyglądają, pokazuje [Kronika Olszanowa](https://adamzorib.github.io/olszanowo/#polowanie). [263](https://archive.org/details/schriftende1419151918natu/page/n51/mode/1up)
+
 We wrześniu 1912 roku pod Czarnem odbywały się manewry. W sobotę rano następca tronu wstąpił na krótko do dóbr Bärenwalde, „należących do konsula generalnego Kocha”, i zjadł tam śniadanie z kwaterującym we dworze generałem. Trzy lata później majątkiem kierował „v. Koch’sche Hauptverwaltung”, zarząd główny z własnym urzędem rentowym, który przez gazetę szukał pracownicy znającej rachunkowość, stenografię i maszynę do pisania. W 1918 roku Rudolf von Koch występuje jako „Fideikommißherr”, czyli właściciel majątku niepodzielnego, dziedziczonego w jednej linii. Książka telefoniczna z 1914 roku pokazuje to od strony technicznej. Bińcze miało własną sieć z jedenastoma numerami. Numer 1 należał do von Kocha, siódemka do zarządu dóbr, jedenastka do leśnictwa, dziesiątka do folwarku Neubergen. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_213_166711) [98](https://archive.org/details/dlibra.bibliotekaelblaska.pl.234.17880584) [100](https://archive.org/details/deutsche-forst-zeitung-33) [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610)
 
 ![Jedenaście numerów w 1914 roku](assets/telefon14.webp)
@@ -1083,6 +1085,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **11 II 1914** — Gazeta ogłasza odznaczenie emerytowanego nauczyciela Priebego. [26](https://kpbc.umk.pl/Content/168587/PDF/KM_01427_1914_035.pdf#page=6)
 
 **1914–1919** — Na listach strat jest 58 wpisów o urodzonych w Bińczu, w tym czternaście o śmierci. [160](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+**7 IV 1914** — Muzeum w Gdańsku pokazuje urnę ze sceną polowania, dar von Kocha. [263](https://archive.org/details/schriftende1419151918natu/page/n51/mode/1up)
 
 **1924–1928** — E. Behling z Bärenwalde ogłasza się w „Molkerei-Zeitung”. Mleczarnia sprzedaje masło i ser z kminkiem. [148](https://archive.org/details/molkereizeitung381unse/page/n184/mode/1up) [150](https://archive.org/details/molkereizeitung402unse/page/n1293/mode/1up) [152](https://archive.org/details/molkereizeitung421unse/page/n626/mode/1up)
 
@@ -2298,6 +2302,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 262. [Spis placówek pocztowo-telekomunikacyjnych, Dyrekcja Okręgu Poczt i Telegrafów w Szczecinie, stan z 1 stycznia 1948 roku](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0) · PL  
    S. 4 i 32. Bińcze, agencja trzeciego stopnia. — Odczyt ze skanu · XII 2026
+
+263. [Kumm, sprawozdanie Sekcji Antropologicznej za rok 1914](https://archive.org/details/schriftende1419151918natu/page/n51/mode/1up) · DE  
+   Schriften der Naturforschenden Gesellschaft in Danzig, nowa seria, t. 14, s. XXXII. Posiedzenie z 7 kwietnia 1914 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
