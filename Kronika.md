@@ -314,6 +314,8 @@ Pod koniec życia Ernst ciężko chorował. W maju 1860 roku właściciel z Biń
 
 Po śmierci Ernsta w 1861 roku dobra się rozeszły. Syna Franza almanach nazywa „dawniejszym” panem na Bińczu. Część przy hucie została przy wdowie. Jej syn Konrad, urodzony w Bińczu w 1848 roku, zmarł w 1882 roku „w domu matki w Bärenwalder Hütte”. Wdowa rozporządzała jednak dużą częścią dóbr. W październiku 1872 roku ogłosiła z Bärenwalde dzierżawę dwóch majątków na dwanaście lat: Ruthenberg, około 2000 mórg roli, i Neuberg, około 1000 mórg. Neuberg to najpewniej późniejszy folwark Neubergen. W lipcu 1875 roku chciała oba majątki sprzedać. Podała wtedy 6000 mórg. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659579/page/n2/mode/1up) [165](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81645539/page/n2/mode/1up) W sierpniu 1883 roku wdowa, podpisana „von Zitzewitz, geb. von Brunn”, ogłosiła w szczecińskiej gazecie, że chce sprzedać dobra Bärenwalde i Ruthenberg, razem 6843 morgi, w tym 2016 mórg lasu. Zachwalała ogród, park, las bukowy i dziesięć minut jazdy do stacji. Dodała, że Bärenwalde jest posiadłością „stuletnią”. Zgadza się to z rokiem 1781, od którego księgi wymieniają von Brunna. [57](https://archive.org/details/gothaischesgenea1919goth) [59](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) [69](https://archive.org/details/jbc.bj.uj.edu.pl.0353_NDIGCZAS042923_103076022) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
 
+Ponad rok później majątki nadal czekały na kupca. 10 października 1884 roku ta sama pani von Zitzewitz dała ogłoszenie do berlińskiej „Germanii”, gazety czytanej przez katolików. Napisała więc, że mieszkają tu katolicy i ewangelicy, a do katolickich kościołów w najbliższych miastach jest pół godziny jazdy. Polecała Bärenwalde jako miejsce do mieszkania w ładnej okolicy. Skoro patronem szkoły był już Wilkens, najpewniej sprzedawała tylko część przy dawnej hucie. [238](https://www.digitale-sammlungen.de/de/view/bsb11459115?page=72)
+
 Konrad zdał maturę w gimnazjum w Szczecinku. Wymienia go szkolny program z 1869 roku. Uczył się tam sześć lat i wybrał studia prawnicze. [231](https://www.digitale-sammlungen.de/de/view/bsb10215132?page=20)
 
 29 grudnia 1883 roku wydział powiatowy przesunął granicę. Majątek Pauline von Zitzewitz, 862,86 hektara, oraz grunt jej córki Marie, 92,89 hektara, odłączono od obszaru dworskiego Bärenwalde i przyłączono do obszaru Raciniewo. Od tego dnia dawna huta i dobra przy wsi należały do dwóch różnych jednostek. Tu zaczyna się osobna historia Biernatki. Dlatego liczb ze spisów sprzed 1884 roku i późniejszych nie wolno zestawiać wprost. [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248) [50](https://adamzorib.github.io/biernatka/)
@@ -973,6 +975,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **29 XII 1883** — Majątek przy hucie odłączony od obszaru dworskiego Bińcze i przyłączony do Raciniewa. [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248)
 
 **1884** — Katalog rezydencji datuje na ten rok budowę pałacu. [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze)
+
+**10 X 1884** — Pani von Zitzewitz znowu ogłasza sprzedaż Bärenwalde i Ruthenbergu, tym razem w berlińskiej „Germanii”. [238](https://www.digitale-sammlungen.de/de/view/bsb11459115?page=72)
 
 **15 XII 1885** — Agencja pocztowa we wsi. W styczniu 1886 roku telegraf. [72](https://archive.org/details/pbc.gda.pl.Nr_51_75649) [73](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_020_138963)
 
@@ -2139,6 +2143,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 237. [Das Marienburger Tresslerbuch der Jahre 1399–1409, wyd. E. Joachim, 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=515) · DE  
    S. 499: Tunkel von Bernwalde, 1408 rok. S. 191: cztery konie za 20 grzywien, 1402 rok. S. 331 i 517: wpisy z lat 1405 i 1409. Odczyt ze skanu, s. 331 i 517 z tekstu cyfrowego. — Odczyt ze skanu · XII 2026
+
+238. [„Germania” nr 235 z 10 października 1884 roku, pierwszy arkusz](https://www.digitale-sammlungen.de/de/view/bsb11459115?page=72) · DE  
+   Ogłoszenie: pani von Zitzewitz z domu von Brunn sprzedaje Bärenwalde i Ruthenberg. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
