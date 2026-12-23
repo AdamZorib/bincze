@@ -657,11 +657,15 @@ Fragment tabeli 124m rozłożony na dwie części. U góry pociągi do Chojnic,
 
 ### Luty 1945 roku
 
-O walkach mamy trzy opowieści, które nie całkiem się zgadzają. Najdokładniejsza jest radziecka, ze studium sztabowego wydanego w 1960 roku. Według niej 25 lutego zwiad 3. Gwardyjskiego Korpusu Pancernego dotarł pod stację Bärenwalde, gdzie przywitał go silny ogień dział przeciwpancernych ustawionych za zaporą. Po ich zniszczeniu czołgi ruszyły dalej na północ, a oczyszczanie lasów wokół stacji zostawiono piechocie. [111](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
+O walkach mamy cztery opowieści, które nie całkiem się zgadzają. Najdokładniejsza jest radziecka, ze studium sztabowego wydanego w 1960 roku. Według niej 25 lutego zwiad 3. Gwardyjskiego Korpusu Pancernego dotarł pod stację Bärenwalde, gdzie przywitał go silny ogień dział przeciwpancernych ustawionych za zaporą. Po ich zniszczeniu czołgi ruszyły dalej na północ, a oczyszczanie lasów wokół stacji zostawiono piechocie. [111](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
 Wieś broniła się dzień dłużej. 26 lutego 28. Gwardyjski Pułk Strzelecki natrafił tu na silny ogień, a atak od czoła się nie powiódł. Dowódca zostawił jeden batalion do pozorowania natarcia, a dwa posłał w obejście. Około dwunastej uderzyły one ze skrzydła. Obrońcy wycofali się na północny zachód, gdzie przy szosie czekał już batalion sąsiedniego pułku, idący wzdłuż toru. Tego dnia 19. Armia posunęła się o 22 kilometry i zajęła Człuchów, Bińcze i Czarne. [111](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
-Relacja na stronie gminy powtarza ten opis z tymi samymi numerami pułków i tą samą godziną. Dodaje trzy rzeczy, których w studium nie ma: że walka trwała do wieczora, że do niewoli trafiło ponad trzystu żołnierzy i że między stacją a wsią urządzono potem lotnisko polowe. Skąd pochodzą, nie wiemy. Popularna książka o francuskiej dywizji SS „Charlemagne” podaje z kolei, że Rosjanie zajęli Bärenwalde już 25 lutego. Znamy ją tylko z kopii bez przypisów, więc nie opieramy na niej daty. [4](https://czarne.pl/solectwo-bincze.html) [111](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
+Tę samą walkę opisał po latach Chariton Chudałow, dowódca 10. Gwardyjskiej Dywizji Strzeleckiej, do której należały oba pułki. Według niego jeden z batalionów znalazł się w „worku ogniowym”, bo umocniony punkt na wzniesieniu na północny zachód od wsi trzymał go pod ostrzałem. Dowódca pułku, podpułkownik Anatolij Pasko, przyznał przez radio, że to jego błąd: za późno zmienił kierunek natarcia. Dwa bataliony obeszły umocnienia, zawróciły na wschód i uderzyły na wieś. Sąsiedni batalion szedł w tym czasie wzdłuż torów i odcinał drogę na zachód. [253](http://militera.lib.ru/memo/russian/hudalov_ha/04.html)
+
+Manewr jest ten sam co w studium, ale pora inna. Chudałow pisze, że atak ruszył pod wieczór, a nie około dwunastej. Naliczył do dwustu zabitych Niemców i 25 jeńców. Dnia nie podaje. To wspomnienie zwycięskiego dowódcy i liczb nie da się dziś sprawdzić. [253](http://militera.lib.ru/memo/russian/hudalov_ha/04.html)
+
+Relacja na stronie gminy powtarza ten opis z tymi samymi numerami pułków i tą samą godziną. Dodaje trzy rzeczy, których w studium nie ma: że walka trwała do wieczora, że do niewoli trafiło ponad trzystu żołnierzy i że między stacją a wsią urządzono potem lotnisko polowe. Porę potwierdza Chudałow, ale jeńców miał naliczyć dwudziestu pięciu. O lotnisku nie wspomina. Popularna książka o francuskiej dywizji SS „Charlemagne” podaje z kolei, że Rosjanie zajęli Bärenwalde już 25 lutego. Znamy ją tylko z kopii bez przypisów, więc nie opieramy na niej daty. [4](https://czarne.pl/solectwo-bincze.html) [111](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
 Żadna z tych opowieści nie mówi, co działo się z mieszkańcami. Radni gminy, odpowiadając w 2022 roku na petycję w sprawie pomnika, zapisali rzecz wprost: Bińcze zostało w 1945 roku „zajęte, a nie wyzwolone”, bez udziału jednostek polskich. [123](https://bip.czarne.pl/dokumenty/6586)
 
@@ -2248,6 +2252,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 252. [Sprawozdanie progimnazjum w Debrznie za rok szkolny 1913](https://archive.org/details/kpbc.umk.pl.1786_Konigliches_Progymnasium_zu_1914_001_237042/page/n5/mode/2up) · DE  
    Wycieczka szkolna z 25 VI: marsz do Bärenwalde, pociąg do Hammersteinu, pokaz strzelania artylerii. — Odczyt ze skanu · XII 2026
+
+253. [Ch. A. Chudałow, U kromki kontinienta — Moskwa 1974, rozdział 4 „Na zapad”](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) · RU  
+   S. 212–214 i 218–222. Wspomnienia dowódcy 10. Gwardyjskiej Dywizji Strzeleckiej, w języku rosyjskim. Wieś występuje jako „Баренвальде”. — Sprawdzono w tekście wydania elektronicznego · XII 2026
 
 ## O opracowaniu
 
