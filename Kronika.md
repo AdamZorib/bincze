@@ -362,6 +362,8 @@ Co powódź z 1888 roku znaczyła dla podróżnych, opisał jeden z nich w gdań
 
 6 maja 1890 roku woda uszkodziła nasyp między Bińczem a Czarnem. Po trzygodzinnej ulewie z gradem wieczorny pociąg spóźnił się o godzinę. [251](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392032/page/n1/mode/2up)
 
+Dojechać tu można było także rowerem. Przewodnik niemieckiego związku rowerzystów z 1896 roku opisuje trasę z Czarnego przez Bińcze i Debrzno do Koronowa, razem 91 kilometrów. Z Czarnego do Bińcza było 15,2 kilometra, z Bińcza do Debrzna 14,6. [255](https://www.digitale-sammlungen.de/de/view/bsb11809197?page=334)
+
 25 czerwca 1913 roku na stację przyszli uczniowie z Debrzna. Wyruszyli o trzeciej nad ranem. Na dworcu zagotowali coś do picia na nowej kuchence na drewno, a potem pojechali do Hammersteinu oglądać strzelanie artylerii. [252](https://archive.org/details/kpbc.umk.pl.1786_Konigliches_Progymnasium_zu_1914_001_237042/page/n5/mode/2up)
 
 W wyborach 1893 roku mieszkańcy Neubergen, dzisiejszego Przygórza, głosowali w Heinrichswalde, czyli w Uniechowie, a nie razem z Bińczem. Złożono na to skargę. Komisja parlamentu uznała, że jeśli kolonia należy do dóbr Bińcze, podział był niezgodny z prawem. Kazała to sprawdzić. Neubergen miało wtedy cztery domy i 76 mieszkańców. [218](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=777)
@@ -1053,6 +1055,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **I 1894** — Baron von der Goltz naczelnikiem obwodu Łoża. [82](https://archive.org/details/pbc.gda.pl.Nr_03_75094)
 
 **19 II 1896** — Sikawka z Bińcza jedzie do pożaru stodoły w Biskupnicy. [167](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up)
+
+**1896** — Przewodnik dla rowerzystów prowadzi trasę z Czarnego do Koronowa przez Bińcze. [255](https://www.digitale-sammlungen.de/de/view/bsb11809197?page=334)
 
 **31 VIII 1899** — Wiadomość z Człuchowa: baronowa von der Goltz sprzedała dobra rotmistrzowi von Willisenowi za 525 000 marek. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_207_160978)
 
@@ -2262,6 +2266,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 254. [Amtsblatt der Regierung zu Schneidemühl, 1939, nr 22](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=167) · DE  
    3 VI 1939, s. 112–117, poz. 221: rozporządzenie landrata w Człuchowie z 25 IV 1939 o pomnikach przyrody. Bärenwalde to numery 4–6 na liście. — Odczyt ze skanu · XII 2026
+
+255. [Fahrtenbuch der Allgemeinen Radfahrer-Union, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11809197?page=334) · DE  
+   1896, s. 330, trasa 844 „Hammerstein–Poln. Crone”: 15,2 km Bärenwalde, 14,6 km Pr. Friedland, w sumie 91,3 km. Trasa 91, s. 179, prowadzi przez Glashütte Bärenwalde, bez Bińcza. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
