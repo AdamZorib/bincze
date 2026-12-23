@@ -332,6 +332,8 @@ Dziennik urzędowy rejencji kwidzyńskiej z 30 stycznia 1884 roku. Punkt a: maj�
 
 Dobra przy wsi miały wtedy już innego pana. W marcu 1881 roku dziennik urzędowy szukał nauczyciela dla Bärenwalde i kazał kandydatom zgłaszać się do patrona szkoły, właściciela dóbr Wilkensa, mieszkającego w Sypniewie. W innych drukach to nazwisko ma pisownię Wilckens. Powiatu ogłoszenie nie podaje, ale nazwisko pasuje do naszej wsi. Kupił majątek najpewniej po styczniu 1876 roku, bo wtedy jeszcze tu, w Bińczu, zmarła żona Franza von Zitzewitza. Umowy nie znamy. Księga adresowa z 1885 roku zapisuje przy Bińczu jeszcze nazwisko von Zitzewitz. Takie księgi drukowano jednak często z nieaktualnych wykazów. [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280) [58](https://archive.org/details/17524144128888bsb-11654085)
 
+Ktoś z rodziny von Zitzewitz mieszkał jednak we wsi nadal. 1 września 1887 roku pani von Zitzewitz z Bińcza ogłosiła, że wydzierżawi owoce ze swojego ogrodu. Chętni mieli przyjść do niej osobiście. [306](https://bibliotekacyfrowa.eu/Content/84195/90165.pdf#page=4) Imienia nie podała.
+
 27 października 1883 roku podporucznik rezerwy Hans Wilkens z Bärenwalde zawarł umowę majątkową z narzeczoną, panną Emmy Langner z Iłowa. Katalog rezydencji podaje, że pałac wzniosła w 1884 roku rodzina Wilkens. Dokumentu budowy nie znamy, ale data pasuje do ślubu. W grudniu 1886 roku Wilkens został zastępcą naczelnika obwodu urzędowego Łoża, a w październiku 1887 roku naczelnikiem na sześć lat. [70](https://archive.org/details/pbc.gda.pl.Nr_52_72952) [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze) [74](https://archive.org/details/pbc.gda.pl.Nr_050_75704) [53](http://www.territorial.de/pommern/schlocha/loosen.htm)
 
 Sześć lat później urząd ten objął ktoś inny. W styczniu 1894 roku naczelnikiem obwodu mianowano barona von der Goltza, właściciela dóbr w Bärenwalde. W 1897 roku baron wszedł do sejmiku powiatowego, a almanach parafii, przytoczony w atlasie, wymienia go jako patrona kościoła obok panny von Zitzewitz. Jak dobra przeszły z Wilkensa na Goltza, mówią dwa druki. 23 maja 1891 roku Hans Wilckens zmarł. Gazety podały przyczynę: założył się, że wjedzie konno do pokoju, i uderzył przy tym głową tak mocno, że odtąd chorował. Ciało przewieziono do Gothy. Wdowa, Emmy z domu Langner, wyszła 26 marca 1893 roku w Iłowie za mąż za Paula von der Goltza, urodzonego w 1863 roku podporucznika kawalerii Landwehry. Almanach rodów baronowskich nazywa go odtąd „panem na Bärenwalde”. Majątek przeszedł więc przez małżeństwo, nie przez sprzedaż. Dlatego w 1899 roku sprzedawała baronowa, a nie baron. Już w 1895 roku to ona, jako spadkobierczyni ojca, sprzedała rodzinne Iłowo. [82](https://archive.org/details/pbc.gda.pl.Nr_03_75094) [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_283_264824) [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html) [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_120_155452) [104](https://archive.org/details/gothaischesgenea481unse) [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_304_158725)
@@ -358,6 +360,8 @@ Niecały miesiąc przed otwarciem linii, 20 grudnia 1877 roku, sąd z Czarnego m
 
 Wiosną 1888 roku ten sam odcinek przerwała powódź, a ruch przywrócono pod koniec czerwca. Jesienią 1890 roku trwały roboty ziemne pod drugi tor. 9 października koło Bińcza lora z ładunkiem złamała nogę robotnikowi, którego odwieziono aż do Szczecinka, bo w Czarnem nie było szpitala. W lipcu 1891 roku dwie kompanie 1. Pułku Kolejowego doszły z układaniem szyn do Bińcza. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690221) [78](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392231) [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_157_245725)
 
+W połowie marca 1889 roku pociągi zatrzymał śnieg. Zaspy zamknęły tory z Bińcza w obie strony, do Chojnic i do Szczecinka. [310](https://bibliotekacyfrowa.eu/Content/84952/91909.pdf#page=2) Po kilku dniach linia znów była przejezdna.
+
 Co powódź z 1888 roku znaczyła dla podróżnych, opisał jeden z nich w gdańskiej gazecie. 27 maja jechał przez Szczecinek do Gdańska. Kupując bilet, nie dowiedział się, że linia jest przerwana. Dopiero w drodze powiedział mu o tym konduktor. Z Hammersteinu do Bińcza przewieziono go omnibusem, czyli dużym wozem konnym. Do Chojnic dotarł o dziewiątej wieczorem i musiał tam nocować. Kolej oddała mu 50 fenigów. [250](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690229/page/n2/mode/2up)
 
 6 maja 1890 roku woda uszkodziła nasyp między Bińczem a Czarnem. Po trzygodzinnej ulewie z gradem wieczorny pociąg spóźnił się o godzinę. [251](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392032/page/n1/mode/2up)
@@ -383,6 +387,8 @@ Latem 1887 roku profesor Robert Caspary z Królewca badał roślinność jezior 
 Była to jedna z jego ostatnich wypraw. Caspary zmarł 18 września 1887 roku i nie zdążył opracować notatek. Sprawozdanie ułożył z nich dr Abromeit i przedstawił na zjeździe pruskiego towarzystwa botanicznego. W druku z 1888 roku gospodarz z Bińcza jest już gospodarzem „zmarłego”. Kronika Biernatki podaje, że profesor zmarł w Iłowie w powiecie złotowskim. Z Iłowa pochodziła żona Wilkensa. Być może to rodzinne znajomości gospodarzy wyznaczyły trasę ostatniej podróży uczonego. [20](https://archive.org/details/schriftenderphys29phys/page/n102/mode/1up) [50](https://adamzorib.github.io/biernatka/) [70](https://archive.org/details/pbc.gda.pl.Nr_52_72952)
 
 Rok później rośliny powiatu badał Taubert. Zapisał, że jeszcze kilka lat wcześniej na północ od Bińcza rosły piękne lasy bukowe. Właściciel kazał je wyciąć z chciwości i niczego nie posadził. Na dużym obszarze zostały setki potężnych pniaków. Taubert chciał, żeby rząd zakazał takiej gospodarki, bo wysusza i jałowi ziemię. Nazwiska właściciela nie podał. [247](https://archive.org/details/schriftender718881889natu/page/n504/mode/2up)
+
+Tamtego lata w samym Bińczu też coś znaleziono. 18 lipca 1887 roku, miesiąc przed przyjazdem profesora, z czyszczonego stawu wydobyto beczkę pełną starych rzeczy. Na dnie ołowianych dzbanów i od środka na wieczkach widać było jeszcze bardzo dobrze Ukrzyżowanie. Tygle, najpewniej z brązu, miały od 10 do 20 centymetrów średnicy. [304](https://bibliotekacyfrowa.eu/Content/84161/90129.pdf#page=3) Całą zawartość beczki wylicza ramka poniżej.
 
 > **Beczka w stawie**  
 > Miesiąc przed przyjazdem botanika gazeta doniosła o „osobliwym znalezisku” z Bińcza. Przy czyszczeniu stawu, który od lat się kurczył, znaleziono drewnianą beczkę. Były w niej trzy ołowiane dzbany, jakich używa się przy komunii, masywna mosiężna misa podobna do chrzcielnej, pięć metalowych tygli na nóżkach, miedziany kociołek, starodawny grot włóczni, wędzidła, części łańcuchów i kawałek pługa. Beczka stała pod warstwą torfu i grubą warstwą mułu. Kto i kiedy ją ukrył, gazeta nie zgaduje. Co stało się z przedmiotami, nie wiemy. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72202791)
@@ -491,7 +497,17 @@ W pierwszej linii po nazwie Altbraa występują obie miejscowości. Na tej samej
 
 Posada w Bińczu wakowała od 1 lipca 1877 roku i ponownie od 1 kwietnia 1881 roku. Ogłoszenia nie podają, komu ją powierzono. W programie konferencji nauczycieli na 31 sierpnia 1887 roku w Debrznie widnieje referat nauczyciela Priebego z Bärenwalde. W styczniu 1893 roku osoba o tym samym nazwisku i zawodzie stanęła na czele towarzystwa pszczelarskiego w Barkowie. Kalendarz na 1892 rok wymienia nauczyciela Priebego jako prezesa koła w Chrząstowie. Miejscowość zapisano tam „Bärwalde”. [241](https://www.digitale-sammlungen.de/de/view/bsb11560167?page=141) Czy to dwa koła, czy jedno pod inną nazwą, nie wiemy. [64](https://archive.org/details/pbc.gda.pl.Nr_18_75193) [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280) [76](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689620) [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.018.10605978)
 
+Na konferencję w Debrznie przyjechało 200 nauczycieli. Najpierw Hugo Conwentz, dyrektor gdańskiego muzeum, opowiedział o przyrodzie powiatu człuchowskiego. Mówił, że w tutejszych torfowiskach leżą szczątki łosi, reniferów i niedźwiedzi, a bobry zniknęły z okolicy dopiero na początku XIX wieku. Później wystąpił Priebe z wykładem z psychologii. [305](https://bibliotekacyfrowa.eu/Content/84198/90168.pdf#page=2) Według programu dowodził, że pokazywanie rzeczy na lekcji musi nadążać za rozwojem dziecka.
+
 W połowie lat osiemdziesiątych Priebe mówił do nauczycieli z całej prowincji, zebranych w Iławie. Temat dobrze znał: jak uczyć w szkole, w której jest jedna klasa i jeden nauczyciel. Opisał, z czym się tam zmaga. Dzieci chodzą nieregularnie, klasy są przepełnione, a nauka trwa krócej. Jeśli nauczyciel chce prowadzić każdą grupę dokładnie według programu, ma dla niej tylko chwilę. Priebe radził więc patrzeć na to, ile dziecko potrafi przyjąć, i uczyć je samodzielności. „Możliwie jedno po drugim, możliwie rzadko jedno przez drugie”, mówił. Po wykładzie dyskutowano, ale niczego nie uchwalono. [240](https://www.digitale-sammlungen.de/de/view/bsb11870314?page=571)
+
+Do Bińcza zjeżdżali się też pszczelarze z całego powiatu. 17 lipca 1887 roku, mimo deszczu, przyjechało na doroczne zebranie trzydziestu kilku panów, w tym dwóch z Chojnic. Wysłuchali instruktora, który wrócił z ośmiodniowego objazdu pasiek. Potem obejrzeli pasiekę z 50 rojami. Ćwiczyli wybieranie i wirowanie miodu, a także wypędzanie pszczół z ula bębnieniem, żeby utworzyć nowe rodziny. [304](https://bibliotekacyfrowa.eu/Content/84161/90129.pdf#page=3) Czyja była ta pasieka, gazeta nie podała.
+
+Rok 1888 był dla pszczół fatalny. Korespondent z Bińcza napisał w maju 1889 roku, że przez ostatnie pół wieku tak źle było tylko trzy razy. W całym powiecie padło wiele rojów. Winił nie tylko głód, ale przede wszystkim brak silnych matek. Bał się, że wielu pszczelarzy teraz zrezygnuje. [308](https://bibliotekacyfrowa.eu/Content/85008/91953.pdf#page=3)
+
+18 sierpnia 1889 roku pszczelarze znów zebrali się w Bińczu. Rozmawiali o tym, czego nauczył ich rok 1888. Postanowili, że doświadczony pszczelarz przynajmniej raz w roku obejrzy pasiekę każdego członka i sprawdzi matki. Mówiono też o zgnilcu, zaraźliwej chorobie pszczelich larw. Na koniec próbowano odwirować gęsty miód wrzosowy. [309](https://bibliotekacyfrowa.eu/Content/85106/92076.pdf#page=3)
+
+Nauczyciele mieli też własne towarzystwo wędrowne. Zbierało się co kwartał, za każdym razem w innej wsi. 19 stycznia 1889 roku przyszła kolej na Bińcze i przyjechali prawie wszyscy członkowie. Churszynski z Rzeczenicy mówił o tym, jak korzystać na lekcjach z przysłów. Towarzystwo trzymało się zasady, że na zebraniach mówi się tylko o pracy w szkole. [307](https://bibliotekacyfrowa.eu/Content/84862/91859.pdf#page=3)
 
 11 lutego 1914 roku toruńska „Die Presse” doniosła o przyznaniu emerytowanemu nauczycielowi Priebemu z Bińcza Orła Kawalerów Królewskiego Orderu Domowego Hohenzollernów. Czy wszystkie te wiadomości dotyczą Paula? Zgodność miejsca, zawodu i zainteresowań przemawia za połączeniem zwłaszcza wzmianek z lat 1884–1887. W notatce o odznaczeniu brakuje imienia. Jeszcze ostrożniej trzeba czytać wiadomość z 1916 roku. Podano w niej inne imię i inną pisownię nazwiska, „Georg Priede-Bärenwalde”. [26](https://kpbc.umk.pl/Content/168587/PDF/KM_01427_1914_035.pdf#page=6) [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_075_169684) [126](https://archive.org/details/verzeichnisvonfo00richuoft/page/n75/mode/1up) [127](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF%20czarno-bia%C5%82y/34856_cz-b_300.pdf#page=131)
 
@@ -699,6 +715,8 @@ Etnolog Tomasz Kosiek rozmawiał po latach z siedmioma osobami wysiedlonymi w 
 
 Czy ktoś z tych pociągów zamieszkał w samym Bińczu, nie wiemy. W tabeli osiedlonych rodzin z 14 września 1947 roku wsi nie ma. Pominięto w niej miejscowości, których to osadnictwo nie objęło. O późniejszych przeprowadzkach tabela nie mówi. [202](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf)
 
+Stacja w Bińczu przydała się wysiedlonym jeszcze raz. W latach pięćdziesiątych grekokatolicy z okolicy szli tu pieszo, wsiadali do pociągu i jechali na nabożeństwa do Szczecinka. Tak wspominano to w 2010 roku w „Dzienniku Człuchowskim”. Od 1961 roku grekokatolicka parafia działa w Barkowie. [269](https://bibliotekacyfrowa.eu/Content/82609/89610.pdf#page=9)
+
 ### Barwice czy Bińcze?
 
 Gmina podaje, że w pierwszym okresie używano przejściowej nazwy Barwice, a od 1946 roku Bińcze. W dziennikach urzędowych Barwic przy Bińczu nie ma. Jedyny znany nam druk to informator przemysłowy z 1948 roku, w którym gorzelnia rolnicza ma adres „Barwice Bincze, tel. 1, p. Henryków, pow. Człuchów”. Henryków to zapewne przejściowa nazwa Uniechowa, po niemiecku Heinrichswalde. Barwice są urzędową nazwą miasta Bärwalde w powiecie szczecineckim. Dwa niemieckie Bärwalde i Bärenwalde łatwo było pomylić. [4](https://czarne.pl/solectwo-bincze.html) [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS017020_1948_001) [113](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf)
@@ -751,11 +769,25 @@ Jesienią 1954 roku nowej gromadzkiej radzie w Bińczu wyznaczono dziewięciu c
 
 W tych samych latach wieś przeszła próbę kolektywizacji. Rolniczy zespół spółdzielczy imienia Zjednoczenia w Bińczu figuruje w marcu 1957 roku na liście spółdzielni postawionych w stan likwidacji. Gorzelnia pozostała państwowa. W 1948 roku informator oznaczył ją skrótem P. P., a w 1961 roku dziennik urzędowy nazwał ją Gorzelnią PGR Bińcze. [115](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106109912) [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS017020_1948_001) [118](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153)
 
+W pierwszej połowie lat sześćdziesiątych do Bińcza przyjeżdżał amatorski teatr z Olszanowa. Prowadziła go nauczycielka Teresa Rosińska. Zespół przygotowywał około trzech premier w roku i grał też w Łoży, Gwieździnie i Wyczechach. Najchętniej jeździł tam, gdzie była świetlica albo klub. [264](https://bibliotekacyfrowa.eu/Content/66133/PDF/72308.pdf#page=7)
+
+We wrześniu 1966 roku podczas orki w Bińczu koń nadepnął na minę. Leżała w polu od wojny, przez 21 lat. Zwierzę zginęło na miejscu. Rolnikowi, który prowadził orkę, nic się nie stało. [265](https://bibliotekacyfrowa.eu/Content/66313/PDF/72441.pdf#page=2)
+
+Tartak w Bińczu działał jeszcze jesienią 1966 roku. Rolnicy z Barkowa skarżyli się wtedy w gazecie, że nie przyjmuje od nich drewna do przetarcia. Kloce musieli wozić do Rzeczenicy albo Polnicy, według nich około 30 kilometrów. [266](https://bibliotekacyfrowa.eu/Content/66346/PDF/72451.pdf#page=3)
+
+W październiku 1966 roku ogłoszono wyniki współzawodnictwa brygad w państwowych gospodarstwach województwa koszalińskiego. Brygada tuczarni z PGR Bińcze zajęła trzecie miejsce, za brygadami ze Słowieńska i Złotowa. Przodujące brygady dostały premie pieniężne. [267](https://bibliotekacyfrowa.eu/Content/66321/PDF/72460-0001.pdf#page=3)
+
 W spisie dróg lokalnych z końca 1966 roku trzy trasy zaczynają się lub kończą w Bińczu: przez Ostrów do Cierzni, przez Rogowo do Uniechowa i do Biskupnicy. Dwie kolejne, z Gwieździna i z Chrząstowa, dochodziły do szosy państwowej pod wsią. [180](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up)
+
+W 1966 roku przedszkole PGR Bińcze wzięło udział w konkursie na najładniejsze przedszkole pegeerowskie w województwie. Znalazło się wśród placówek z dalszych miejsc, tak samo jak przedszkole z Krzemieniewa. Oceniano lokal, wyposażenie, otoczenie i pracę z dziećmi. [268](https://bibliotekacyfrowa.eu/Content/66378/PDF/72495.pdf#page=2)
+
+W tym przedszkolu i w PGR gotowała Helena Dobiszewska. Urodziła się w 1903 roku w Cleveland w Stanach Zjednoczonych. W 1910 roku rodzice wrócili z nią do Polski. W listopadzie 2003 roku mieszkała w Kujankach koło Człuchowa i czekała na setne urodziny. Gazeta zapytała ją, co jeść, żeby długo żyć. Najbardziej lubiła kiszoną kapustę z olejem. Lat pracy w Bińczu nie podano. [302](https://bibliotekacyfrowa.eu/Content/74591/81510.pdf#page=2)
 
 W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać usługi dla całej okolicy. Bińcze znalazło się na tej liście przy Barkowie, razem z Chrząstowem i Uniechowem. Przewidywano w nich między innymi ośmioklasową szkołę, przedszkole, ośrodek zdrowia, pocztę i wodociąg. Co z tego planu wykonano w Bińczu, uchwała nie mówi. [179](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
 Uchwałą z 29 września 1971 roku Bińcze wyłączono z gromady Barkowo i przyłączono do gromady Czarne, ze skutkiem od przełomu roku. Stąd w gminnej historii zdanie „od roku 1972 w gminie Czarne”. Samą gminę powołała uchwała z 9 grudnia 1972 roku. Weszły do niej Biernatka, Bińcze, Domisław, Krzemieniewo, Nadziejewo, Raciniewo, Sierpowo, Sokole i Wyczechy. Olszanowo zostało w gminie Rzeczenica. Te zmiany mają praktyczny skutek. Protokołów dotyczących jednej drogi lub szkoły można szukać w aktach kilku różnych rad. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2) [4](https://czarne.pl/solectwo-bincze.html) [119](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [120](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+W październiku 1971 roku o życiu w PGR Bińcze opowiedział gazecie jego pracownik Marian Adamkiewicz. Po zakończeniu inwestycji gospodarstwo miało trzymać do 900 sztuk bydła, a do tego świnie. Rodziny pracowników prawie w każdą niedzielę kopały pegeerowskie ziemniaki. Załodze wybudowano dwa domy dla ośmiu rodzin każdy, ale bez wodociągu. Wodę nosiło się ze studni. Szkoła wymagała remontu, a zimą trzeba było palić w piecach przez cały dzień. [297](https://bibliotekacyfrowa.eu/Content/71270/PDF/77398-0001.pdf#page=3)
 
 Od 1 stycznia 1972 roku rolnicy indywidualni z Bińcza mieli płacić obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara gruntów ornych, liczonego według urzędowego przelicznika. Obniżkę dostały miejsca, w których wcześniej rolnicy mieli mniejsze obowiązkowe dostawy zboża, ziemniaków i zwierząt rzeźnych. Uchwała trzymała się podziału z 1971 roku, dlatego Bińcze liczono w niej jeszcze do gromady Barkowo. [216](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
@@ -791,7 +823,11 @@ Park wpisano do rejestru zabytków 23 kwietnia 1996 roku pod numerem 1594. Progr
 
 Drzewa Bińcza chroniono już przed wojną. 25 kwietnia 1939 roku landrat w Człuchowie ogłosił listę pomników przyrody w powiecie. Z Bińcza są na niej trzy pozycje. Pierwsza to plac kościelny ze starymi drzewami i kamiennym murem. Druga to gminna lipa pięćdziesiąt metrów na zachód od szosy, naprzeciw pałacu. Trzecia lipa rosła w południowo-zachodnim rogu dawnego parku dworskiego. Park nazwano tu ogrodem katolickiej szkoły dla księży. Jako właściciela wpisano dom misyjny Cor Jesu. Czy któreś z tych drzew jeszcze stoi, nie wiemy. [254](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=167)
 
-Po wojnie folwark był państwowy. Druki z lat 1952–1961 piszą o PGR Bińcze [205](https://archive.org/details/bc.wbp.lodz.pl.GlosRobotniczy1952nr089_z_111111/page/n1/mode/1up) [118](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153), późniejsze o gospodarstwie w Wyczechach. Plan odnowy miejscowości z 2009 roku wylicza, co z niego zostało: budynek mieszkalny, mleczarnię, gorzelnię, magazyny zbożowe, chlewnię i stodołę. Ten sam plan podaje, że w parku postanowiono zbudować nową świetlicę. Dziś stoi tam Międzypokoleniowe Wiejskie Centrum Aktywności, a obok dwa boiska. [122](https://bip.czarne.pl/dokumenty/1609) [15](https://bip.czarne.pl/dokumenty/2671)
+W kwietniu 1968 roku „Głos Słupski” pisał o 576 parkach województwa koszalińskiego. W powiecie człuchowskim wyróżnił Bińcze. W tutejszym parku rosły dęby szkarłatny, dachówkowaty i czerwony, klony, wiązy, leszczyna i grab amerykański. Z tego spisu można dziś skorzystać podczas spaceru i sprawdzić, co zostało. [270](https://bibliotekacyfrowa.eu/Content/68769/73291-0001.pdf#page=8)
+
+Po wojnie folwark był państwowy. Druki z lat 1952–1961 piszą o PGR Bińcze [205](https://archive.org/details/bc.wbp.lodz.pl.GlosRobotniczy1952nr089_z_111111/page/n1/mode/1up) [118](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153), późniejsze o gospodarstwie w Wyczechach. Gazety pisały jednak o PGR Bińcze jeszcze w 1971 roku. Plan odnowy miejscowości z 2009 roku wylicza, co z niego zostało: budynek mieszkalny, mleczarnię, gorzelnię, magazyny zbożowe, chlewnię i stodołę. Ten sam plan podaje, że w parku postanowiono zbudować nową świetlicę. Dziś stoi tam Międzypokoleniowe Wiejskie Centrum Aktywności, a obok dwa boiska. [122](https://bip.czarne.pl/dokumenty/1609) [15](https://bip.czarne.pl/dokumenty/2671)
+
+Gorzelnia w Bińczu pracowała jeszcze pod koniec 2006 roku. Mieszkańcy skarżyli się na sadzę z jej komina. Podobny kłopot mieli ludzie w Domisławiu, gdzie gorzelnia należała do tego samego właściciela. Na wniosek burmistrza powiat chciał skontrolować obie kotłownie. Właściciel mówił, że ma wszystkie zezwolenia. [301](https://bibliotekacyfrowa.eu/Content/81645/89257.pdf#page=6)
 
 Centrum aktywności kosztowało 1 050 338,61 zł. Pół miliona złotych pochodziło z unijnego programu dla wsi na lata 2007–2013. [189](https://bip.czarne.pl/dokumenty/2813)
 
@@ -799,11 +835,15 @@ Wiejski kościół przetrwał. 26 marca 1960 roku wpisano go do rejestru zabytk�
 
 Ogłoszenie konserwatora wydrukowano w lipcu 1960 roku. Kościół „w Bińczach” był wtedy filią parafii w Uniechowie. Wpis objął budynek z otoczeniem i wystrojem: ołtarz, empory, obrazy i dzwon, w liczbie pojedynczej. Konserwator nazwał go przykładem ryglowej budowli sakralnej z XVIII wieku, z wystrojem współczesnym budowie. To piąty głos w sporze o wiek kościoła. Orzeczenie nosi numer 272, dzisiejszy numer rejestru to A-167, a dawny 6. [117](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106116129) [15](https://bip.czarne.pl/dokumenty/2671)
 
+W niedzielę 23 czerwca 1968 roku w zakrystii kościoła wybuchł pożar. Gazeta podała przyczynę: ministranci nieostrożnie obeszli się z kadzielnicą. Spłonęły szaty liturgiczne, a straty oceniono na 20 tysięcy złotych. [271](https://bibliotekacyfrowa.eu/Content/68868/PDF/73355.pdf#page=2)
+
 ![Kościół „w Bińczach” w rejestrze zabytków](assets/rejestr60.webp)
 
 Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie z 15 lipca 1960 roku, s. 4. Pozycja 30: Bińcze. Pozycja 31: kościół w Sierpowie. [117](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106116129)
 
 Wygląd świątyni zmieniały kolejne remonty. W latach siedemdziesiątych otynkowano pola między belkami. W 1983 roku dobudowano prezbiterium i zakrystię, a półkoliście zamknięte okna zastąpiono prostokątnymi. Około 1990 roku obok stanęła wolnostojąca dzwonnica. [10](https://zabytek.pl/pl/obiekty/bincze-kosciol-par-pw-swietej-rodziny)
+
+W styczniu 2010 roku parafię opisał „Dziennik Człuchowski”. Należało do niej 1798 wiernych. Pierwszym proboszczem, od 1974 do 1980 roku, był ks. Leon Guss. Potem przez 26 lat parafią kierował ks. Marian Kopeć. 1 lipca 2006 roku zastąpił go ks. Mirosław Ruszkowski. Z parafii pochodzą dwaj księża, Jan Giriatowicz i Andrzej Olejnik. Odpust w Bińczu przypadał 24 czerwca, a w Raciniewie 26 sierpnia. W Wyczechach msze odprawiano w niedziele i czwartki. [272](https://bibliotekacyfrowa.eu/Content/82605/89606.pdf#page=6)
 
 ### Bińcze 96. Telefon do warsztatu
 
@@ -829,9 +869,33 @@ Na tym samym zebraniu poruszono sprawę zimowych dojazdów do szkoły. W Bińczu
 
 We wrześniu 1986 roku gazeta opisała gminne dożynki w Bińczu. Przed świetlicą ustawiono stoły. Gospodynie rozłożyły na nich serwetki, haftowane obrusy, swetry, warzywa i owoce. Ze świetlicy wyszedł korowód z zespołem „Pomorzanki”. Bochen chleba wręczyli wspólnie rolniczka z Sierpowa i brygadzista Zakładu Rolnego w Bińczu. Za wieniec pierwszą nagrodę dostał Domisław. W zawodach wygrało Sokole. [132](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
 
+Stadion w Bińczu budowała młodzież. Koło Związku Młodzieży Wiejskiej liczyło w 1985 roku około 30 osób. Rok wcześniej pomagało przy budowie stadionu na gruntach PGR i obsadziło go drzewami. W 1985 roku chciało oddać szatnię. Opiekowało się świetlicą i Klubem Rolnika, a wiosną sprzątało park. [298](https://bibliotekacyfrowa.eu/Content/3434/Image001.pdf#page=11)
+
+Na początku 1986 roku w Bińczu działał punkt biblioteczny. Obsługiwała go filia biblioteki z Wyczech. Punkt prowadzono społecznie, a gazeta wyróżniła za tę pracę Adelę Marczak z Bińcza. Co miesiąc biblioteka z Czarnego szykowała dla każdego punktu zestaw 200 książek. [299](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8)
+
+Swoje magazyny zbożowe miała w Bińczu gminna spółdzielnia z Czarnego. W 1985 roku utwardzała tu plac składowy i zapowiadała mechaniczny zsyp do ziarna. Klub we wsi dostał od niej nowy sprzęt. [300](https://bibliotekacyfrowa.eu/Content/3364/Image001.pdf#page=8)
+
 Dwa lata później na boisku Skry spotkało się dziewięć wsi. Do gospodarzy przyjechały Biernatka, Domisław, Krzemieniewo, Nadziejewo, Raciniewo, Sierpowo, Sokole i Wyczechy. Młodzież z Bińcza odmalowała przystanki i krawężniki. W dwa tygodnie stanęła szatnia, na którą materiały przekazały rada sołecka i urząd. Ostatnie porządki skończono w noc przed turniejem. [133](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
 
 Sołtysi zaczęli od rzutu lotką. Na koniec zostawiono linę i piłowanie grubych bali. W klasyfikacji ogólnej Bińcze zajęło trzecie miejsce za Krzemieniewem i Wyczechami. Strażacy z Bińcza zajęli drugie miejsce, za OSP Wyczechy. Rok później w Sokolu drużyna z Bińcza wygrała przeciąganie liny, a cały turniej wygrali gospodarze. [133](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8) [134](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
+
+We wrześniu 2003 roku dożynki gminne połączono w Bińczu z turniejem sołectw. Drużyny żonglowały piłką, cięły kłodę ręczną piłą, zbierały ziemniaki i biegły w sztafecie rodzinnej. Wygrało Nadziejewo przed Krzemieniewem. Za to wieniec gospodarzy zajął pierwsze miejsce i sołectwo dostało 300 złotych. [282](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=6)
+
+W lutym 2009 roku piłkarze Skry Bińcze wygrali powiatową ligę halową. Zdobyli 22 punkty, o cztery więcej niż drugi Radpol. Puchar wręczał starosta Aleksander Gappa. Powiedział, że zwycięzcy reprezentują jego rodzinną miejscowość. [287](https://bibliotekacyfrowa.eu/Content/82342/89556.pdf#page=15)
+
+### Straż, która pchała wóz z kwiatami w rękach
+
+W lipcu 2001 roku ochotnicy z Bińcza pojechali na powódź do Gdańska. Przez kilka dni prawie nie spali. Razem ze strażakami z Czarnego, Polnicy, Debrzna i Rzeczenicy ułożyli tysiące worków z piaskiem. [280](https://bibliotekacyfrowa.eu/Content/67625/74234.pdf#page=8)
+
+W sierpniu strażacy zbierali dary dla powodzian. Prezes OSP w Bińczu Jarosław Procak mówił, że mieszkańcy już dzień wcześniej pytali, czy mogą coś przynieść. Strażaków zmobilizowały zniszczenia, które widzieli w Gdańsku. [281](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=1)
+
+W grudniu 2003 roku straż w Bińczu dostała forda transita, lekki wóz do ratownictwa ekologicznego i drogowego. Jednostka należała już do Krajowego Systemu Ratowniczo-Gaśniczego. Musiała mieć dwa wozy i dopiero teraz spełniła ten warunek. [283](https://bibliotekacyfrowa.eu/Content/74595/81514.pdf#page=2)
+
+We wrześniu 2006 roku młodzieżowe drużyny pożarnicze z Bińcza i Mosin okazały się najlepsze na powiatowych zawodach w Przechlewie. Młodymi strażakami z Bińcza opiekował się Roman Nowakowski. Gazeta wydrukowała zdjęcie drużyny z pucharem. [284](https://bibliotekacyfrowa.eu/Content/81633/89245.pdf#page=15)
+
+We wrześniu 2007 roku straż w Bińczu obchodziła sześćdziesięciolecie. Święto połączono z dożynkami gminy, a przez cały czas padało. Poświęcono nowy wóz bojowy z napędem na wszystkie osie. Wóz ugrzązł w błocie. Strażacy w galowych mundurach pchali go z kwiatami w rękach, a w końcu pomógł ciągnik. Na kiermaszu dziesięciu sołectw najwyżej oceniono stoisko Bińcza. [285](https://bibliotekacyfrowa.eu/Content/82262/89386.pdf#page=8)
+
+W marcu 2008 roku w nocy spłonął dom w Bińczu. Osiemnaście osób z trzech rodzin zostało bez dachu nad głową. Trzydziestu dwóch strażaków walczyło z ogniem dziesięć godzin. Pierwsi byli ochotnicy z Bińcza. Szybko skończyła im się woda w beczce. W najbliższym hydrancie ciśnienie było za małe, drugi nie działał, a trzeci stał 400 metrów dalej. [286](https://bibliotekacyfrowa.eu/Content/82498/89848.pdf#page=4)
 
 > **Kto stoi przed bramką?**  
 > Na [ósmej stronie gazety z 1 sierpnia 1988 roku](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8) jest zdjęcie zespołu pod napisem LZS „Skra”. Umieszczony obok tytuł o zwycięstwie Krzemieniewa dotyczy wyników turnieju dziewięciu wsi. Przy rozpoznawaniu zawodników warto zapisać osobno oba rzędy, od lewej strony zdjęcia. [133](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
@@ -866,19 +930,43 @@ Jeszcze w październiku 1990 roku nazwy Bińcze i Wyczechy występują obok sieb
 
 W kwietniu 1999 roku czytelnik jadący codziennie z Czarnego do Człuchowa opisał postój przed przejazdem w Bińczu. Według jego zegarka szlaban opuszczano pięć minut przed nadejściem pociągu, a podnoszono dopiero po odjeździe ze stacji. Razem około dziesięciu minut. Łatwiej zrozumieć jego skargę, gdy zajrzy się na dawną mapę stacji. Droga przecina tory tuż przy zabudowaniach kolejowych. Czasy postoju znamy z relacji kierowcy. [136](https://bibliotekacyfrowa.eu/Content/13616/8182-0001.pdf#page=19) [34](http://igrek.amzp.pl/details.php?id=7233)
 
+### Pociągi, których mogło nie być
+
+Na początku lat dwutysięcznych chodziło już o to, czy pociągi w ogóle będą tu jeździć. Latem 2003 roku podróżni protestowali przeciw likwidacji większości połączeń między Człuchowem a Szczecinkiem. Pod protestem było około 200 nazwisk. Podpisy zbierano też w Bińczu. Kolej wycofała się z likwidacji ośmiu połączeń od 1 lipca, ale gazeta pisała, że groźba nie minęła. [273](https://bibliotekacyfrowa.eu/Content/74564/81491.pdf#page=5)
+
+Rok później sprawa wróciła. Bińcze, Brzeźno, Biskupnica, Domisław i Czarne mogły od grudnia 2004 roku stracić pociągi. Linię Chojnice – Szczecinek chciał zlikwidować urząd marszałkowski w Szczecinie. Do jego województwa należało tylko około dziesięciu kilometrów trasy. W maju, gdy pociągi były zawieszone, maturzyści z Biskupnicy jechali na egzamin rowerami, w garniturach. [274](https://bibliotekacyfrowa.eu/Content/78242/85387.pdf#page=3)
+
+Kierowcy narzekali na szosę. W marcu 2008 roku gazeta pisała, że droga z Barkowa do Czarnego ma dziury głębokie na kilkanaście centymetrów. Na remont całej trasy brakowało pieniędzy. Nowy asfalt położono tylko między Bińczem a Wyczechami. [275](https://bibliotekacyfrowa.eu/Content/82500/89850.pdf#page=11)
+
+### Gończe polskie i dziury po ropie
+
+W lipcu 2001 roku Halina Bodnar z Bińcza czekała na pierwszych letników. Od 1996 roku jej rodzina urządzała na strychu mieszkanie z kuchnią, łazienką i tarasem. Gościom chciała pokazać codzienną pracę w gospodarstwie. Gazeta podała też trasy dla turystów. Ścieżka rowerowa biegła z Człuchowa przez Krępsk, Grodzisko i Bińcze z powrotem do Człuchowa. Szlaki piesze prowadziły z Bińcza nad Jezioro Krępskie i do Gwieździna oraz do Lędyczka. [276](https://bibliotekacyfrowa.eu/Content/67601/74105.pdf#page=8)
+
+W sierpniu 2001 roku mieszkaniec Bińcza znalazł na pastwisku wielką purchawkę. Ważyła 4,2 kilograma i miała 118 centymetrów w obwodzie. Gazeta wydrukowała jej zdjęcie. [277](https://bibliotekacyfrowa.eu/Content/67605/74114.pdf#page=2)
+
+W grudniu 2001 roku „Dziennik Człuchowski” opisał hodowlę psów w Bińczu. Leśniczy Waldemar Feculak hodował gończe polskie. Psy z jego hodowli nosiły przydomek Goniec Pomorski. Miał cztery dorosłe, a ze szczeniętami bywało ich osiemnaście. Na wystawie w Łodzi jego hodowla została uznana za najlepszą. Rok wcześniej w Poznaniu dwa psy z Bińcza, Acanka i Basta, zdobyły tytuły zwycięzców Europy. W tej rasie nikt wcześniej ich nie miał. [278](https://bibliotekacyfrowa.eu/Content/67625/74234.pdf#page=6)
+
+Podczas żniw w 2002 roku na polach w Bińczu odsłoniły się doły głębokie na kilka metrów. Nad jednym z nich zawisł kombajn. Była to pamiątka po poszukiwaniach ropy sprzed piętnastu lat. Badania prowadziła firma geofizyczna z Torunia na zlecenie Naftagazu z Piły. Ropy nie znaleziono. Mniejsze dziury pokazywały się już od pięciu lat i rolnicy zasypywali je kamieniami. [279](https://bibliotekacyfrowa.eu/Content/67417/PDF/74145.pdf#page=3)
+
 ### Znalezisko przy szkole
 
 W kwietniu 2000 roku „Głos Pomorza” podał, że przy urządzaniu ogródka zabaw dla dzieci odkopano głaz ze swastyką, napisem „Hitler Eiche” i datą 30 I 1933. Niemieckie *Eiche* oznacza dąb. W numerze z 13 kwietnia dziennikarz przytoczył wspomnienie 88-letniego wówczas Antoniego Słowikowskiego, pierwszego powojennego naczelnika miejscowej poczty. Nie przypominał sobie, by po wojnie widział gdzieś ten kamień. [137](https://www.bibliotekacyfrowa.eu/Content/15469/PDF/8577-0001.pdf#page=1)
 
 Znamy odczyt napisu i okoliczności odkrycia. Zasugerowane w artykule istnienie pamiątkowego drzewa i moment ukrycia głazu pozostają domysłami. W kwietniu 2000 roku głaz leżał jeszcze na placu zabaw przy szkole i nikt nie wiedział, co z nim zrobić. Dalszego losu kamienia nie znamy. [137](https://www.bibliotekacyfrowa.eu/Content/15469/PDF/8577-0001.pdf#page=1)
 
+W grudniu 2007 roku ten sam Antoni Słowikowski, już dziewięćdziesięciopięcioletni, dostał tytuł „Zasłużony dla miasta i gminy Czarne”. Gazeta przypomniała, że pracował na poczcie i przez wiele lat działał w ochotniczej straży pożarnej. [288](https://bibliotekacyfrowa.eu/Content/82275/89399.pdf#page=2)
+
 ### Szkoła bez liczydła
+
+W kwietniu 2000 roku gazeta napisała o szkole w Bińczu. Do klas od pierwszej do trzeciej chodziło 39 dzieci. Odwiedzili je wtedy strażacy. Wcześniej w szkole byli policjant, lekarz, pedagog i najstarszy mieszkaniec wsi. Dzieci jeździły na wycieczki do Malborka i Torunia. Startowały też w konkursach ośrodka kultury z Czarnego. [289](https://bibliotekacyfrowa.eu/Content/59854/66512.pdf#page=5)
 
 W maju 2001 roku w Bińczu działała czteroklasowa filia szkoły w Wyczechach. Zmiana prowadzącego oznaczała dla nauczycieli niepewność zatrudnienia. Trwały rozmowy, czy z godzin kilku przedmiotów uda się w Wyczechach ułożyć choć jeden etat. [138](https://bibliotekacyfrowa.eu/Content/7498/Image001.pdf#page=8)
 
 We wrześniu w „Dzienniku Człuchowskim” ukazał się reportaż [„Szkoła mała, ale cała”](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2) ze zdjęciem z lekcji. Po wizycie w podobnej szkole w Domatówku prowadzenie placówki podjęło Społeczne Towarzystwo Oświatowe w Czarnem. W wakacje mieszkańcy pomagali w remoncie. Gdy zaczynano, według dyrektorki brakowało nawet liczydła. Niektóre książki w bibliotece miały po pół wieku. [139](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2)
 
 W szkole w Bińczu uczyło się 26 dzieci. Zerówka uczyła się z klasą pierwszą, druga z trzecią. Liczba pracowników zmalała z siedmiu do trzech, a dwie nauczycielki były tuż po studiach. Na zdjęciu Piotra Furtaka widać najmłodszych przy wspólnych stołach. W planach były dwa lub trzy komputery i lekcje języka niemieckiego. [139](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2)
+
+W listopadzie 2001 roku patronat nad szkołą objęły Rejonowe Warsztaty Techniczne z jednostki wojskowej w Czarnem. Na początek żołnierze przywieźli dzieciom słodycze. Dzięki małej szkole uczniowie z klas 0–3 nie musieli dojeżdżać do Wyczech. [290](https://bibliotekacyfrowa.eu/Content/67619/74228.pdf#page=2)
 
 W strategii gminy z 2005 roku przy szkole w Bińczu zapisano 33 uczniów i pięcioro dzieci w zerówce. Do świetlicy socjoterapeutycznej chodziło tu 24 dzieci. W Czarnem było ich piętnaścioro. W 2015 roku szkoła miała już tylko czworo uczniów, a zerówka ośmioro dzieci. [188](https://bip.czarne.pl/dokumenty/2096) [189](https://bip.czarne.pl/dokumenty/2813)
 
@@ -895,6 +983,26 @@ Punkt 2.2.7, ostatni akapit przed tabelą. W tekście wymieniono też jednego pr
 Tabela nr 6 i początek objaśnienia. Szkoła prowadziła klasy I–III oraz oddział przedszkolny. [Strona 16 planu](https://bip.czarne.pl/pobierz/1545#page=17). [122](https://bip.czarne.pl/dokumenty/1609)
 
 Zmienia się również liczba oddziałów z trzech na cztery i pracowników pedagogicznych z czterech do pięciu. Przy obu zestawieniach brakuje daty, na którą policzono dzieci. Nie da się więc powiedzieć, czy różnica pięciorga dzieci odpowiada liczebności oddziału przedszkolnego, czy też liczby pochodzą z różnych okresów. Pomogłyby arkusze organizacyjne szkoły. [122](https://bip.czarne.pl/dokumenty/1609)
+
+### Wieś to też Polska
+
+W grudniu 2009 roku wieś dowiedziała się, że może stracić pocztę. Filia była otwarta od poniedziałku do piątku, od ósmej do jedenastej. Przychodzili tu też mieszkańcy Biernatki i Olszanowa. Pod protestem podpisało się 160 osób. Bilet do Czarnego kosztował 6,20 złotych w jedną stronę. Kilka lat wcześniej Bińcze już raz obroniło swoją filię. [291](https://bibliotekacyfrowa.eu/Content/82469/89599.pdf#page=6)
+
+W marcu 2010 roku przyszła odpowiedź z ministerstwa. Filię miano zlikwidować w drugim kwartale. Ministerstwo wyliczyło, że w gminie Czarne jedna placówka przypada na 47 kilometrów kwadratowych, a wystarczyłaby jedna na 85. Wymieniło też cztery filie w gminie. Mieszkańcy znali tylko dwie, w Bińczu i Wyczechach. [292](https://bibliotekacyfrowa.eu/Content/82618/89613.pdf#page=7)
+
+30 marca mieszkańcy spotkali się w Czarnem z przedstawicielami poczty. Zapytali, ile filia traci. Usłyszeli, że to tajemnica handlowa. Podano tylko jedną liczbę. W styczniu w Bińczu sprzedano znaczki za 67 złotych. Jedna z mieszkanek odpowiedziała, że sama wysłała piętnaście kartek. [293](https://bibliotekacyfrowa.eu/Content/82620/89615.pdf#page=5)
+
+Wiosną mieszkańcy dotarli nawet do członka zarządu poczty w Warszawie. Nic to nie dało. Na początku czerwca radny Piotr Zabrocki mówił: „Najpierw kolej, teraz poczta... właściwie wszystko się już wsi zabiera”. [294](https://bibliotekacyfrowa.eu/Content/82629/89624.pdf#page=1)
+
+W środę 30 czerwca 2010 roku filia była otwarta ostatni dzień. Od 1 lipca miał przyjeżdżać pocztowóz. Kilka dni wcześniej kilkudziesięciu mieszkańców Bińcza i Wyczech protestowało przed budynkiem. Wywiesili flagi i transparent „Obrona poczty. Wieś to też Polska”. Poczta twierdziła, że przez pół roku straciła w Bińczu blisko 30 tysięcy złotych. Mieszkańcy w to nie wierzyli. Lokal miał 35 metrów, a sam Marek Patalas z Biernatki wysyłał stąd 780–800 paczek rocznie. [295](https://bibliotekacyfrowa.eu/Content/82633/89804.pdf#page=4)
+
+### Sołectwo pod lupą
+
+W czasie sporu o pocztę „Dziennik Człuchowski” opisał Bińcze w cyklu „Sołectwo pod lupą”. W kwietniu 2010 roku we wsi mieszkało 519 osób, a w Wygonkach dwie. Mieszkańcy byli dumni z kościoła i remizy. Mówili, że młodzi wyjechali. Marzyli o chodniku, boisku i skwerze przy przystanku. Fundusz sołecki, 17 tysięcy złotych, przeznaczyli na ogrodzenie cmentarza. Rok wcześniej mieli do wydania tysiąc. [296](https://bibliotekacyfrowa.eu/Content/82621/89616.pdf#page=9)
+
+W części parku budowano nową świetlicę, na co zgodził się konserwator. Miała być gotowa we wrześniu. Koszt oceniano na około 940 tysięcy złotych. Starą świetlicę, od kilku lat bez remontu, gmina chciała sprzedać. Resztę parku gazeta nazwała niszczejącą. Planowano też kanalizację wspólną z Domisławiem i Krzemieniewem, za ponad sześć milionów złotych. [296](https://bibliotekacyfrowa.eu/Content/82621/89616.pdf#page=9)
+
+Budowę kanalizacji zaplanowano od lutego 2010 do września 2011 roku. Objęto nią Bińcze, Wyczechy, Nadziejewo, Domisław, Krzemieniewo, Raciniewo i Biernatkę. Sieć miała mieć 27,69 kilometra i prowadzić do oczyszczalni w Wyczechach. Koszt oceniono na prawie 6,9 miliona złotych, z czego ponad 3,9 miliona dawała Unia Europejska. [303](https://bibliotekacyfrowa.eu/Content/82619/89614.pdf#page=9)
 
 ### Prawie czterdzieści podpisów
 
@@ -1046,6 +1154,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **17–24 VIII 1887** — Botanik Robert Caspary mieszka w Bińczu u właściciela dóbr Wilckensa. [20](https://archive.org/details/schriftenderphys29phys/page/n102/mode/1up)
 
+**17 VII 1887** — Zjazd pszczelarzy z całego powiatu w Bińczu. [304](https://bibliotekacyfrowa.eu/Content/84161/90129.pdf#page=3)
+
 **VII–VIII 1888** — Botanik Taubert widzi pniaki po wyciętych lasach bukowych na północ od wsi. [247](https://archive.org/details/schriftender718881889natu/page/n504/mode/2up)
 
 **27 V 1888** — Linia przerwana po powodzi. Podróżnych wozi omnibus. [250](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690229/page/n2/mode/2up)
@@ -1138,11 +1248,19 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **30 VIII 1961** — Eksmisja seminarium. Budynek przejmuje szkoła. [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436)
 
+**IX 1966** — Koń zabity podczas orki na minie, która leżała w polu od końca wojny. [265](https://bibliotekacyfrowa.eu/Content/66313/PDF/72441.pdf#page=2)
+
 **19 IV 1967** — Bińcze wśród wsi wybranych do rozbudowy usług. [179](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
 **1 I 1968** — Metryki z gromady Barkowo, w tym z Bińcza, prowadzi urząd w Debrznie. [214](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
 
+**25 IV 1968** — Gazeta wyróżnia park w Bińczu za rzadkie dęby, klony i grab amerykański. [270](https://bibliotekacyfrowa.eu/Content/68769/73291-0001.pdf#page=8)
+
+**23 VI 1968** — Pożar w zakrystii kościoła. Płoną szaty liturgiczne. [271](https://bibliotekacyfrowa.eu/Content/68868/PDF/73355.pdf#page=2)
+
 **29 IX 1971** — Bińcze przechodzi z gromady Barkowo do gromady Czarne. [119](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
+
+**9 X 1971** — Pracownik PGR Bińcze opowiada gazecie o nowych domach bez wody i o zimnej szkole. [297](https://bibliotekacyfrowa.eu/Content/71270/PDF/77398-0001.pdf#page=3)
 
 **9 XII 1972** — Uchwała tworzy gminę Czarne z Bińczem jako jednym z sołectw. [120](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
 
@@ -1153,6 +1271,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **V 1981** — Tygodnik „Zbliżenia” pisze, że pałacyk w Bińczu zniknął. [243](http://bibliotekacyfrowa.eu/Content/2174/Image001.pdf#page=9)
 
 **IV 1983** — Wyprzedaż części w warsztacie PGR. Telefon Bińcze 96. [130](https://bibliotekacyfrowa.eu/Content/3801/Image001.pdf#page=7)
+
+**1984** — Młodzież pomaga budować stadion na gruntach PGR i sadzi wokół niego drzewa. [298](https://bibliotekacyfrowa.eu/Content/3434/Image001.pdf#page=11)
 
 **III 1985** — Sołtys opowiada tygodnikowi o wsi i o sporze o wodociąg. [242](http://bibliotekacyfrowa.eu/Content/1902/Image001.pdf#page=9)
 
@@ -1172,9 +1292,29 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **IX 2001** — Społeczne Towarzystwo Oświatowe prowadzi szkołę dla 26 dzieci. [139](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2)
 
+**2001** — Hodowla gończych polskich z Bińcza najlepsza na wystawie w Łodzi. [278](https://bibliotekacyfrowa.eu/Content/67625/74234.pdf#page=6)
+
+**IX 2002** — Na polach odsłaniają się doły po poszukiwaniach ropy z lat osiemdziesiątych. [279](https://bibliotekacyfrowa.eu/Content/67417/PDF/74145.pdf#page=3)
+
+**VII 2003** — Podpisy w Bińczu przeciw likwidacji pociągów między Człuchowem a Szczecinkiem. [273](https://bibliotekacyfrowa.eu/Content/74564/81491.pdf#page=5)
+
+**XI 2003** — Dawna kucharka z przedszkola w Bińczu opowiada gazecie o stu latach życia. [302](https://bibliotekacyfrowa.eu/Content/74591/81510.pdf#page=2)
+
 **2005** — W szkole uczy się 33 dzieci. [188](https://bip.czarne.pl/dokumenty/2096)
 
+**IX 2007** — Straż pożarna w Bińczu obchodzi sześćdziesięciolecie i dostaje nowy wóz bojowy. [285](https://bibliotekacyfrowa.eu/Content/82262/89386.pdf#page=8)
+
+**XII 2007** — Antoni Słowikowski, pierwszy powojenny naczelnik poczty, zostaje zasłużonym dla gminy. [288](https://bibliotekacyfrowa.eu/Content/82275/89399.pdf#page=2)
+
 **2009** — Gminny plan wymienia dzieci z Bińcza i Wygonek. Opis szkoły i tabela podają różne liczby. [122](https://bip.czarne.pl/dokumenty/1609)
+
+**XII 2009** — 160 osób podpisuje protest przeciw likwidacji poczty w Bińczu. [291](https://bibliotekacyfrowa.eu/Content/82469/89599.pdf#page=6)
+
+**I 2010** — Parafia w Bińczu ma 1798 wiernych. [272](https://bibliotekacyfrowa.eu/Content/82605/89606.pdf#page=6)
+
+**30 VI 2010** — Ostatni dzień poczty w Bińczu. Zastępuje ją pocztowóz. [295](https://bibliotekacyfrowa.eu/Content/82633/89804.pdf#page=4)
+
+**9 IV 2010** — Bińcze w cyklu „Sołectwo pod lupą”: 519 mieszkańców i budowa nowej świetlicy. [296](https://bibliotekacyfrowa.eu/Content/82621/89616.pdf#page=9)
 
 **2015** — W szkole czworo uczniów. [189](https://bip.czarne.pl/dokumenty/2813)
 
@@ -2305,6 +2445,147 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 263. [Kumm, sprawozdanie Sekcji Antropologicznej za rok 1914](https://archive.org/details/schriftende1419151918natu/page/n51/mode/1up) · DE  
    Schriften der Naturforschenden Gesellschaft in Danzig, nowa seria, t. 14, s. XXXII. Posiedzenie z 7 kwietnia 1914 roku. — Odczyt ze skanu · XII 2026
+
+264. [„Głos Słupski Tygodnia”, Na uboczu](https://bibliotekacyfrowa.eu/Content/66133/PDF/72308.pdf#page=7) · PL  
+   16–17 IV 1966, nr 91 (4228), s. 7. Reportaż o szkole w Olszanowie, w nim akapit o amatorskim teatrze, który objeżdżał okoliczne wsie. — Odczyt ze skanu · XII 2026
+
+265. [„Głos Słupski”, Koń rozszarpany na minie](https://bibliotekacyfrowa.eu/Content/66313/PDF/72441.pdf#page=2) · PL  
+   29 IX 1966, nr 233 (4368), s. 2. Notatka o wypadku podczas orki w Bińczu. — Odczyt ze skanu · XII 2026
+
+266. [„Głos Słupski”, Gdy chcesz budować](https://bibliotekacyfrowa.eu/Content/66346/PDF/72451.pdf#page=3) · PL  
+   13 X 1966, nr 245 (4380), s. 3. Rolnicy z Barkowa o kłopotach z budową, w tym o tartaku w Bińczu. — Odczyt ze skanu · XII 2026
+
+267. [„Głos Słupski”, Wyniki współzawodnictwa brygad w PGR](https://bibliotekacyfrowa.eu/Content/66321/PDF/72460-0001.pdf#page=3) · PL  
+   27 X 1966, nr 257 (4382), s. 3. Przodujące brygady państwowych gospodarstw w województwie koszalińskim. — Odczyt ze skanu · XII 2026
+
+268. [„Głos Słupski Tygodnia”, Najpiękniejsze przedszkola pegeerowskie](https://bibliotekacyfrowa.eu/Content/66378/PDF/72495.pdf#page=2) · PL  
+   10–11 XII 1966, nr 295 (4430), s. 2. Wyniki konkursu na najładniejsze przedszkole w PGR. — Odczyt ze skanu · XII 2026
+
+269. [„Dziennik Człuchowski”, Nasze parafie. Parafie greckokatolickie](https://bibliotekacyfrowa.eu/Content/82609/89610.pdf#page=9) · PL  
+   26 II 2010, [nr 8], s. 9. Cztery parafie greckokatolickie w powiecie i wspomnienie dojazdów na nabożeństwa. — Odczyt ze skanu · XII 2026
+
+270. [„Głos Słupski”, Zielone bogactwo](https://bibliotekacyfrowa.eu/Content/68769/73291-0001.pdf#page=8) · PL  
+   25 IV 1968, nr 100 (4830), s. 8. O 576 parkach województwa koszalińskiego. Bińcze wymienione jako wyróżniające się w powiecie człuchowskim. — Odczyt ze skanu · XII 2026
+
+271. [„Głos Słupski”, Kronika wypadków](https://bibliotekacyfrowa.eu/Content/68868/PDF/73355.pdf#page=2) · PL  
+   25 VI 1968, nr 152 (4882), s. 2. Pożar w zakrystii kościoła w Bińczu. — Odczyt ze skanu · XII 2026
+
+272. [„Dziennik Człuchowski”, Nasze parafie. Pod wezwaniem św. Rodziny](https://bibliotekacyfrowa.eu/Content/82605/89606.pdf#page=6) · PL  
+   29 I 2010, [nr 4], s. 6. Opis parafii w Bińczu: proboszczowie, liczba wiernych, odpusty, filie. — Odczyt ze skanu · XII 2026
+
+273. [„Dziennik Człuchowski”, Zawiesili, ale nie odwołali](https://bibliotekacyfrowa.eu/Content/74564/81491.pdf#page=5) · PL  
+   4 VII 2003, nr 27, s. 5. Protest przeciw likwidacji większości pociągów między Człuchowem a Szczecinkiem. — Odczyt ze skanu · XII 2026
+
+274. [„Dziennik Człuchowski”, Chcemy pociągu](https://bibliotekacyfrowa.eu/Content/78242/85387.pdf#page=3) · PL  
+   30 VII 2004, nr 31, s. 3. Mieszkańcy wsi przy linii Chojnice – Szczecinek o groźbie jej likwidacji. — Odczyt ze skanu · XII 2026
+
+275. [„Dziennik Człuchowski”, Nie ma pieniędzy na kapitalny remont](https://bibliotekacyfrowa.eu/Content/82500/89850.pdf#page=11) · PL  
+   28 III 2008, [nr 13], s. 11. Stan drogi wojewódzkiej nr 201 między Barkowem a Czarnem. — Odczyt ze skanu · XII 2026
+
+276. [„Dziennik Człuchowski”, Swojskie klimaty](https://bibliotekacyfrowa.eu/Content/67601/74105.pdf#page=8) · PL  
+   27 VII 2001, nr 30, s. 8. Gospodarstwo agroturystyczne w Bińczu i szlaki turystyczne przez wieś. — Odczyt ze skanu · XII 2026
+
+277. [„Dziennik Człuchowski”, Taaaka purchawa](https://bibliotekacyfrowa.eu/Content/67605/74114.pdf#page=2) · PL  
+   17 VIII 2001, nr 33, s. 2. Zdjęcie i wymiary purchawki znalezionej przez mieszkańca Bińcza. — Odczyt ze skanu · XII 2026
+
+278. [„Dziennik Człuchowski”, Tu rodzą się gończe](https://bibliotekacyfrowa.eu/Content/67625/74234.pdf#page=6) · PL  
+   28 XII 2001, nr 52, s. 6. Hodowla gończych polskich leśniczego Waldemara Feculaka w Bińczu. — Odczyt ze skanu · XII 2026
+
+279. [„Dziennik Człuchowski”, Na pamiątkę po ropie](https://bibliotekacyfrowa.eu/Content/67417/PDF/74145.pdf#page=3) · PL  
+   13 IX 2002, nr 37, s. 3. Doły na polach w Bińczu po badaniach sprzed piętnastu lat. Zdjęcie Piotra Furtaka. — Odczyt ze skanu · XII 2026
+
+280. [„Dziennik Człuchowski”, Rok 2001 w powiecie człuchowskim](https://bibliotekacyfrowa.eu/Content/67625/74234.pdf#page=8) · PL  
+   28 XII 2001, nr 52, s. 8. Przegląd roku, w nim akapit o strażakach na powodzi w Gdańsku. — Odczyt ze skanu · XII 2026
+
+281. [„Dziennik Człuchowski”, Pospolite ruszenie](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=1) · PL  
+   10 VIII 2001, nr 32, s. 1. Zbiórka darów w powiecie, wypowiedź prezesa OSP w Bińczu. — Odczyt ze skanu · XII 2026
+
+282. [„Dziennik Człuchowski”, Miks turniejowo-dożynkowy](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=6) · PL  
+   19 IX 2003, nr 38, s. 6. Dożynki gminne połączone z turniejem sołectw w Bińczu. — Odczyt ze skanu · XII 2026
+
+283. [„Dziennik Człuchowski”, Gaszenie fordem](https://bibliotekacyfrowa.eu/Content/74595/81514.pdf#page=2) · PL  
+   12 XII 2003, nr 50, s. 2. Nowy samochód OSP w Bińczu. — Odczyt ze skanu · XII 2026
+
+284. [„Dziennik Człuchowski”, Przez zabawę do kadry](https://bibliotekacyfrowa.eu/Content/81633/89245.pdf#page=15) · PL  
+   15 IX 2006, nr 37, s. 15. Powiatowe zawody strażackie w Przechlewie, zdjęcie drużyny z Bińcza. — Odczyt ze skanu · XII 2026
+
+285. [„Dziennik Człuchowski”, Strażacy świętowali – z nieba polewali](https://bibliotekacyfrowa.eu/Content/82262/89386.pdf#page=8) · PL  
+   21 IX 2007, [nr 38], s. 8. Sześćdziesięciolecie OSP Bińcze i dożynki gminne w ulewie. — Odczyt ze skanu · XII 2026
+
+286. [„Dziennik Człuchowski”, Ogień zabrał im prawie wszystko](https://bibliotekacyfrowa.eu/Content/82498/89848.pdf#page=4) · PL  
+   14 III 2008, [nr 11], s. 4. Pożar domu w Bińczu i kłopoty z hydrantami. — Odczyt ze skanu · XII 2026
+
+287. [„Dziennik Człuchowski”, Puchar wykopała Skra](https://bibliotekacyfrowa.eu/Content/82342/89556.pdf#page=15) · PL  
+   20 II 2009, [nr 8], s. 15. Zakończenie powiatowej ligi halowej piłki nożnej, zdjęcie drużyny z Bińcza. — Odczyt ze skanu · XII 2026
+
+288. [„Dziennik Człuchowski”, Zasłużył sobie strażą](https://bibliotekacyfrowa.eu/Content/82275/89399.pdf#page=2) · PL  
+   21 XII 2007, [nr 51], s. 2. Tytuł „Zasłużony dla miasta i gminy Czarne” dla Antoniego Słowikowskiego. — Odczyt ze skanu · XII 2026
+
+289. [„Dziennik Człuchowski”, W małej szkole](https://bibliotekacyfrowa.eu/Content/59854/66512.pdf#page=5) · PL  
+   21 IV 2000, nr 16, s. 5. Szkoła w Bińczu: 39 dzieci, spotkanie ze strażakami, wycieczki i konkursy. — Odczyt ze skanu · XII 2026
+
+290. [„Dziennik Człuchowski”, zdjęcie z małej szkoły w Bińczu](https://bibliotekacyfrowa.eu/Content/67619/74228.pdf#page=2) · PL  
+   16 XI 2001, nr 46, s. 2. Podpis pod zdjęciem Piotra Furtaka o patronacie warsztatów wojskowych nad szkołą. — Odczyt ze skanu · XII 2026
+
+291. [„Dziennik Człuchowski”, Poczta ma być dla ludzi, także na wsi](https://bibliotekacyfrowa.eu/Content/82469/89599.pdf#page=6) · PL  
+   18 XII 2009, [nr 51], s. 6. Protest przeciw likwidacji filii pocztowej w Bińczu. — Odczyt ze skanu · XII 2026
+
+292. [„Dziennik Człuchowski”, Nie chcą zmian na poczcie](https://bibliotekacyfrowa.eu/Content/82618/89613.pdf#page=7) · PL  
+   19 III 2010, [nr 11], s. 7. Komitet obrony poczty i odpowiedź ministerstwa. — Odczyt ze skanu · XII 2026
+
+293. [„Dziennik Człuchowski”, Dalej nie wiadomo co z filią](https://bibliotekacyfrowa.eu/Content/82620/89615.pdf#page=5) · PL  
+   2 IV 2010, [nr 13], s. 5. Spotkanie mieszkańców z przedstawicielami poczty w Czarnem. — Odczyt ze skanu · XII 2026
+
+294. [„Dziennik Człuchowski”, Oflagują, a potem zablokują](https://bibliotekacyfrowa.eu/Content/82629/89624.pdf#page=1) · PL  
+   4 VI 2010, [nr 22], s. 1. Mieszkańcy Bińcza i Wyczech u władz poczty w Warszawie. — Odczyt ze skanu · XII 2026
+
+295. [„Dziennik Człuchowski”, Mimo protestów zamiast filii pocztowych będą pocztowozy](https://bibliotekacyfrowa.eu/Content/82633/89804.pdf#page=4) · PL  
+   2 VII 2010, [nr 26], s. 4. Ostatni dzień filii w Bińczu, zdjęcie z protestu. — Odczyt ze skanu · XII 2026
+
+296. [„Dziennik Człuchowski”, Sołectwo pod lupą. Bińcze](https://bibliotekacyfrowa.eu/Content/82621/89616.pdf#page=9) · PL  
+   9 IV 2010, [nr 14], s. 9. Opis wsi w cyklu o sołectwach: mieszkańcy, fundusz, plany, nowa świetlica. — Odczyt ze skanu · XII 2026
+
+297. [„Głos Słupski”, Dostrzegajmy potrzeby ludzi](https://bibliotekacyfrowa.eu/Content/71270/PDF/77398-0001.pdf#page=3) · PL  
+   9 X 1971, nr 282 (6038), s. 3. Głos Mariana Adamkiewicza z PGR w Bińczu w cyklu „Dyskutują delegaci”. — Odczyt ze skanu · XII 2026
+
+298. [„Głos Pomorza”, Młodzież dba o to, co sama zbuduje](https://bibliotekacyfrowa.eu/Content/3434/Image001.pdf#page=11) · PL  
+   29–30 VI 1985, s. 11. Koła Związku Młodzieży Wiejskiej w gminie Czarne: Sokole, Bińcze i Wyczechy. — Odczyt ze skanu · XII 2026
+
+299. [„Głos Pomorza”, W tej bibliotece, każdy znajdzie coś interesującego](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8) · PL  
+   6 II 1986, s. 8. Biblioteka w Czarnem i jej punkty we wsiach. — Odczyt ze skanu · XII 2026
+
+300. [„Głos Pomorza”, Najważniejsza jakość obsługi](https://bibliotekacyfrowa.eu/Content/3364/Image001.pdf#page=8) · PL  
+   16 IV 1985, nr 88 (10214), s. 8. Gminna Spółdzielnia „Samopomoc Chłopska” w Czarnem: sklepy, magazyny i kluby. — Odczyt ze skanu · XII 2026
+
+301. [„Dziennik Człuchowski”, Mieszkańcy czarno widzą](https://bibliotekacyfrowa.eu/Content/81645/89257.pdf#page=6) · PL  
+   8 XII 2006, [nr 49], s. 6. Sadza z kominów gorzelni w Domisławiu i Bińczu. — Odczyt ze skanu · XII 2026
+
+302. [„Dziennik Człuchowski”, Sekret w kiszonej kapuście](https://bibliotekacyfrowa.eu/Content/74591/81510.pdf#page=2) · PL  
+   14 XI 2003, nr 46, s. 2. Rozmowa z Heleną Dobiszewską z Kujanek przed jej setnymi urodzinami. — Odczyt ze skanu · XII 2026
+
+303. [„Dziennik Człuchowski”, Gmina Czarne realizuje projekt](https://bibliotekacyfrowa.eu/Content/82619/89614.pdf#page=9) · PL  
+   26 III 2010, [nr 12], s. 9. Płatne ogłoszenie gminy o kanalizacji w aglomeracji Wyczechy: zakres, koszt i terminy. — Odczyt ze skanu · XII 2026
+
+304. [„Konitzer Tageblatt”, Zjazd pszczelarzy i beczka w stawie](https://bibliotekacyfrowa.eu/Content/84161/90129.pdf#page=3) · DE  
+   21 VII 1887, nr 167, s. 3. Dwie wiadomości z Bińcza: zebranie powiatowego towarzystwa pszczelarzy i spis rzeczy z beczki. — Odczyt ze skanu · XII 2026
+
+305. [„Konitzer Tageblatt”, Konferencja nauczycieli w Debrznie](https://bibliotekacyfrowa.eu/Content/84198/90168.pdf#page=2) · DE  
+   4 IX 1887, nr 206, s. 2. Sprawozdanie z konferencji 31 sierpnia z udziałem Priebego z Bińcza i Hugona Conwentza. — Odczyt ze skanu · XII 2026
+
+306. [„Konitzer Tageblatt”, Owoce z ogrodu pani von Zitzewitz](https://bibliotekacyfrowa.eu/Content/84195/90165.pdf#page=4) · DE  
+   1 IX 1887, nr 203, s. 4. Ogłoszenie o dzierżawie owoców. — Odczyt ze skanu · XII 2026
+
+307. [„Konitzer Tageblatt”, Nauczyciele o przysłowiach](https://bibliotekacyfrowa.eu/Content/84862/91859.pdf#page=3) · DE  
+   22 I 1889, nr 18, s. 3. Zebranie wędrownego towarzystwa nauczycieli w Bińczu. — Odczyt ze skanu · XII 2026
+
+308. [„Konitzer Tageblatt”, Zły rok dla pszczół](https://bibliotekacyfrowa.eu/Content/85008/91953.pdf#page=3) · DE  
+   10 V 1889, nr 109, s. 3. Korespondencja z Bińcza o stratach w pasiekach. — Odczyt ze skanu · XII 2026
+
+309. [„Konitzer Tageblatt”, Drugi zjazd pszczelarzy](https://bibliotekacyfrowa.eu/Content/85106/92076.pdf#page=3) · DE  
+   22 VIII 1889, nr 195, s. 3. Zebranie powiatowego towarzystwa pszczelarzy 18 sierpnia. — Odczyt ze skanu · XII 2026
+
+310. [„Konitzer Tageblatt”, Zaspy na torach](https://bibliotekacyfrowa.eu/Content/84952/91909.pdf#page=2) · DE  
+   17 III 1889, nr 65, s. 2. Lista linii zamkniętych przez śnieg. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
