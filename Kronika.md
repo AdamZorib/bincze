@@ -20,6 +20,8 @@ Rok 1376, druk z 1921 roku, s. 130. W dziewiątym wierszu tekstu nazwa stoi nie
 
 Słownik wywodzi Bińcze od nazwy osobowej Biniek lub Binek. Zaznacza, że nazwę zanotowano w XIV wieku, a przywrócono po 1945 roku. Między tymi datami źródła znają tylko drugą rodzinę nazw. Hasło wylicza: *Berewalt* 1405, *Berenwalt* 1409, *Barenwald* 1437, *Berwolth* 1511/12, „z Berwoldem” w polskim tekście z 1565 roku, *Berwaldt* i *Berenwaldt* 1570, *Berwoldt* 1682, *Behrenwalde* 1772/73. Kto zajrzy do źródeł wyłącznie pod późnym *Bärenwalde*, ominie te wzmianki. [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
+Dwie najstarsze formy budzą wątpliwość. Obie pochodzą z księgi wydatków zakonu. W 1405 roku wieś *Berewalt* zapłaciła 35 grzywien za jęczmień na rachunek dawnego wójta z miejscowości *Lessken*. W 1409 roku biskup płocki wykupił wieś *Berenwalt* za 800 grzywien, a pieniądze przywiózł komtur domowy z Brodnicy. Wydawca odniósł oba wpisy do Bińcza. Drugi dotyczy jednak najpewniej innej wsi o tej samej nazwie, bliżej Brodnicy. [237](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=515)
+
 Z hasła wynika jeszcze jedno. Polska nazwa wsi opiera się na jednym słowie z opisu cudzej granicy. W dokumentach dotyczących samej wsi słownik nie znalazł jej przed 1945 rokiem ani razu. [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
 W pierwszej połowie XV wieku zakon spisywał swoje dochody i ludzi winnych mu służbę. Lotar Weber zestawił z takich ksiąg majątki komturii człuchowskiej. Tutejsza nazwa stoi wśród dóbr lennych, czyli takich, których posiadacze służyli zakonowi. Wsie płacące czynsz mają osobną listę. Nazwa brzmi tam *Barenwald*. Weber uznał jednak, że chodzi o Niesewanz, bo po polsku niedźwiedź to po niemiecku Bär. Słownik nazw wiąże tę samą formę z 1437 roku z Bińczem i to jest bardziej prawdopodobne. Ważnym źródłem był spis z lat 1437–1438, lecz przy samych nazwach Weber nie podaje daty. [176](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n379/mode/1up) [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
@@ -31,6 +33,8 @@ Był to zły czas. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorz
 W 1830 roku Benwitz wspomniał o przywileju dla Bärenwalde z 1342 roku. W 1884 roku miejscowy nauczyciel Priebe napisał w czasopiśmie towarzystwa historycznego rejencji kwidzyńskiej, że wieś wzięła nazwę od „pewnego Beera” i że dlatego najstarsze księgi kościelne piszą *Beerenwalde*. Dodał rzecz najciekawszą. Zakon krzyżacki miał Beerowi zapewnić posiadanie dokumentem, który „jeszcze przed kilku laty” znajdował się we wsi w prywatnych rękach, a „teraz niestety nie daje się już odnaleźć”. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 Paul Panske, wydając w 1921 roku przywileje komturstwa człuchowskiego, nie mógł tego sprawdzić. Napisał, że przywileju nie widział w żadnym odpisie. Dopowiedział, że chodziłoby o członka znanego pomorskiego rodu Beer, później pisanego Behr, i wskazał podobnie zbudowaną nazwę sąsiedniej Biskupnicy, *Bischofswalde*. Przytoczył też zapis z księgi skarbnika malborskiego: w 1408 roku występuje w niej Tunkel von Bernwalde z okręgu człuchowskiego. Friedrich Lorentz pisał w 1926 roku ostrożnie, że dobra „miały być” nadane w 1342 roku. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [3](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=54)
+
+Zajrzeliśmy do tej księgi. W sierpniu 1408 roku wielki mistrz Ulrich von Jungingen był w Hammersteinie na zjeździe z księciem słupskim. Tunkel dostał wtedy od niego sześć grzywien. Była to spora suma, bo w 1402 roku cztery konie kosztowały zakon 20 grzywien. Za co Tunkel dostał pieniądze, skarbnik nie zapisał. [237](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=515)
 
 Odpowiedź na pytanie z tytułu jest krótka. Według nauczyciela Priebego dokument był w Bińczu jeszcze na kilka lat przed 1884 rokiem. Potem ślad się urywa. Żaden z historyków, którzy o nim pisali, nie znał jego treści. Sam artykuł Priebego też jej nie podaje i nie wymienia roku. Autor dodaje tylko, że zaginął również dokument dla sąsiedniego Hohenwalde. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
@@ -879,6 +883,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **25 VII 1397** — Steffan von Gotzendorff otrzymuje 74 włóki w Hoginwalde. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 **1405** — Najstarszy zapis nazwy Berewalt. [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
+
+**VIII 1408** — Tunkel z Bińcza dostał od wielkiego mistrza sześć grzywien. [237](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=515)
 
 **1437** — Wieś zapisana jako Barenwald. [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
@@ -2130,6 +2136,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 236. [Verhandlungen des Hauses der Abgeordneten, Sammlung sämmtlicher Drucksachen, 1878/79, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11383457?page=874) · DE  
    S. 36 sprawozdania o budowie kolei: linia Wangerin–Konitz. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+237. [Das Marienburger Tresslerbuch der Jahre 1399–1409, wyd. E. Joachim, 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=515) · DE  
+   S. 499: Tunkel von Bernwalde, 1408 rok. S. 191: cztery konie za 20 grzywien, 1402 rok. S. 331 i 517: wpisy z lat 1405 i 1409. Odczyt ze skanu, s. 331 i 517 z tekstu cyfrowego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
