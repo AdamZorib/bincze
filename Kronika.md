@@ -288,6 +288,8 @@ Około 1816 roku „Th. v. Brunn, auf Bärenwalde” zamówił w Halle książk
 
 W 1823 roku w dobrach wybuchł pożar. Spłonęły stodoła i dwa budynki dla zwierząt. Właściciel von Brunn dostał z ubezpieczenia 1700 talarów. [191](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n68/mode/1up)
 
+W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Jest wśród nich „Gutsbesitzer v. Brunn zu Bärenwalde”, właściciel Bińcza. Trzy lata później ten sam człowiek najpewniej otworzył stary grób przy folwarku Bergen. [234](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
+
 Dwór najpewniej chciał ulepszyć łąki. W 1838 roku dobra Bärenwalde koło Hammersteinu były związane ze spółką akcyjną do melioracji łąk, z zarządem w Słupsku. Akcja kosztowała 15 talarów. Wiosną inspektor Hennig miał objechać grunty członków i ustalić na miejscu, gdzie odwadniać, a gdzie nawadniać. Bińcze zapisano jako ostatni przystanek. Nazwiska właściciela ogłoszenie nie podaje. Czy prace przeprowadzono, nie wiemy. [192](https://www.digitale-sammlungen.de/de/view/bsb10795748?page=209)
 
 Pod odezwą z powiatu człuchowskiego z 26 marca 1848 roku jest podpis właściciela dóbr von Zitzewitza, najpewniej tego z Bińcza. Tydzień po walkach w Berlinie sygnatariusze żądali, żeby nowe prawo wyborcze powstało na wspólnych obradach króla i sejmu. Protestowali przeciw wydaniu go od razu, bez sejmu. [228](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=17)
@@ -2113,6 +2115,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 233. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
    S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+234. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
+   S. XXVIII, lista zamawiających: „Gutsbesitzer v. Brunn zu Bärenwalde”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
