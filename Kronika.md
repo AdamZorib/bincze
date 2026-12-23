@@ -707,6 +707,10 @@ W styczniu 1947 roku na liście przedsiębiorstw przechodzących na własność 
 
 Wiosną 1948 roku Bińcze było najpewniej siedzibą zespołu państwowych majątków. Należała do niego Biskupnica, gdzie zamierzano wyremontować gorzelnię. Gazeta wydrukowała nazwę wsi jako „Binicz”. Powiat i sąsiedztwo Biskupnicy wskazują na Bińcze. [220](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-087718_253791/page/n4/mode/1up)
 
+Znamy nazwisko administratora tego zespołu: Przewoźny. Historyk Zenon Romanow wymienia go wśród ludzi z dawnych rodzin ziemiańskich, którzy po wojnie zarządzali państwowymi majątkami. Imienia nie podaje. [245](https://www.zapiskihistoryczne.pl/files/issues/67d88793d74741273b3da584557a51b4_ZH_2017_3_05_Romanow_N-bd.pdf#page=6)
+
+Stacja w Bińczu służyła też do wywozu cegły. Jan Grugiel z Rzeczenicy wspominał, że rozbierano tam domy zniszczone w czasie wojny. Cegłę zwożono na stacje w Przechlewie i Bińczu, a stamtąd jechała do Gdyni i Warszawy. Było to najpewniej w 1951 roku. [246](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=138)
+
 Powiat człuchowski zmieniał w tych latach województwa. Od lipca 1945 roku należał do pomorskiego ze stolicą w Bydgoszczy, od maja 1946 roku do szczecińskiego, od czerwca 1950 roku do koszalińskiego. W marcu 1949 roku rada powiatowa prosiła o powrót do Bydgoszczy. Wniosku nie uwzględniono. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
 
 W czerwcu 1950 roku szczeciński dziennik ogłosił zmianę nazw dwóch pobliskich majątków. Nowa Góra, dawniej Neubergen, została Przygórzem, a Dziesięcinów, dawniej Zehnruthen, Wygonkami. Obie nowe nazwy były już w wykazie z 1947 roku. [112](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [172](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
@@ -1081,6 +1085,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **V 1947** — Na stacji kończą bieg transporty akcji „Wisła”. [203](https://archive.org/details/akcjawisadokumen0000misi) [204](https://journals.ur.edu.pl/jhss/article/download/143/130/258)
 
 **5 VIII 1948** — Gromada Bincze w gminie Cierznie, z majątkami Nowa Góra i Dziesięcinów. [113](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf)
+
+**1951** — Ze stacji w Bińczu wysyłano cegłę z rozbiórek do Gdyni i Warszawy. [246](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=138)
 
 **1954** — Dziewięć numerów w centrali telefonicznej Bińcze. [207](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n28/mode/1up)
 
@@ -2200,6 +2206,12 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 244. [„Ruch telefoniczny z Niemcami”, „Nowy Dziennik” (Kraków) z 27 II 1928 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS001737_1928_058/page/n12/mode/1up) · PL  
    S. 13. Lista miejscowości, z którymi Kraków dostaje połączenie od 1 marca, między innymi Bärenwalde, Domslaff i Loosen. — Odczyt ze skanu · XII 2026
+
+245. [Zenon Romanow, Proces Zarządu Okręgu Państwowych Nieruchomości Ziemskich w Koszalinie w 1948 roku, „Zapiski Historyczne” 82, 2017, z. 3](https://www.zapiskihistoryczne.pl/files/issues/67d88793d74741273b3da584557a51b4_ZH_2017_3_05_Romanow_N-bd.pdf#page=6) · PL  
+   S. 90. Wśród administratorów zespołów z dawnych rodzin ziemiańskich „Przewoźny (Bińcze, powiat człuchowski)”. — Odczyt ze skanu · XII 2026
+
+246. [Marian Fryda, Wspomnienia z lat 1945–1975 mieszkańca Rzeczenicy Jana Grugiela, „Zeszyty Chojnickie” 40, 2024](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=138) · PL  
+   S. 137. Cegła z rozbiórek w gminie Rzeczenica. Rok 1951 dodał wydawca wspomnień. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
