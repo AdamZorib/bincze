@@ -779,6 +779,8 @@ W maju 1981 roku pałacu w Bińczu już się nie liczyło. Tygodnik „Zbliżeni
 
 Park wpisano do rejestru zabytków 23 kwietnia 1996 roku pod numerem 1594. Program opisuje go jako założenie w angielskim stylu krajobrazowym z połowy XIX wieku. Pałac stał na skraju południowej części parku. Oś widokowa prowadziła do sztucznego stawu. W opisie są jeszcze dwie piwniczki, kamienna kapliczka i mur z bramą wjazdową ozdobioną niedźwiedziami. W gminnej ewidencji figurują zabudowania folwarku: magazyn zbożowy, oficyna, obora, gorzelnia, mleczarnia i kuźnia. [15](https://bip.czarne.pl/dokumenty/2671) [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze)
 
+Drzewa Bińcza chroniono już przed wojną. 25 kwietnia 1939 roku landrat w Człuchowie ogłosił listę pomników przyrody w powiecie. Z Bińcza są na niej trzy pozycje. Pierwsza to plac kościelny ze starymi drzewami i kamiennym murem. Druga to gminna lipa pięćdziesiąt metrów na zachód od szosy, naprzeciw pałacu. Trzecia lipa rosła w południowo-zachodnim rogu dawnego parku dworskiego. Park nazwano tu ogrodem katolickiej szkoły dla księży. Jako właściciela wpisano dom misyjny Cor Jesu. Czy któreś z tych drzew jeszcze stoi, nie wiemy. [254](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=167)
+
 Po wojnie folwark był państwowy. Druki z lat 1952–1961 piszą o PGR Bińcze [205](https://archive.org/details/bc.wbp.lodz.pl.GlosRobotniczy1952nr089_z_111111/page/n1/mode/1up) [118](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153), późniejsze o gospodarstwie w Wyczechach. Plan odnowy miejscowości z 2009 roku wylicza, co z niego zostało: budynek mieszkalny, mleczarnię, gorzelnię, magazyny zbożowe, chlewnię i stodołę. Ten sam plan podaje, że w parku postanowiono zbudować nową świetlicę. Dziś stoi tam Międzypokoleniowe Wiejskie Centrum Aktywności, a obok dwa boiska. [122](https://bip.czarne.pl/dokumenty/1609) [15](https://bip.czarne.pl/dokumenty/2671)
 
 Centrum aktywności kosztowało 1 050 338,61 zł. Pół miliona złotych pochodziło z unijnego programu dla wsi na lata 2007–2013. [189](https://bip.czarne.pl/dokumenty/2813)
@@ -1087,6 +1089,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1 I 1931** — Obszar dworski Bińcze staje się gminą wiejską. [53](http://www.territorial.de/pommern/schlocha/loosen.htm)
 
 **1938** — W dawnym dworze powstaje dom Misjonarzy Świętej Rodziny. [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
+
+**25 IV 1939** — Plac kościelny i dwie lipy z Bińcza trafiają na listę pomników przyrody. [254](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=167)
 
 **1942** — Książka telefoniczna notuje dom misyjny, mleczarnię i gospodę. [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
 
@@ -2255,6 +2259,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 253. [Ch. A. Chudałow, U kromki kontinienta — Moskwa 1974, rozdział 4 „Na zapad”](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) · RU  
    S. 212–214 i 218–222. Wspomnienia dowódcy 10. Gwardyjskiej Dywizji Strzeleckiej, w języku rosyjskim. Wieś występuje jako „Баренвальде”. — Sprawdzono w tekście wydania elektronicznego · XII 2026
+
+254. [Amtsblatt der Regierung zu Schneidemühl, 1939, nr 22](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=167) · DE  
+   3 VI 1939, s. 112–117, poz. 221: rozporządzenie landrata w Człuchowie z 25 IV 1939 o pomnikach przyrody. Bärenwalde to numery 4–6 na liście. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
