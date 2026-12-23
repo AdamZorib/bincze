@@ -358,6 +358,12 @@ Niecały miesiąc przed otwarciem linii, 20 grudnia 1877 roku, sąd z Czarnego m
 
 Wiosną 1888 roku ten sam odcinek przerwała powódź, a ruch przywrócono pod koniec czerwca. Jesienią 1890 roku trwały roboty ziemne pod drugi tor. 9 października koło Bińcza lora z ładunkiem złamała nogę robotnikowi, którego odwieziono aż do Szczecinka, bo w Czarnem nie było szpitala. W lipcu 1891 roku dwie kompanie 1. Pułku Kolejowego doszły z układaniem szyn do Bińcza. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690221) [78](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392231) [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_157_245725)
 
+Co to znaczyło dla podróżnych, opisał jeden z nich w gdańskiej gazecie. 27 maja jechał ze Szczecinka do Gdańska. Kupując bilet, nie dowiedział się, że linia jest przerwana. Dopiero w drodze powiedział mu o tym konduktor. Z Hammersteinu do Bińcza przewieziono go omnibusem, czyli dużym wozem konnym. Do Chojnic dotarł o dziewiątej wieczorem i musiał tam nocować. Kolej oddała mu 50 fenigów. [250](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690229/page/n2/mode/2up)
+
+6 maja 1890 roku woda znów uszkodziła nasyp między Bińczem a Czarnem. Po trzygodzinnej ulewie z gradem wieczorny pociąg spóźnił się o godzinę. [251](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392032/page/n1/mode/2up)
+
+25 czerwca 1913 roku na stację przyszli uczniowie z Debrzna. Wyruszyli o trzeciej nad ranem. Na dworcu zagotowali coś do picia na nowej kuchence na drewno, a potem pojechali do Hammersteinu oglądać strzelanie artylerii. [252](https://archive.org/details/kpbc.umk.pl.1786_Konigliches_Progymnasium_zu_1914_001_237042/page/n5/mode/2up)
+
 W wyborach 1893 roku mieszkańcy Neubergen, dzisiejszego Przygórza, głosowali w Heinrichswalde, czyli w Uniechowie, a nie razem z Bińczem. Złożono na to skargę. Komisja parlamentu uznała, że jeśli kolonia należy do dóbr Bińcze, podział był niezgodny z prawem. Kazała to sprawdzić. Neubergen miało wtedy cztery domy i 76 mieszkańców. [218](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=777)
 
 Za koleją przyszła poczta. 15 grudnia 1885 roku dotychczasowy punkt pomocniczy zastąpiła agencja pocztowa „Bärenwalde (Westpreußen)”, położona dwa kilometry na południe od stacji, czyli we wsi. W styczniu 1886 roku otwarto przy niej placówkę telegraficzną. [72](https://archive.org/details/pbc.gda.pl.Nr_51_75649) [73](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_020_138963)
@@ -1026,7 +1032,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **VII–VIII 1888** — Botanik Taubert widzi pniaki po wyciętych lasach bukowych na północ od wsi. [247](https://archive.org/details/schriftender718881889natu/page/n504/mode/2up)
 
+**27 V 1888** — Linia przerwana po powodzi. Podróżnych wozi omnibus. [250](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690229/page/n2/mode/2up)
+
 **V 1889** — W jeziorze koło Skowarnek znaleziono ciało Bösego, robotnika z lasu koło Bińcza. [166](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72208823/page/n1/mode/1up)
+
+**6 V 1890** — Ulewa uszkadza nasyp kolejowy między Bińczem a Czarnem. [251](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392032/page/n1/mode/2up)
 
 **23 V 1891** — Umiera Hans Wilckens, właściciel dóbr. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_120_155452)
 
@@ -2229,6 +2239,15 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 249. [Richard Rose, Die Kirchenbücher der evangelischen Kirchen Ost- und West-Preussens, 1909](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34902_300.3251808/page/n15/mode/2up) · DE  
    Spis według urzędowych doniesień parafii. Bärenwalde przy parafii Elsenau: chrzty, śluby i zgony od 1731 roku. — Odczyt ze skanu · XII 2026
+
+250. [„Danziger Zeitung” nr 17154, 5 VII 1888](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690229/page/n2/mode/2up) · DE  
+   List podróżnego A. Kr. o przerwie na linii: „die zwei Meilen von Hammerstein nach Bärenwalde per Omnibus”. — Odczyt ze skanu · XII 2026
+
+251. [„Thorner Zeitung” nr 109, 11 V 1890](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392032/page/n1/mode/2up) · DE  
+   Korespondencja z Hammersteinu z 8 V o nawałnicy sprzed dwóch dni i uszkodzonym nasypie. — Odczyt ze skanu · XII 2026
+
+252. [Sprawozdanie progimnazjum w Debrznie za rok szkolny 1913](https://archive.org/details/kpbc.umk.pl.1786_Konigliches_Progymnasium_zu_1914_001_237042/page/n5/mode/2up) · DE  
+   Wycieczka szkolna z 25 VI: marsz do Bärenwalde, pociąg do Hammersteinu, pokaz strzelania artylerii. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
