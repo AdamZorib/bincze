@@ -755,6 +755,8 @@ Budynek przekazano szkole. Jeden z donosów notuje rozgoryczenie mieszkańca: gm
 
 Według katalogu dawnych rezydencji budynek użytkowany przez szkołę spłonął w 1973 roku. Pozostałości rozebrano w 1981 roku. Gminny program opieki nad zabytkami z 2015 roku notuje, że z dworu zostały fundamenty, a w dobrym stanie przetrwały park oraz gorzelnia i magazyn zbożowy. Dat pożaru i rozbiórki program nie podaje. Znamy je tylko z katalogu, który nie wskazuje własnego źródła. [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze) [15](https://bip.czarne.pl/dokumenty/2671)
 
+W maju 1981 roku pałacu w Bińczu już się nie liczyło. Tygodnik „Zbliżenia” bronił wtedy niszczejącego pałacu w Płaszczycy koło Przechlewa. Dziennikarz żądał szybkiego ratunku dla niego i dla pałacu w Szczytnie, „bo inaczej zniknie, jak pałacyk w Bińczu”. O pożarze nie napisał. [243](http://bibliotekacyfrowa.eu/Content/2174/Image001.pdf#page=9)
+
 Park wpisano do rejestru zabytków 23 kwietnia 1996 roku pod numerem 1594. Program opisuje go jako założenie w angielskim stylu krajobrazowym z połowy XIX wieku. Pałac stał na skraju południowej części parku. Oś widokowa prowadziła do sztucznego stawu. W opisie są jeszcze dwie piwniczki, kamienna kapliczka i mur z bramą wjazdową ozdobioną niedźwiedziami. W gminnej ewidencji figurują zabudowania folwarku: magazyn zbożowy, oficyna, obora, gorzelnia, mleczarnia i kuźnia. [15](https://bip.czarne.pl/dokumenty/2671) [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze)
 
 Po wojnie folwark był państwowy. Druki z lat 1952–1961 piszą o PGR Bińcze [205](https://archive.org/details/bc.wbp.lodz.pl.GlosRobotniczy1952nr089_z_111111/page/n1/mode/1up) [118](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153), późniejsze o gospodarstwie w Wyczechach. Plan odnowy miejscowości z 2009 roku wylicza, co z niego zostało: budynek mieszkalny, mleczarnię, gorzelnię, magazyny zbożowe, chlewnię i stodołę. Ten sam plan podaje, że w parku postanowiono zbudować nową świetlicę. Dziś stoi tam Międzypokoleniowe Wiejskie Centrum Aktywności, a obok dwa boiska. [122](https://bip.czarne.pl/dokumenty/1609) [15](https://bip.czarne.pl/dokumenty/2671)
@@ -1097,6 +1099,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1973 i 1981** — Pożar, a następnie rozbiórka pałacu, według katalogu rezydencji. [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze)
 
 **25 I 1974** — Erygowanie parafii Świętej Rodziny. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze)
+
+**V 1981** — Tygodnik „Zbliżenia” pisze, że pałacyk w Bińczu zniknął. [243](http://bibliotekacyfrowa.eu/Content/2174/Image001.pdf#page=9)
 
 **IV 1983** — Wyprzedaż części w warsztacie PGR. Telefon Bińcze 96. [130](https://bibliotekacyfrowa.eu/Content/3801/Image001.pdf#page=7)
 
@@ -2186,6 +2190,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 242. [Jerzy Szych, „Sołtys”, „Zbliżenia” nr 12 (267) z 21 III 1985 r.](http://bibliotekacyfrowa.eu/Content/1902/Image001.pdf#page=9) · PL  
    S. 9, pod nagłówkiem „…Bo przykład musi iść z góry”. Wspomnienia sołtysa Bińcza Czesława Badzińskiego. — Odczyt ze skanu · XII 2026
+
+243. [Tadeusz Martychewicz, „Skandal nad Brdą”, „Zbliżenia” nr 22 z maja 1981 r.](http://bibliotekacyfrowa.eu/Content/2174/Image001.pdf#page=9) · PL  
+   S. 9: artykuł o niszczejącym pałacu w Płaszczycy. Pałacyk w Bińczu jako przykład budynku, który zniknął. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
