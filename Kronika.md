@@ -74,6 +74,8 @@ W spisie są trzy karczmy. Przed wsią pracował młyn „na rzeczce płynącej 
 
 Gminna strona wylicza dla drugiej połowy XVI wieku szlacheckich posiadaczy: trzech Winterów z 20 łanami i dwoma folwarkami, Doręgowską z 2 łanami i M. Mrowskiego z 7 łanami i folwarkiem. Źródła nie podaje. To rejestr poborowy, czyli spis podatkowy, z 1570 roku, wydany drukiem w 1911 roku. Imiona i liczby się w nim zgadzają. [4](https://czarne.pl/solectwo-bincze.html) [162](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=240)
 
+Jest jeszcze starszy ślad podatkowy. Około 1510 roku arcybiskup gnieźnieński kazał spisać swoje dziesięciny. Na Pomorzu płacono je pieniędzmi, po sześć groszy od łanu, czyli od kilkunastu hektarów. Bińcze, zapisane jako Berwolth, płaciło tylko od pięciu łanów, razem 30 groszy. Gwieździn płacił wtedy od 21, a Krępsk od 24. [312](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) Dlaczego z Bińcza szło tak mało, spis nie mówi.
+
 Bińcze ma tam dwa osobne wpisy. Pierwszy, „Berwaldt”, liczy 50 łanów. Paweł Winter miał folwark, 6 osiadłych łanów, dwóch zagrodników i młyn o jednym kole. Baltazar Winter miał 8 łanów, z tego 2 przy folwarku. Marcin Winter płacił od 8 łanów i jednego zagrodnika, a pani „Darringsche” od 2. Razem wyszło 15 florenów i 26 groszy. Drugi wpis, „Berenwaldt”, wymienia Michała „Mrawskiego”. Miał 7 łanów, z tego 5 przy folwarku, i zapłacił floren i 10 groszy. Obie sumy przeliczyliśmy i się zgadzają. Floren miał 30 groszy. [162](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=240)
 
 ![Bińcze w rejestrze z 1570 roku](assets/pobor1570.webp)
@@ -1058,6 +1060,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **XV wiek** — Barenwald wśród dóbr lennych komturii człuchowskiej. [176](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n379/mode/1up)
 
+**1510–1511** — Bińcze płaci arcybiskupowi dziesięcinę od pięciu łanów. [312](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109)
+
 **1511–1512** — Wieś zapisana jako Berwolth. [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
 **1515** — Najstarsza data na herbach w oknach kościoła, przy nazwisku Silvestra Wedelstädta. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388)
@@ -1171,6 +1175,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **26 III 1893** — Wdowa po Wilckensie wychodzi za barona Paula von der Goltza. [104](https://archive.org/details/gothaischesgenea481unse)
 
 **I 1894** — Baron von der Goltz naczelnikiem obwodu Łoża. [82](https://archive.org/details/pbc.gda.pl.Nr_03_75094)
+
+**2 XII 1895** — Spis: 330 osób w 28 domach, z tego 95 na folwarkach Neubergen i Zehnruthen. [311](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176)
 
 **19 II 1896** — Sikawka z Bińcza jedzie do pożaru stodoły w Biskupnicy. [167](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up)
 
@@ -1347,6 +1353,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1871 | 377 | Obszar dworski, 32 domy. Transkrypcja spisu. [30](https://agoff.de/?p=94682) |
 | 1885 | 371 | Obszar dworski, 27 domów, 350 ewangelików i 21 katolików. [30](https://agoff.de/?p=94682) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) |
 | 1890 | 347 | Obszar dworski, 316 ewangelików i 31 katolików. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [258](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
+| 1895 | 330 | Obszar dworski, 28 domów. 310 ewangelików i 20 katolików. [311](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) |
 | 1905 | 305 | Obszar dworski, 26 domów, 52 gospodarstwa domowe. Bez stacji, leśniczówki i dwóch folwarków: 193 osoby, rachunek własny. [108](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866) [30](https://agoff.de/?p=94682) |
 | 1910 | 401 | Obszar dworski, 35 domów, 335 ewangelików i 65 katolików. [109](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | ok. 1912 | 401 | Leksykon Meyersa. Powtarza ogół ze spisu z 1910 roku, a liczby dla Neubergen i Zehnruthen ze spisu z 1905 roku. [28](https://www.meyersgaz.org/place/10108074) [109](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [108](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866) |
@@ -1363,6 +1370,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 2025 | 409 | Stan na 31 grudnia według raportu o stanie gminy. [45](https://bip.czarne.pl/dokumenty/8768) |
 
 Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 roku obszar dworski obejmował także majątek przy dawnej hucie. Suma z 1868 roku, 376 osób w 32 domach, prawie dokładnie zgadza się ze spisem z 1871 roku. 29 grudnia 1883 roku majątek przy hucie przyłączono do obszaru Raciniewo. Liczba z 1885 roku jest mimo to wysoka, czego nie umiemy wyjaśnić. Rademacher podaje dla 1885 roku 170 osób. Liczba ta nie zgadza się z transkrypcją spisu i być może dotyczy samej wsi przy dworze. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) [30](https://agoff.de/?p=94682) [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248) [31](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+
+Spis z 2 grudnia 1895 roku pokazuje, gdzie ci ludzie mieszkali. Było ich 330 w 28 domach. Na folwarku Neubergen żyło 50 osób, na folwarku Zehnruthen 45, przy dworcu pięć, a w leśniczówce cztery. [311](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) Dziesięć lat później w Neubergen mieszkało już 77 osób, a w Zehnruthen tylko 24. [108](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866)
 
 ### Pod jaką nazwą szukać?
 
@@ -2586,6 +2595,12 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 310. [„Konitzer Tageblatt”, Zaspy na torach](https://bibliotekacyfrowa.eu/Content/84952/91909.pdf#page=2) · DE  
    17 III 1889, nr 65, s. 2. Lista linii zamkniętych przez śnieg. — Odczyt ze skanu · XII 2026
+
+311. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) · DE  
+   Berlin 1898, powiat Schlochau. Obszar dworski Bärenwalde, s. 160–161, nr 86 i przypis z nazwami osad. — Odczyt ze skanu · XII 2026
+
+312. [Jan Korytkowski, Arcybiskupi gnieźnieńscy, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) · PL  
+   Poznań 1888, s. 94–95. Dziesięciny arcybiskupa z lat 1510–1511. Berwolth, 5 łanów. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
