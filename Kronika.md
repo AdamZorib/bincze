@@ -635,6 +635,8 @@ Po wojnie miejscowość znalazła się w granicach Polski. Dla niemieckich miesz
 
 ### Maj 1947 roku na stacji
 
+Dla samej wsi nie znamy liczb, ale znamy je dla powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [232](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [233](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
+
 Wiosną 1947 roku wojsko wysiedlało ludność ukraińską i łemkowską z południowo-wschodniej Polski. Była to akcja „Wisła”. Do powiatu człuchowskiego skierowano w maju dziewiętnaście transportów, a w nich 5904 osoby. Siedemnaście przyjechało do 18 maja. Stacją rozdzielczą był Szczecinek. [202](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf)
 
 Część pociągów kończyła bieg w Bińczu. W dostępnym nam urywku wykazu transportów stacja „Bincze” stoi przy co najmniej sześciu składach. Wyruszyły między 10 a 13 maja, między innymi z Zagórza, Olszanicy i Załuża. Urywek znamy tylko z tekstu rozpoznanego maszynowo. [203](https://archive.org/details/akcjawisadokumen0000misi)
@@ -2105,6 +2107,12 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 231. [Program gimnazjum w Neustettin (Szczecinek), 1869](https://www.digitale-sammlungen.de/de/view/bsb10215132?page=20) · DE  
    S. 16: matura Conrada von Zitzewitz z Bärenwalde. Odczyt z tekstu cyfrowego. — Odczyt ze skanu · XII 2026
+
+232. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 4, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) · DE  
+   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+233. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
+   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
