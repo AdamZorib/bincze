@@ -2125,40 +2125,40 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
    S. 128, poz. 460: „Bärenwalde”, właściciel „F. v. Somnitz”, 25 włók, 185 mieszkańców. S. 15 i 25–26: kościół, szkoła i właściciel. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
 
 230. [Program progimnazjum w Pr. Friedland (Debrzno), 1885/86](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=26) · DE  
-   S. 22 i 26: zeznania zapisane w Chojnicach 16 XII 1740 r., punkt 16. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 22 i 26: zeznania zapisane w Chojnicach 16 XII 1740 r., punkt 16. — Odczyt ze skanu · XII 2026
 
 231. [Program gimnazjum w Neustettin (Szczecinek), 1869](https://www.digitale-sammlungen.de/de/view/bsb10215132?page=20) · DE  
    S. 16: matura Conrada von Zitzewitz z Bärenwalde. Odczyt z tekstu cyfrowego. — Odczyt ze skanu · XII 2026
 
 232. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 4, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) · DE  
-   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. — Odczyt ze skanu · XII 2026
 
 233. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
-   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. — Odczyt ze skanu · XII 2026
 
 234. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
-   S. XXVIII, lista zamawiających: „Gutsbesitzer v. Brunn zu Bärenwalde”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. XXVIII, lista zamawiających: „Gutsbesitzer v. Brunn zu Bärenwalde”. — Odczyt ze skanu · XII 2026
 
 235. [R. v. Flanß, Die seit 1717 in Westpreußen stehenden Regimenter der polnischen Kron-Armee, „Zeitschrift des Historischen Vereins für den Regierungsbezirk Marienwerder” 32 (1894)](https://www.digitale-sammlungen.de/de/view/bsb11575769?page=114) · DE  
-   S. 108, nr 69: Ernst von Weiher, starosta hamersztyński, zmarły 7 I 1694 r., jego żona Sophie Ursula i syn Nikolaus Albert. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 108, nr 69: Ernst von Weiher, starosta hamersztyński, zmarły 7 I 1694 r., jego żona Sophie Ursula i syn Nikolaus Albert. — Odczyt ze skanu · XII 2026
 
 236. [Verhandlungen des Hauses der Abgeordneten, Sammlung sämmtlicher Drucksachen, 1878/79, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11383457?page=874) · DE  
-   S. 36 sprawozdania o budowie kolei: linia Wangerin–Konitz. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 36 sprawozdania o budowie kolei: linia Wangerin–Konitz. — Odczyt ze skanu · XII 2026
 
 237. [Das Marienburger Tresslerbuch der Jahre 1399–1409, wyd. E. Joachim, 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=515) · DE  
    S. 499: Tunkel von Bernwalde, 1408 rok. S. 191: cztery konie za 20 grzywien, 1402 rok. S. 331 i 517: wpisy z lat 1405 i 1409. Odczyt ze skanu, s. 331 i 517 z tekstu cyfrowego. — Odczyt ze skanu · XII 2026
 
 238. [„Germania” nr 235 z 10 października 1884 roku, pierwszy arkusz](https://www.digitale-sammlungen.de/de/view/bsb11459115?page=72) · DE  
-   Ogłoszenie: pani von Zitzewitz z domu von Brunn sprzedaje Bärenwalde i Ruthenberg. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   Ogłoszenie: pani von Zitzewitz z domu von Brunn sprzedaje Bärenwalde i Ruthenberg. — Odczyt ze skanu · XII 2026
 
 239. [„Der Bote des Evangelischen Vereins der Gustav-Adolf-Stiftung”, 1852](https://www.digitale-sammlungen.de/de/view/bsb10483878?page=73) · DE  
-   S. 73, prośba o pomoc dla gminy w Człuchowie i Bińczu. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 73, prośba o pomoc dla gminy w Człuchowie i Bińczu. — Odczyt ze skanu · XII 2026
 
 240. [„Pädagogischer Jahresbericht” 38, 1885 (1886)](https://www.digitale-sammlungen.de/de/view/bsb11870314?page=571) · DE  
-   S. 555: wykład nauczyciela Priebego w Iławie. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 555: wykład nauczyciela Priebego w Iławie. — Odczyt ze skanu · XII 2026
 
 241. [„Witzgall’s Bienen-, Garten- und Hauskalender” na 1892 rok](https://www.digitale-sammlungen.de/de/view/bsb11560167?page=141) · DE  
-   S. 137, powiat Schlochau: prezesi kół pszczelarskich. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 137, powiat Schlochau: prezesi kół pszczelarskich. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
