@@ -137,6 +137,8 @@ Artykuł nauczyciela Priebego, s. 56. Tekst łaciński zaczyna się w połowie s
 
 Priebe uważał Georga Ernsta za syna i następcę starosty Ernsta Magnusa von Weihera, „sławnego z walk z Turkami i Tatarami”, który zmarł w 1693 roku. Według ksiąg kościelnych byli to pierwsi Wejherowie w Bińczu. Sam napis nie nazywa jednak Georga Ernsta starostą, a w królewskim rejestrze starostą jest od 1702 roku Franciszek. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) W kościele wisiała kiedyś także chorągiew „Ernsta de Weiher”, starosty hamersztyńskiego i dowódcy królewskiej straży. Zniszczono ją przy jakimś remoncie na długo przed 1884 rokiem, ale zachował się odpis napisu. Priebe łączył ją z Georgiem Ernstem. Równie dobrze mogła należeć do Ernsta Magnusa albo do Ernsta, starosty z 1739 roku. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) [196](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2025/pages/PL_1_4_3-25_0086.htm)
 
+Dziesięć lat po Priebem o tym samym staroście napisał R. von Flanß. Według niego Ernst von Weiher zmarł 7 stycznia 1694 roku, a jego żoną była Sophie Ursula von Weiher z Timmenhagen. To najpewniej Zofia, po której śmierci starostwo dostał w 1702 roku jej syn Franciszek. Ich czwarty syn, Nikolaus Albert, został w 1739 roku pułkownikiem w polskiej armii. [235](https://www.digitale-sammlungen.de/de/view/bsb11575769?page=114)
+
 Inne źródła mówią w tym miejscu o Franciszku Wejherze. Gmina pisze, że na początku XVIII wieku wieś należała do starosty hamersztyńskiego, czyli czarneńskiego, Franciszka Teodora Wejhera, pochowanego w kościele w Bińczu 31 maja 1735 roku. Że był starostą, potwierdza rejestr królewskiej kancelarii. 27 listopada 1714 roku prawo do starostwa dostała wspólnie z nim żona, Albertyna z Jackowskich. Starostwo to dobra królewskie oddane w zarząd. Takie prawo pozwalało żonie trzymać je razem z mężem. O Bińczu ani o pochówku ten wpis nie mówi. [193](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) Kronika Biernatki podaje, że w 1717 roku Bińcze należało do starosty Franciszka Wejhera. [50](https://adamzorib.github.io/biernatka/) Karta cmentarza przykościelnego z 1992 roku przypisuje właśnie jemu epitafium „znane z przedwojennej fotografii”. Napis przepisany w 1884 roku rozstrzyga, że tablica z portretem należała do Georga Ernsta. O epitafium Franciszka Priebe nie wspomina. Pisze tylko, że następni starostowie leżą w rodzinnym grobie pod ołtarzem. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) Karta dodaje, że przy przebudowie świątyni epitafia wywieziono. Dokąd, nie podaje. Według atlasu epitafium Franciszka oglądano jeszcze po wojnie. [4](https://czarne.pl/solectwo-bincze.html) [51](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze-cmentarz.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
 ### Siostry dzielą majątek
@@ -895,6 +897,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1653** — Wizytacja wymienia kościół w Bińczu tylko na liście świątyń protestanckich. [175](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
 **1682** — Bärenwalde wśród wsi szlacheckich w rejestrze podatkowym. [175](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+
+**7 I 1694** — Umiera starosta Ernst von Weiher, według Priebego pierwszy Wejher w Bińczu. [235](https://www.digitale-sammlungen.de/de/view/bsb11575769?page=114)
 
 **31 VIII 1716** — W Gdańsku umiera pułkownik Georg Ernst von Weiher. W kościele wieszają jego epitafium. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388)
 
@@ -2118,6 +2122,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 234. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
    S. XXVIII, lista zamawiających: „Gutsbesitzer v. Brunn zu Bärenwalde”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+235. [R. v. Flanß, Die seit 1717 in Westpreußen stehenden Regimenter der polnischen Kron-Armee, „Zeitschrift des Historischen Vereins für den Regierungsbezirk Marienwerder” 32 (1894)](https://www.digitale-sammlungen.de/de/view/bsb11575769?page=114) · DE  
+   S. 108, nr 69: Ernst von Weiher, starosta hamersztyński, zmarły 7 I 1694 r., jego żona Sophie Ursula i syn Nikolaus Albert. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
