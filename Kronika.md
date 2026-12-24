@@ -328,6 +328,8 @@ Konrad zdał maturę w gimnazjum w Szczecinku. Wymienia go szkolny program z 186
 
 Almanach mówi też, co stało się z Franzem, najstarszym synem. Ożenił się w 1862 roku w Elblągu z Karoline Baum. W Bińczu urodzili się ich synowie: Ernst w 1864 i Franz Georg w 1866 roku. Karoline zmarła w Bińczu 31 stycznia 1876 roku. We wrześniu 1880 roku Franz ożenił się ponownie, już w Chojnicach, i tam zmarł w 1897 roku. Z głównym majątkiem rozstał się więc najpewniej między tymi dwiema datami. Dokumentu sprzedaży nie znamy. Młodszy syn, wnuk pana na Bińczu, został sekretarzem pocztowym w Prudniku na Śląsku. [57](https://archive.org/details/gothaischesgenea1919goth) [59](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) [69](https://archive.org/details/jbc.bj.uj.edu.pl.0353_NDIGCZAS042923_103076022) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
 
+Jesienią 1874 roku Franz na pewno jeszcze tu gospodarował. Spis urzędników stanu cywilnego, ogłoszony 1 października, nazywa go właścicielem dóbr i przełożonym obszaru dworskiego w Bińczu. Miał zastępować Riecka z Wyczech, który prowadził księgi urodzeń, ślubów i zgonów dla okręgu Łoża. [315](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
+
 29 grudnia 1883 roku wydział powiatowy przesunął granicę. Majątek Pauline von Zitzewitz, 862,86 hektara, oraz grunt jej córki Marie, 92,89 hektara, odłączono od obszaru dworskiego Bärenwalde i przyłączono do obszaru Raciniewo. Obszar dworski był osobną jednostką obok gminy wiejskiej i w spisach miał własny wiersz. Od tego dnia dawna huta i dobra przy wsi należały do dwóch różnych jednostek. Tu zaczyna się osobna historia Biernatki. Dlatego liczb ze spisów sprzed 1884 roku i późniejszych nie wolno zestawiać wprost. [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248) [50](https://adamzorib.github.io/biernatka/)
 
 ![Granica przesunięta 29 grudnia 1883 roku](assets/obwod84.webp)
@@ -1143,6 +1145,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **26 III 1862** — Albertine von Zitzewitz wychodzi w Bärenwalde za Albrechta von der Goltza. [182](https://archive.org/details/bub_gb_k29TAAAAcAAJ/page/n363/mode/1up)
 
 **1868** — Podręcznik Jacobsona: 376 osób w dobrach razem z hutą i dwoma folwarkami. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
+
+**1 X 1874** — Franz von Zitzewitz z Bińcza zostaje zastępcą urzędnika stanu cywilnego okręgu Łoża. [315](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
 **16 I 1878** — Otwarcie odcinka kolei Człuchów – Czarne ze stacją Bärenwalde. [17](https://www.bahnstatistik.de/Direktionen/RBD_Danzig.htm) [18](https://www.polrails.net/linia-kolejowa-nr-210-chojnice-runowo-pomorskie-2024r/4139)
 
@@ -2615,6 +2619,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 314. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
    Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 148: ziemia orna według wsi i klas w 1970 roku. S. 39–41, 172, 200 i 212–213: gromada Barkowo. — Odczyt ze skanu · XII 2026
+
+315. [Amtsblatt der Regierung zu Marienwerder, okręgi urzędów stanu cywilnego](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) · DE  
+   Dodatek nadzwyczajny z 1 X 1874 do nr 39. S. 2, nr 7, Loosen. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
