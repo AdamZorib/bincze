@@ -36,11 +36,19 @@ Pierwsza połowa XV wieku była złym czasem. W 1433 roku kraj niszczyli husyci
 
 W 1830 roku Benwitz wspomniał o przywileju dla Bärenwalde z 1342 roku. W 1884 roku miejscowy nauczyciel Priebe napisał w czasopiśmie towarzystwa historycznego rejencji kwidzyńskiej, że wieś wzięła nazwę od „pewnego Beera” i że dlatego najstarsze księgi kościelne piszą *Beerenwalde*. Dodał rzecz najciekawszą. Zakon krzyżacki miał Beerowi zapewnić posiadanie dokumentem, który „jeszcze przed kilku laty” znajdował się we wsi w prywatnych rękach, a „teraz niestety nie daje się już odnaleźć”. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+Benwitz, kupiec z Chojnic, poświęcił temu dokumentowi trzy słowa: „Ueber Bärenwalde 1342”. Stoją w spisie najstarszych przywilejów, jakie znalazł. Skąd znał ten rok, nie podał. Nie napisał też, kto dokument wystawił. W jego spisie komturów człuchowskich na te lata przypada Johann von Barkenfeld. [325](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=25)
+
+![Trzy słowa o najstarszym dokumencie Bińcza](assets/barenwalde-1342.webp)
+
+W drugim wierszu „Ueber Bärenwalde 1342”. Niżej są przywileje innych wsi i miast, między nimi Hammersteinu z 1395 roku. [325](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=25)
+
 Paul Panske, wydając w 1921 roku przywileje komturstwa człuchowskiego, nie mógł tego sprawdzić. Napisał, że przywileju nie widział w żadnym odpisie. Dopowiedział, że chodziłoby o członka znanego pomorskiego rodu Beer, później pisanego Behr, i wskazał podobnie zbudowaną nazwę sąsiedniej Biskupnicy, *Bischofswalde*. Przytoczył też zapis z księgi skarbnika malborskiego: w 1408 roku występuje w niej Tunkel von Bernwalde z okręgu człuchowskiego. Friedrich Lorentz pisał w 1926 roku ostrożnie, że dobra „miały być” nadane w 1342 roku. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [3](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=54)
 
 Zajrzeliśmy do tej księgi. W sierpniu 1408 roku wielki mistrz Ulrich von Jungingen był w Hammersteinie na zjeździe z księciem słupskim. Tunkel dostał wtedy od niego sześć grzywien. Była to spora suma, bo w 1402 roku cztery konie kosztowały zakon 20 grzywien. Za co Tunkel dostał pieniądze, skarbnik nie zapisał. [237](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=515)
 
 Odpowiedź na pytanie z tytułu jest krótka. Według nauczyciela Priebego dokument był w Bińczu jeszcze na kilka lat przed 1884 rokiem. Potem ślad się urywa. Żaden z historyków, którzy o nim pisali, nie znał jego treści. Sam artykuł Priebego też jej nie podaje i nie wymienia roku. Autor dodaje tylko, że zaginął również dokument dla sąsiedniego Hohenwalde. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+Nie było też gdzie szukać odpisu. Stare księgi zamku w Człuchowie zaginęły, także ta zwana czerwoną. Benwitz powtórzył za starszym dziennikiem, że w 1721 roku księżna Anna Radziwiłłowa kazała zabrać zamkowe archiwum w czterech skrzyniach do Białej. Na miejscu została tylko księga zielona, z odpisami z pierwszej połowy XVII wieku. [325](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=25)
 
 ![Zaginiony przywilej z 1342 roku](assets/beer.webp)
 
@@ -59,7 +67,9 @@ W zamian Steffan miał stawać na wyprawy z dwiema służbami zbrojnymi i pomaga
 
 Dokument nr 154, s. 162. Liczba lxxiiii stoi w piątym i siódmym wierszu tekstu. Pod dokumentem nota wydawcy o położeniu dóbr, z odesłaniem do Benwitza. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-Gminna historia Bińcza nazywa ten akt dokumentem lokacyjnym wsi i pierwszym znanym dokumentem, który jej dotyczy. Podaje sam rok 1397, zasadźcę Stefana z Götzendorfu i 84 włóki sięgające do jeziora Trzcinnego. Druk Panskego nie potwierdza ani tej liczby, ani takiego przypisania. Nagłówek wydawcy brzmi: zaginione dobro lenne Hoginwalde. W nocie pod tekstem Panske powtarza za Benwitzem, że leżało ono tam, gdzie w jego czasach huta szkła Bärenwalde, półtorej mili na zachód od Człuchowa. Lorentz przyjął to położenie w 1926 roku. Huta stała w miejscu dzisiejszej Biernatki. [4](https://czarne.pl/solectwo-bincze.html) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [3](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=54) [50](https://adamzorib.github.io/biernatka/)
+Gminna historia Bińcza nazywa ten akt dokumentem lokacyjnym wsi i pierwszym znanym dokumentem, który jej dotyczy. Podaje sam rok 1397, zasadźcę Stefana z Götzendorfu i 84 włóki sięgające do jeziora Trzcinnego. Druk Panskego nie potwierdza ani tej liczby, ani takiego przypisania. Nagłówek wydawcy brzmi: zaginione dobro lenne Hoginwalde. W nocie pod tekstem Panske przepisał od Benwitza zdanie, że leżało ono tam, „gdzie teraz jest huta szkła Bärenwalde”, półtorej mili na zachód od Człuchowa. To „teraz” oznacza rok 1830. Lorentz przyjął to położenie w 1926 roku. Huta stała w miejscu dzisiejszej Biernatki. [4](https://czarne.pl/solectwo-bincze.html) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [3](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=54) [50](https://adamzorib.github.io/biernatka/)
+
+Benwitz wiedział o tym sąsiedzie Bińcza coś jeszcze. W 1599 roku spisano ugodę o granicę między obiema miejscowościami. W 1628 roku Hohenwalde nadal istniało, bo wymieniał je dokument w księgach sądowych Chojnic. Zniknęło najpewniej później, w wojnie polsko-szwedzkiej albo przez zarazę. [325](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=25)
 
 O odbiorcy Panske pisze w innym miejscu tomu. Stephan von Götzendorf dostał w 1374 roku dobra Grabau i dał początek rodzinie, która od tej wsi przybrała nazwisko Grabowski. Lorentz zaliczył Hohenwalde do nielicznych dóbr w południowo-zachodniej części komturstwa, które miały słowiańskich właścicieli. Stronę ze wzmianką o Grabau znamy tylko z tekstu rozpoznanego maszynowo. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [3](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=54)
 
@@ -106,6 +116,10 @@ Priebe miał też w rękach pożółkły odpis o rodzinie von Wedelstädt. Wedł
 Gmina pisze, że po reformacji szlachta i chłopi przyjęli naukę Lutra, a pierwszym znanym pastorem był Joachim Pfefferkorn. Atlas dziedzictwa ewangelickiego zna starsze nazwisko. Johann Elard ze Szczecina, ordynowany w Słupsku w 1566 roku, był pomocnikiem pastora w Człuchowie i Bińczu, a w 1568 roku został zatwierdzony na urzędzie. Historyk Hermann Freytag opisał to w 1905 roku inaczej. Elard pomagał bratu w Człuchowie i przejął po nim urząd, gdy ten odszedł w 1569 roku. O Bińczu Freytag nie wspomina. [170](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) Pfefferkorn pochodził z Pasewalku. Wykazy różnią się co do niego szczegółem. Według jednego był w Bińczu przed 1600 rokiem i wtedy przeszedł do Człuchowa. Według drugiego w 1600 roku objął Człuchów i jeszcze tego roku także Bińcze. W 1609 roku odszedł na Żuławy. [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
 O następnym półwieczu druki prawie milczą. Atlas przytacza pierwszą wzmiankę o kościele z akt synodu w 1628 roku i wizytację z 1653 roku, według której świątynię mieli „innowiercy”. Obie wiadomości pochodzą z książki księdza Jakuba Fankidejskiego z 1880 roku. Synod zapisał, że kościół został „zbezczeszczony przez heretyków”. [256](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) W 1654 roku pastorem został Johann Fabricius z Chojnic. W latach 1656–1660 pastor Schmidt z Bińcza odprawiał nabożeństwa w kaplicy zamkowej w Człuchowie. Nie zgadza się to z wykazem duchownych, w którym na te lata przypada Fabricius. Od 1660 roku aż do śmierci w 1697 roku urzędował tu Jacob Stephani z Białogardu, a po nim, do 1730 roku, Joachim Gottfried Hoffmann. Wszystkie te dane atlas bierze z dawnych wykazów duchownych, których sami nie czytaliśmy. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
+
+Więcej o Schmidcie napisał w 1830 roku Benwitz. Pastor miał na imię Johann i pochodził z Chojnic. W 1656 roku powołała go szwedzka załoga zamku w Człuchowie. Nabożeństwa odprawiał nie w kaplicy, ale w domu jednego z adiutantów. Podpisywał się jako kaznodzieja Bińcza, Jaromierza i Człuchowa. Po pokoju z 1660 roku Szwedzi odeszli i to się skończyło. [326](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570)
+
+Kościół w Bińczu był wtedy ważny także dla miasta. W 1609 roku w Człuchowie ustały nabożeństwa ewangelickie. Tamtejszym luteranom zostały kościoły w dwóch szlacheckich wsiach, w Jaromierzu i w Bińczu. Śluby i chrzty musieli jednak brać u katolickiego proboszcza w mieście. Według Benwitza trwało to jeszcze w 1760 roku. Własny kościół ewangelicy w Człuchowie dostali dopiero 15 maja 1828 roku. [326](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570)
 
 O dawnych pastorach z Bińcza mówi dokument z 1740 roku. Trzej starzy mieszkańcy Debrzna zeznali pod przysięgą, że od dawna przyjeżdżali do nich pastorzy z okolicy, także z Bährenwalde. Chrzcili, dawali śluby i chowali zmarłych, gdy miejscowy pastor chorował albo wyjechał. [230](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=26)
 
@@ -1094,11 +1108,17 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1570** — Rejestr poborowy wymienia trzech Winterów, panią „Darringsche” i Michała „Mrawskiego”. [162](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=240)
 
+**1599** — Ugoda graniczna między Bińczem a sąsiednim Hohenwalde. [325](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=25)
+
+**1609** — W Człuchowie ustają nabożeństwa ewangelickie. Luteranie z miasta chodzą odtąd do Bińcza i Jaromierza. [326](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570)
+
 **1610 i 1643** — Carstede i Dubois odlewają dzwony opisane w inwentarzu z 1942 roku. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
 **VI 1612** — Zasadzka chłopów na zaciężnych nad Kamionką, według gminnej historii. [4](https://czarne.pl/solectwo-bincze.html)
 
 **1653** — Wizytacja wymienia kościół w Bińczu tylko na liście świątyń protestanckich. [175](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+
+**1656** — Szwedzka załoga zamku w Człuchowie powołuje pastora Johanna Schmidta z Bińcza. [326](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570)
 
 **1682** — Bärenwalde wśród wsi szlacheckich w rejestrze podatkowym. [175](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
@@ -1431,7 +1451,7 @@ Spis z 2 grudnia 1895 roku pokazuje, gdzie ci ludzie mieszkali. Było ich 330 w 
 
 **Behling, E.** — Szukał ludzi do mleczarni, gospody i sklepu w Bärenwalde. Ogłoszenia z lat 1924–1928.
 
-**Benwitz** — W 1830 roku wspomniał o przywileju z 1342 roku i wskazał położenie Hohenwalde.
+**Benwitz** — Kupiec z Chojnic. W 1830 roku wspomniał o przywileju z 1342 roku i wskazał położenie Hohenwalde.
 
 **Beyer, Theodor** — Przytoczył wpis o chrzcie syna pastora.
 
@@ -2673,6 +2693,12 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 324. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) · DE  
    Pomiar pruskiego Sztabu Generalnego z 1874 roku, wydanie 1877, druk z 1917 roku z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547). — Odczyt ze skanu · XII 2026
+
+325. [N. G. Benwitz, Die Komthureien Schlochau und Tuchel](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=25) · DE  
+   „Preußische Provinzial-Blätter”, t. 3, Królewiec 1830, s. 5–39. Przywilej dla Bärenwalde z 1342 roku na s. 19, Hogenwald na s. 20, los archiwum zamkowego na s. 18. — Odczyt ze skanu · XII 2026
+
+326. [N. G. Benwitz, Geschichte der Schlösser des Deutschen Ordens Schlochau und Tuchel](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) · DE  
+   „Preußische Provinzial-Blätter”, t. 4, Królewiec 1830, s. 441 i następne. O Bińczu na s. 458–460. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
