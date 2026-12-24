@@ -879,6 +879,8 @@ Jako jeden z pierwszych we wsi kupił telewizor. Sąsiadów przychodziło tylu, 
 
 Miał 12,6 hektara. Na poletkach wypróbowywał nowe odmiany, a w ogrodzie trzymał kiedyś pawia. W 1985 roku najbardziej martwił go wodociąg. Stare niemieckie rury nie wytrzymywały i nowych gospodarstw nie dało się podłączyć. Wieś podzieliła się na dwa obozy. Jedni chcieli budować nowy wodociąg, a ci, którzy mieli wodę, nie chcieli. [242](http://bibliotekacyfrowa.eu/Content/1902/Image001.pdf#page=9)
 
+Własną wodę miało natomiast gospodarstwo państwowe. Studnię PGR wywiercono w 1974 roku na 65 metrów. Starsza, z 1960 roku, miała 40 metrów. W 1977 roku osobne ujęcie dostała przesypownia cementu, najgłębsze we wsi, 84 metry. Przy kolejowym budynku mieszkalnym wiercono w 1985 roku. [323](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0200objasnienia.pdf)
+
 ### Pierwsza zima na Wiśniowej Alei
 
 W 1985 roku mieszkańcy wspólnie utwardzili Wiśniową Aleję. Rolnicy zyskali wygodny dojazd do drogi wojewódzkiej. Samą pracę, bez materiałów, wyceniono na 2,2 miliona ówczesnych złotych. W czasie jesiennych i zimowych roztopów ciężkie pojazdy tak rozjeździły drogę, że miejscami trudno było nią przejechać. W lutym 1986 roku „Głos Pomorza” opisał zebranie kółka rolniczego. Zebrani postanowili wystąpić do drogowców o trwałą nawierzchnię. [131](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8)
@@ -890,6 +892,8 @@ Na tym samym zebraniu poruszono sprawę zimowych dojazdów do szkoły. W Bińczu
 We wrześniu 1986 roku gazeta opisała gminne dożynki w Bińczu. Przed świetlicą ustawiono stoły. Gospodynie rozłożyły na nich serwetki, haftowane obrusy, swetry, warzywa i owoce. Ze świetlicy wyszedł korowód z zespołem „Pomorzanki”. Bochen chleba wręczyli wspólnie rolniczka z Sierpowa i brygadzista Zakładu Rolnego w Bińczu. Za wieniec pierwszą nagrodę dostał Domisław. W zawodach wygrało Sokole. [132](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
 
 Stadion w Bińczu budowała młodzież. Koło Związku Młodzieży Wiejskiej liczyło w 1985 roku około 30 osób. Rok wcześniej pomagało przy budowie stadionu na gruntach PGR i obsadziło go drzewami. W 1985 roku chciało oddać szatnię. Opiekowało się świetlicą i Klubem Rolnika, a wiosną sprzątało park. [298](https://bibliotekacyfrowa.eu/Content/3434/Image001.pdf#page=11)
+
+Mapa ze stanem na 1986 rok ma „plac sportowy” w polu na północ od wsi, daleko od domów. To zapewne ten stadion. Między parkiem a stawem leży na niej PGR z silosami, warsztatem i gorzelnią z kominem. [322](https://www.geoportal.gov.pl/pl/dane/mapy/) [Dziś po boisku widać tylko zielony prostokąt](https://adamzorib.github.io/czarne/rok-1986.html#bincze).
 
 Na początku 1986 roku w Bińczu działał punkt biblioteczny. Obsługiwała go filia biblioteki z Wyczech. Punkt prowadzono społecznie, a gazeta wyróżniła za tę pracę Adelę Marczak z Bińcza. Co miesiąc biblioteka z Czarnego szykowała dla każdego punktu zestaw 200 książek. [299](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8)
 
@@ -1297,6 +1301,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1973 i 1981** — Pożar, a następnie rozbiórka pałacu, według katalogu rezydencji. [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze)
 
 **25 I 1974** — Erygowanie parafii Świętej Rodziny. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze)
+
+**1974** — Studnia PGR na 65 metrów. [323](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0200objasnienia.pdf)
 
 **V 1981** — Tygodnik „Zbliżenia” pisze, że pałacyk w Bińczu zniknął. [243](http://bibliotekacyfrowa.eu/Content/2174/Image001.pdf#page=9)
 
@@ -2654,6 +2660,12 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 321. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
    Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
+
+322. [Mapa topograficzna 1∶10 000, układ 1965, arkusz Bińcze](https://www.geoportal.gov.pl/pl/dane/mapy/) · PL  
+   Główny Urząd Geodezji i Kartografii, stan na 1986 rok według skorowidza map. Oglądana w usłudze przeglądania Geoportalu. — Odczyt ze skanu · XII 2026
+
+323. [Wojciech Prussak, Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Debrzno (0200)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0200objasnienia.pdf) · PL  
+   Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a i A. Rok wiercenia, głębokość i użytkownik każdej studni. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
