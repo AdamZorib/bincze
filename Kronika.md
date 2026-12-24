@@ -6,7 +6,7 @@ Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `na
 
 Najstarszy zapis, który językoznawcy odnoszą do Bińcza, stoi w dokumencie wystawionym dla sąsiadów. W 1376 roku opisano granice dziewięciu włók w [Olszanowie](https://adamzorib.github.io/olszanowo/) (włóka to około 17 hektarów). Pośród jezior, strumieni i wzniesień dwa razy pada słowo *Byntsche*. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
-Kto rządził tu, zanim Zakon zaczął spisywać granice? Najpewniej kasztelan, który w imieniu pomorskiego księcia siedział w Szczytnie nad jeziorem o tej samej nazwie. Znamy trzech kasztelanów z lat 1275–1291. Dokumentu z tamtych czasów, który wymieniałby Bińcze, nie znaleziono. [320](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Więcej na stronie [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
+Kto rządził tu, zanim Zakon zaczął spisywać granice? Najpewniej kasztelan, który w imieniu pomorskiego księcia siedział w [Szczytnie](https://adamzorib.github.io/szczytno/) nad jeziorem o tej samej nazwie. Znamy trzech kasztelanów z lat 1275–1291. Dokumentu z tamtych czasów, który wymieniałby Bińcze, nie znaleziono. [320](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Więcej na stronie [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
 
 ### Droga wzdłuż granicy
 
