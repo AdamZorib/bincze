@@ -24,6 +24,8 @@ Dwie najstarsze formy budzą wątpliwość. Obie pochodzą z księgi wydatków z
 
 Z hasła wynika jeszcze jedno. Polska nazwa wsi opiera się na jednym słowie z opisu cudzej granicy. W dokumentach dotyczących samej wsi słownik nie znalazł jej przed 1945 rokiem ani razu. [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
+Nie znali jej też polscy kartografowie. W 1920 roku wojsko w Poznaniu wydało mapę Pomorza i skorowidz nazw do niej. Bärenwalde nazwano tam Berwałd. Komisja nazw w Toruniu wolała zostawić formę niemiecką. [313](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) O Bińczu nie ma ani słowa.
+
 W pierwszej połowie XV wieku zakon spisywał swoje dochody i ludzi winnych mu służbę. Lotar Weber zestawił z takich ksiąg majątki komturii człuchowskiej. Tutejsza nazwa stoi wśród dóbr lennych, czyli takich, których posiadacze służyli zakonowi. Wsie płacące czynsz mają osobną listę. Nazwa brzmi tam *Barenwald*. Weber uznał jednak, że chodzi o Niesewanz, bo po polsku niedźwiedź to po niemiecku Bär. Słownik nazw wiąże tę samą formę z 1437 roku z Bińczem i to jest bardziej prawdopodobne. Ważnym źródłem był spis z lat 1437–1438, lecz przy samych nazwach Weber nie podaje daty. [176](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n379/mode/1up) [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
 Pierwsza połowa XV wieku była złym czasem. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Cztery lata później we wsiach należących do samego zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Historyk Karl Kasiske przypuszcza, że dobra rycerskie ucierpiały podobnie. Liczb dla Bińcza nie podaje i my ich nie znamy. [177](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
@@ -785,6 +787,10 @@ W 1966 roku przedszkole PGR Bińcze wzięło udział w konkursie na najładniejs
 
 W tym przedszkolu i w PGR gotowała Helena Dobiszewska. Urodziła się w 1903 roku w Cleveland w Stanach Zjednoczonych. W 1910 roku rodzice wrócili z nią do Polski. W listopadzie 2003 roku mieszkała w Kujankach koło Człuchowa i czekała na setne urodziny. Gazeta zapytała ją, co jeść, żeby długo żyć. Najbardziej lubiła kiszoną kapustę z olejem. Lat pracy w Bińczu nie podano. [302](https://bibliotekacyfrowa.eu/Content/74591/81510.pdf#page=2)
 
+Ziemia w Bińczu była w 1970 roku podzielona prawie na pół. Z 613 hektarów pól rolnicy uprawiali 305. Lepszej ziemi, klasy III, mieli nawet trochę więcej niż połowę, 96 ze 182 hektarów. W sąsiednich Wyczechach wyglądało to zupełnie inaczej. Tam z 658 hektarów do rolników należało 17. [314](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+
+Rocznik, z którego są te liczby, opisuje też gromadę Barkowo, do której Bińcze wtedy należało. W każdym z trzech sołectw działało kółko rolnicze. Na 425 mieszkań 143 miały bieżącą wodę, a 14 ustęp spłukiwany. Sieć wodociągowa urosła w jednym roku z 4,8 do 7,1 kilometra. [314](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+
 W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać usługi dla całej okolicy. Bińcze znalazło się na tej liście przy Barkowie, razem z Chrząstowem i Uniechowem. Przewidywano w nich między innymi ośmioklasową szkołę, przedszkole, ośrodek zdrowia, pocztę i wodociąg. Co z tego planu wykonano w Bińczu, uchwała nie mówi. [179](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
 Uchwałą z 29 września 1971 roku Bińcze wyłączono z gromady Barkowo i przyłączono do gromady Czarne, ze skutkiem od przełomu roku. Stąd w gminnej historii zdanie „od roku 1972 w gminie Czarne”. Samą gminę powołała uchwała z 9 grudnia 1972 roku. Weszły do niej Biernatka, Bińcze, Domisław, Krzemieniewo, Nadziejewo, Raciniewo, Sierpowo, Sokole i Wyczechy. Olszanowo zostało w gminie Rzeczenica. Te zmiany mają praktyczny skutek. Protokołów dotyczących jednej drogi lub szkoły można szukać w aktach kilku różnych rad. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2) [4](https://czarne.pl/solectwo-bincze.html) [119](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [120](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
@@ -1263,6 +1269,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **25 IV 1968** — Gazeta wyróżnia park w Bińczu za rzadkie dęby, klony i grab amerykański. [270](https://bibliotekacyfrowa.eu/Content/68769/73291-0001.pdf#page=8)
 
 **23 VI 1968** — Pożar w zakrystii kościoła. Płoną szaty liturgiczne. [271](https://bibliotekacyfrowa.eu/Content/68868/PDF/73355.pdf#page=2)
+
+**1970** — Rolnicy uprawiają w Bińczu 305 z 613 hektarów ziemi ornej. [314](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 **29 IX 1971** — Bińcze przechodzi z gromady Barkowo do gromady Czarne. [119](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
@@ -2601,6 +2609,12 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 312. [Jan Korytkowski, Arcybiskupi gnieźnieńscy, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) · PL  
    Poznań 1888, s. 94–95. Dziesięciny arcybiskupa z lat 1510–1511. Berwolth, 5 łanów. — Odczyt ze skanu · XII 2026
+
+313. [Skorowidz polsko-niemiecki i niemiecko-polski miejscowości województwa pomorskiego i w. m. Gdańska](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) · PL  
+   Zakład Kartograficzny Dowództwa Okręgu Generalnego, Poznań 1920, s. 97. Bärenwalde: „Berwałd, Bärenwalde *”. Gwiazdka oznacza nazwę zatwierdzoną przez komisję w Toruniu. — Odczyt ze skanu · XII 2026
+
+314. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
+   Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 148: ziemia orna według wsi i klas w 1970 roku. S. 39–41, 172, 200 i 212–213: gromada Barkowo. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
