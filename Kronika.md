@@ -1411,8 +1411,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1835 | 450 | 60 domów, najpewniej razem z hutą. Liczby zaokrąglone, rok wydania. [200](https://www.digitale-sammlungen.de/de/view/bsb10014209?page=567) |
 | 1848 | 197 | Dobra główne, 22 domy. Przy fabryce szkła osobno 189. Rok wydania leksykonu. [56](https://archive.org/details/bub_gb_EKvC8C-s3LAC) |
 | 1858 | 158 | Dobra rycerskie. Przy fabryce szkła z folwarkiem osobno 198. [55](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n343/mode/1up) |
-| 1868 | 169 | Dobra rycerskie. Z hutą i dwoma folwarkami 376. Rok wydania. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) |
-| 1871 | 377 | Obszar dworski, 32 domy. Transkrypcja spisu. [30](https://agoff.de/?p=94682) |
+| przed 1867 | 169 | Dobra rycerskie. Z hutą i dwoma folwarkami 376. Druk z 1868 roku, liczby z nieco wcześniejszego spisu. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) |
+| 1867 | 411 | Obszar dworski, najpewniej razem z hutą i folwarkami. [330](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1871 | 377 | Obszar dworski, 32 domy. W samym Bińczu 171 osób, przy hucie 157, w dwóch folwarkach 49. [330](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 371 | Obszar dworski, 27 domów, 350 ewangelików i 21 katolików. [30](https://agoff.de/?p=94682) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) |
 | 1890 | 347 | Obszar dworski, 316 ewangelików i 31 katolików. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [258](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
 | 1895 | 330 | Obszar dworski, 28 domów. 310 ewangelików i 20 katolików. [311](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) |
@@ -1431,7 +1432,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 2021 | 422 | Meldunki stałe i czasowe, koniec roku. [44](https://bip.czarne.pl/dokumenty/8533) |
 | 2025 | 409 | Stan na 31 grudnia według raportu o stanie gminy. [45](https://bip.czarne.pl/dokumenty/8768) |
 
-Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 roku obszar dworski obejmował także majątek przy dawnej hucie. Suma z 1868 roku, 376 osób w 32 domach, prawie dokładnie zgadza się ze spisem z 1871 roku. 29 grudnia 1883 roku majątek przy hucie przyłączono do obszaru Raciniewo. Liczba z 1885 roku jest mimo to wysoka, czego nie umiemy wyjaśnić. Rademacher podaje dla 1885 roku 170 osób. Liczba ta nie zgadza się z transkrypcją spisu i być może dotyczy samej wsi przy dworze. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) [30](https://agoff.de/?p=94682) [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248) [31](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+Liczb z różnych wierszy nie należy porównywać bez namysłu. Do końca 1883 roku obszar dworski obejmował także majątek przy dawnej hucie. Suma z książki wydanej w 1868 roku, 376 osób w 32 domach, prawie dokładnie zgadza się ze spisem z 1871 roku. 29 grudnia 1883 roku majątek przy hucie przyłączono do obszaru Raciniewo. Liczba z 1885 roku jest mimo to wysoka, czego nie umiemy wyjaśnić. Rademacher podaje dla 1885 roku 170 osób. Liczba ta nie zgadza się z transkrypcją spisu i być może dotyczy samej wsi przy dworze. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) [30](https://agoff.de/?p=94682) [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248) [31](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
 Spis z 2 grudnia 1895 roku pokazuje, gdzie ci ludzie mieszkali. Było ich 330 w 28 domach. Na folwarku Neubergen żyło 50 osób, na folwarku Zehnruthen 45, przy dworcu pięć, a w leśniczówce cztery. [311](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) Dziesięć lat później w Neubergen mieszkało już 77 osób, a w Zehnruthen tylko 24. [108](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866)
 
@@ -2718,6 +2719,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 329. [N. G. Benwitz, Nachrichten über die Entstehung des Dorfes Tarnowke, „Preußische Provinzial-Blätter”, t. 3 (1830)](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=347) · PL  
    S. 325: pastorzy Tarnówki Johann Fabricius i Johann Schmidt, ten drugi od 1654 roku w Bińczu. — Odczyt ze skanu · XII 2026
+
+330. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
+   Königliches Statistisches Bureau, Berlin 1874. S. 486–487, nr 100 „Bärenwalde”: 377 osób, 32 domy, 120 urodzonych na miejscu; w 1867 roku 411 osób. Części w przypisie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
