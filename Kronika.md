@@ -207,6 +207,8 @@ W 1789 roku Johann Friedrich Goldbeck opisał Berenwalde jako dobra szlacheckie 
 
 Opisowa część tej samej książki dodaje dwie rzeczy. Bińcze, Olszanowo i Drzonowo wymieniono jako trzy dobra szlacheckie z luterańskimi kościołami parafialnymi. O rzeczce w Bińczu napisano, że „porusza tutejszy młyn”. Był to więc młyn wodny. Samą rzekę Goldbeck nazywa raz Ziehn, raz Zahne. Mapa z lat trzydziestych XX wieku podpisuje strumień na zachód od wsi jako Zierfließ. [12](https://archive.org/details/10000859bsb/page/n159/mode/1up) [34](http://igrek.amzp.pl/details.php?id=7233)
 
+Dolina tego strumienia jest o wiele starsza od wsi. Geolog Günther Maas opisał ją około 1900 roku. Między Neubergen a Zehnruthen woda z topniejącego lądolodu przerwała łuk wzgórz ze żwiru i kamieni i wyżłobiła szerokie obniżenie. Drugi łuk otacza północny koniec dużego jeziora na południe od Bińcza. W wykopie tuż przy szosie Maas widział, jak ciasno leżą w nim głazy. [327](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n266/mode/1up)
+
 ![Berenwalde w topografii z 1789 roku](assets/goldbeck.webp)
 
 Johann Friedrich Goldbeck, część II, wykaz miejscowości, s. 10. Warto przeczytać wiersz razem z nagłówkami rubryk. [12](https://archive.org/details/10000859bsb/page/n159/mode/1up)
@@ -2699,6 +2701,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 326. [N. G. Benwitz, Geschichte der Schlösser des Deutschen Ordens Schlochau und Tuchel](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) · DE  
    „Preußische Provinzial-Blätter”, t. 4, Królewiec 1830, s. 441 i następne. O Bińczu na s. 458–460. — Odczyt ze skanu · XII 2026
+
+327. [Günther Maas, Ueber Endmoränen in Westpreussen und angrenzenden Gebieten](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n266/mode/1up) · DE  
+   „Jahrbuch der Königlich Preussischen Geologischen Landesanstalt”, t. 21 za 1900 rok, druk 1901, s. 109–111. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
