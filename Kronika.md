@@ -693,6 +693,8 @@ Manewr jest ten sam co w studium, ale pora inna. Chudałow pisze, że atak ruszy
 
 Relacja na stronie gminy powtarza ten opis z tymi samymi numerami pułków i tą samą godziną. Dodaje trzy rzeczy, których w studium nie ma: że walka trwała do wieczora, że do niewoli trafiło ponad trzystu żołnierzy i że między stacją a wsią urządzono potem lotnisko polowe. Porę potwierdza Chudałow, ale jeńców miał naliczyć dwudziestu pięciu. O lotnisku nie wspomina. Popularna książka o francuskiej dywizji SS „Charlemagne” podaje z kolei, że Rosjanie zajęli Bärenwalde już 25 lutego. Znamy ją tylko z kopii bez przypisów, więc nie opieramy na niej daty. [4](https://czarne.pl/solectwo-bincze.html) [111](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
+Datę 25 lutego przy Bińczu podał też w 1970 roku „Głos Słupski”, w kalendarzu ułożonym na podstawie dwóch książek o wojnie. Redakcja zastrzegła, że daty w opisach bywają różne. [316](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Najdokładniejszy opis walki o wieś, studium z 1960 roku, wskazuje 26 lutego. Tej daty się trzymamy.
+
 Żadna z tych opowieści nie mówi, co działo się z mieszkańcami. Radni gminy, odpowiadając w 2022 roku na petycję w sprawie pomnika, zapisali rzecz wprost: Bińcze zostało w 1945 roku „zajęte, a nie wyzwolone”, bez udziału jednostek polskich. [123](https://bip.czarne.pl/dokumenty/6586)
 
 Po wojnie miejscowość znalazła się w granicach Polski. Dla niemieckich mieszkańców był to czas ucieczek i wysiedleń, dla przybywających tu polskich rodzin czas szukania domu i gospodarstwa. Jedną z dróg do odtworzenia tych losów są akta powiatowego oddziału Państwowego Urzędu Repatriacyjnego w Człuchowie. Opis zespołu pozwala wskazać materiały dla powiatu. Nie wystarcza do przypisania konkretnej rodzinie daty przyjazdu ani miejsca pochodzenia. [36](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
@@ -798,6 +800,10 @@ W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powst
 Uchwałą z 29 września 1971 roku Bińcze wyłączono z gromady Barkowo i przyłączono do gromady Czarne, ze skutkiem od przełomu roku. Stąd w gminnej historii zdanie „od roku 1972 w gminie Czarne”. Samą gminę powołała uchwała z 9 grudnia 1972 roku. Weszły do niej Biernatka, Bińcze, Domisław, Krzemieniewo, Nadziejewo, Raciniewo, Sierpowo, Sokole i Wyczechy. Olszanowo zostało w gminie Rzeczenica. Te zmiany mają praktyczny skutek. Protokołów dotyczących jednej drogi lub szkoły można szukać w aktach kilku różnych rad. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2) [4](https://czarne.pl/solectwo-bincze.html) [119](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [120](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
 W październiku 1971 roku o życiu w PGR Bińcze opowiedział gazecie jego pracownik Marian Adamkiewicz. Po zakończeniu inwestycji gospodarstwo miało trzymać do 900 sztuk bydła, a do tego świnie. Rodziny pracowników prawie w każdą niedzielę kopały pegeerowskie ziemniaki. Załodze wybudowano dwa domy dla ośmiu rodzin każdy, ale bez wodociągu. Wodę nosiło się ze studni. Szkoła wymagała remontu, a zimą trzeba było palić w piecach przez cały dzień. [297](https://bibliotekacyfrowa.eu/Content/71270/PDF/77398-0001.pdf#page=3)
+
+Kilka miesięcy wcześniej ta sama gazeta pisała o Bińczu samymi pochwałami. W czerwcu 1971 roku dyrektor Zdzisław Gawryszczuk ogłosił, że gospodarstwo wyszło ze strat i miało półtora miliona złotych zysku. Powiększyło uprawę ziemniaków i podwoiło liczbę świń. [318](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71034) Dwa tygodnie później przyjechali tu na naradę dyrektorzy i przedstawiciele załóg wszystkich państwowych gospodarstw powiatu. Bińcze wybrano na miejsce spotkania, bo uchodziło za „przodujące”. [317](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71054)
+
+Przed żniwami 1972 roku strażacy i milicja sprawdzali w całym województwie, czy gospodarstwa są zabezpieczone przed ogniem. Gazeta wyróżniła trzy. Jednym z nich był PGR w Bińczu. [319](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71942)
 
 Od 1 stycznia 1972 roku rolnicy indywidualni z Bińcza mieli płacić obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara gruntów ornych, liczonego według urzędowego przelicznika. Obniżkę dostały miejsca, w których wcześniej rolnicy mieli mniejsze obowiązkowe dostawy zboża, ziemniaków i zwierząt rzeźnych. Uchwała trzymała się podziału z 1971 roku, dlatego Bińcze liczono w niej jeszcze do gromady Barkowo. [216](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
@@ -1279,6 +1285,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **29 IX 1971** — Bińcze przechodzi z gromady Barkowo do gromady Czarne. [119](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
 **9 X 1971** — Pracownik PGR Bińcze opowiada gazecie o nowych domach bez wody i o zimnej szkole. [297](https://bibliotekacyfrowa.eu/Content/71270/PDF/77398-0001.pdf#page=3)
+
+**12 VII 1971** — PGR Bińcze gości naradę wszystkich państwowych gospodarstw powiatu człuchowskiego. [318](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71034)
 
 **9 XII 1972** — Uchwała tworzy gminę Czarne z Bińczem jako jednym z sołectw. [120](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
 
@@ -2622,6 +2630,18 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 315. [Amtsblatt der Regierung zu Marienwerder, okręgi urzędów stanu cywilnego](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) · DE  
    Dodatek nadzwyczajny z 1 X 1874 do nr 39. S. 2, nr 7, Loosen. — Odczyt ze skanu · XII 2026
+
+316. [„Głos Słupski”, kalendarz zajęcia miejscowości w 1945 roku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   24 II 1970, nr 55, s. 5. Ułożony na podstawie książek Bolesława Dolaty i Edmunda Kosiarza. Bińcze pod datą 25 lutego. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+317. [„Głos Słupski”, Spotkanie aktywu załóg człuchowskich pegeerów](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71054) · PL  
+   13 VII 1971, nr 194, s. 1. Narada w PGR Bińcze. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+318. [„Głos Słupski”, o wynikach pegeerów powiatu człuchowskiego](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71034) · PL  
+   30 VI 1971, nr 181, s. 1–2. Wypowiedź dyrektora PGR Bińcze. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+319. [„Głos Słupski”, „By uniknąć pożarów”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71942) · PL  
+   20 VII 1972, s. 3. Kontrole przed żniwami. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
