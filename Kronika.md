@@ -119,6 +119,8 @@ O następnym półwieczu druki prawie milczą. Atlas przytacza pierwszą wzmiank
 
 Więcej o Schmidcie napisał w 1830 roku Benwitz. Pastor miał na imię Johann i pochodził z Chojnic. W 1656 roku powołała go szwedzka załoga zamku w Człuchowie. Nabożeństwa odprawiał nie w kaplicy, ale w domu jednego z adiutantów. Podpisywał się jako kaznodzieja Bińcza, Jaromierza i Człuchowa. Po pokoju z 1660 roku Szwedzi odeszli i to się skończyło. [326](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570)
 
+Skąd ta niezgodność? Podpowiada to lista pastorów Tarnówki, wsi za Jastrowiem. Według niej kaznodzieją w Bińczu był od 1654 roku właśnie Schmidt. Fabriciusa powołano do Tarnówki 13 lutego 1660 roku. Schmidt był tam jego następcą i zmarł w 1703 roku. Obaj służyli więc w tej samej parafii, jeden po drugim. Może dlatego pomylono ich także w Bińczu. To jednak tylko nasze przypuszczenie. [329](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=347)
+
 Kościół w Bińczu był wtedy ważny także dla miasta. W 1609 roku w Człuchowie ustały nabożeństwa ewangelickie. Tamtejszym luteranom zostały kościoły w dwóch szlacheckich wsiach, w Jaromierzu i w Bińczu. Śluby i chrzty musieli jednak brać u katolickiego proboszcza w mieście. Według Benwitza trwało to jeszcze w 1760 roku. Własny kościół ewangelicy w Człuchowie dostali dopiero 15 maja 1828 roku. [326](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570)
 
 O dawnych pastorach z Bińcza mówi dokument z 1740 roku. Trzej starzy mieszkańcy Debrzna zeznali pod przysięgą, że od dawna przyjeżdżali do nich pastorzy z okolicy, także z Bährenwalde. Chrzcili, dawali śluby i chowali zmarłych, gdy miejscowy pastor chorował albo wyjechał. [230](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=26)
@@ -2709,6 +2711,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 328. [„Der Kreis Schlochau”, Kilonia 1976, opis wsi](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) · DE  
    Książka dawnych mieszkańców powiatu, opracowanie Manfred Vollack i Heinrich Lemke, za stroną Heimatkreis Schlochau. Hasło Bärenwalde: obszar gminy i małe gospodarstwa od 1930 roku. Rok danych najpewniej 1939. — Opracowanie wtórne · XII 2026
+
+329. [N. G. Benwitz, Nachrichten über die Entstehung des Dorfes Tarnowke, „Preußische Provinzial-Blätter”, t. 3 (1830)](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=347) · PL  
+   S. 325: pastorzy Tarnówki Johann Fabricius i Johann Schmidt, ten drugi od 1654 roku w Bińczu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
