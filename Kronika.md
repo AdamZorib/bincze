@@ -663,6 +663,8 @@ Kiedy Biernatka oddzieliła się od Bińcza? Gmina wskazuje rok 1929, atlas dzie
 
 W 1930 roku, według gminnej kroniki, majątek w Bińczu rozparcelowano i powstały gospodarstwa chłopskie. Urzędowe kalendarium obwodu Łoża notuje następny krok: 1 stycznia 1931 roku obszar dworski Bińcze stał się gminą wiejską. Ze wszystkich obszarów dworskich obwodu przetrwał najdłużej. [4](https://czarne.pl/solectwo-bincze.html) [53](http://www.territorial.de/pommern/schlocha/loosen.htm)
 
+Podział nie objął wszystkiego. Tak pisze książka dawnych mieszkańców powiatu, wydana w Kilonii w 1976 roku. Od 1930 roku przeważały jednak w Bińczu małe gospodarstwa. Gmina miała 1958 hektarów i 101 gospodarstw domowych. [328](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland)
+
 Skutki widać na mapie z lat 1934–1935. Przy drogach wychodzących ze wsi na północny wschód i południowy zachód oraz na jej południowym krańcu stoją rzędy jednakowych zagród. Tak zwykle wyglądają na mapach gospodarstwa osadnicze. W Szczecinie zachowały się opisy dwóch tomów akt dotyczących gospodarstw rentowych, czyli spłacanych w rocznych ratach, z lat 1927–1937 oraz 1937–1942. Mogą pomóc w ustaleniu, komu przypadły poszczególne działki. [34](http://igrek.amzp.pl/details.php?id=7233) [32](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=12&_Seria_delta=60&_Seria_id_serii=382736&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 O podziale mówiono też w Reichstagu. 25 czerwca 1930 roku komunistyczny poseł Putz nazwał Bińcze i Domisław „wzorcowymi osiedlami” założonymi latem 1929 roku. Osadnicy wprowadzali się od sierpnia do października. W maju 1930 roku mieli mu powiedzieć, że najchętniej zapytaliby kogoś, ile im zapłaci, żeby mogli wrócić do domu. Obiecano im ziemię pod koniczynę i dwukośne łąki, a zastali, według posła, lotny piasek i pokrzywy. Putz atakował rządową politykę osadniczą i nie rozdzielał, co widział w której wsi. Rok założenia, 1929, jest o rok wcześniejszy niż w gminnej kronice. [221](https://www.digitale-sammlungen.de/de/view/bsb00000112?page=575)
@@ -2704,6 +2706,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 327. [Günther Maas, Ueber Endmoränen in Westpreussen und angrenzenden Gebieten](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n266/mode/1up) · DE  
    „Jahrbuch der Königlich Preussischen Geologischen Landesanstalt”, t. 21 za 1900 rok, druk 1901, s. 109–111. — Odczyt ze skanu · XII 2026
+
+328. [„Der Kreis Schlochau”, Kilonia 1976, opis wsi](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) · DE  
+   Książka dawnych mieszkańców powiatu, opracowanie Manfred Vollack i Heinrich Lemke, za stroną Heimatkreis Schlochau. Hasło Bärenwalde: obszar gminy i małe gospodarstwa od 1930 roku. Rok danych najpewniej 1939. — Opracowanie wtórne · XII 2026
 
 ## O opracowaniu
 
