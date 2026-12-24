@@ -199,6 +199,8 @@ Johann Friedrich Goldbeck, część II, wykaz miejscowości, s. 10. Warto przecz
 
 Trzydzieści osiem pozycji w katastrze i trzydzieści osiem dymów szesnaście lat później to zbieżność, która kusi. Kataster liczył jednak gospodarzy, a Goldbeck domy razem z dworem, plebanią i młynem. Żadnemu nazwisku nie da się na tej podstawie przypisać konkretnego domu. [11](https://www.odessa3.org/collections/land/wprussia/) [12](https://archive.org/details/10000859bsb/page/n159/mode/1up)
 
+Kilka lat po Goldbecku przyszli tu mierniczy ministra Schroettera. Na ich mapie z lat 1796–1802 wieś jest jedną długą ulicą. Kościół stoi po zachodniej stronie, dwór po wschodniej. Nad rzeką podpisano smolarnię, młyn i tartak, a niżej folwark Zehnruthen. [321](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [Starą mapę można tam nałożyć na dzisiejsze zdjęcie](https://adamzorib.github.io/czarne/okolica-1800.html#bincze).
+
 ### Ile lat ma kościół?
 
 Karta zabytku Narodowego Instytutu Dziedzictwa podaje, że istniejąca budowla powstała w 1761 roku, czyli za pastora Maskego. Za kartą ewidencyjną z 1958 roku wymienia nawet budowniczych: „Pamerenik Michael et Jacob Lorenz”. Pierwszy kościół miał według niej powstać prawdopodobnie w 1592 roku. Taką datę nosi chorągiewka na wieży. [10](https://zabytek.pl/pl/obiekty/bincze-kosciol-par-pw-swietej-rodziny)
@@ -2649,6 +2651,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 320. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
    Elbing 1937, s. 3–12 i 20–29. Kasztelania szczycieńska i zakładanie wsi. Autor chwali Zakon, bierzemy z książki tylko fakty. — Odczyt ze skanu · XII 2026
+
+321. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
