@@ -222,6 +222,8 @@ Wojciech Siwiak opisał osiemnaście odcisków pieczęci. Dwanaście przypisał 
 
 Druki pozwalają zawęzić daty. Goldbeck w 1789 roku huty nie zna. Atlas dziedzictwa ewangelickiego podaje za urzędowym wykazem miejscowości, że w 1818 roku przy hucie mieszkało 130 osób, a w głównym majątku 154, w 21 dymach. Po jednym dymie miały młyn, tartak, leśniczówka i smolarnia. Ten sam wykaz, wydrukowany w 1821 roku, obejrzeliśmy na skanie. Obie duże liczby się zgadzają. Przy młynie mieszkały cztery osoby, w leśniczówce trzy, przy tartaku i smolarni po dwie. Leksykon Huhna z 1848 roku liczy 197 osób w dobrach i 189 przy „fabryce szkła”. Podręcznik adresowy z 1858 roku ma 158 osób w dobrach rycerskich i 198 przy fabryce szkła z folwarkiem. Osobno wymienia smolarnię i podleśnictwo. Księga adresowa z 1885 roku huty już nie zna. Przy Bińczu notuje za to cegielnię. [146](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n61/mode/1up) [12](https://archive.org/details/10000859bsb/page/n159/mode/1up) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [56](https://archive.org/details/bub_gb_EKvC8C-s3LAC) [55](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n343/mode/1up) [58](https://archive.org/details/17524144128888bsb-11654085)
 
+Cegielnia jest już na mapie sztabowej, do której teren mierzono w 1874 roku. Dwa budynki z podpisem *Zgl.*, od *Ziegelei*, stoją za podwórzem dworu, od wschodu. W latach trzydziestych XX wieku kolejna mapa już ich nie pokazuje. Takich arkuszy nie można jednak czytać zbyt dosłownie. Kościoła w Bińczu ta mapa nie zaznacza, choć stał. [324](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz wieś na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#bincze).
+
 Opis państwa pruskiego z 1835 roku zalicza Bärenwalde do ciekawszych wsi powiatu człuchowskiego. Podaje 60 domów, 450 mieszkańców, fabrykę szkła, dwa tartaki i smolarnię. Liczby są zaokrąglone i najpewniej obejmują razem dobra i hutę. Odległość od Człuchowa, jedną milę, podano za małą. [200](https://www.digitale-sammlungen.de/de/view/bsb10014209?page=567)
 
 ![Dobra, fabryka szkła, smolarnia i podleśnictwo](assets/adresy1858.webp)
@@ -1161,6 +1163,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1868** — Podręcznik Jacobsona: 376 osób w dobrach razem z hutą i dwoma folwarkami. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
 
 **1 X 1874** — Franz von Zitzewitz z Bińcza zostaje zastępcą urzędnika stanu cywilnego okręgu Łoża. [315](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
+
+**1874** — Cegielnia za dworem na mapie sztabowej. [324](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg)
 
 **16 I 1878** — Otwarcie odcinka kolei Człuchów – Czarne ze stacją Bärenwalde. [17](https://www.bahnstatistik.de/Direktionen/RBD_Danzig.htm) [18](https://www.polrails.net/linia-kolejowa-nr-210-chojnice-runowo-pomorskie-2024r/4139)
 
@@ -2666,6 +2670,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 323. [Wojciech Prussak, Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Debrzno (0200)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0200objasnienia.pdf) · PL  
    Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a i A. Rok wiercenia, głębokość i użytkownik każdej studni. — Odczyt ze skanu · XII 2026
+
+324. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) · DE  
+   Pomiar pruskiego Sztabu Generalnego z 1874 roku, wydanie 1877, druk z 1917 roku z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
