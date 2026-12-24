@@ -923,7 +923,7 @@ Na początku 1986 roku w Bińczu działał punkt biblioteczny. Obsługiwała go 
 
 Swoje magazyny zbożowe miała w Bińczu gminna spółdzielnia z Czarnego. W 1985 roku utwardzała tu plac składowy i zapowiadała mechaniczny zsyp do ziarna. Klub we wsi dostał od niej nowy sprzęt. [300](https://bibliotekacyfrowa.eu/Content/3364/Image001.pdf#page=8)
 
-Dwa lata później na boisku Skry spotkało się dziewięć wsi. Do gospodarzy przyjechały Biernatka, Domisław, Krzemieniewo, Nadziejewo, Raciniewo, Sierpowo, Sokole i Wyczechy. Młodzież z Bińcza odmalowała przystanki i krawężniki. W dwa tygodnie stanęła szatnia, na którą materiały przekazały rada sołecka i urząd. Ostatnie porządki skończono w noc przed turniejem. [133](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
+W 1988 roku na boisku Skry spotkało się dziewięć wsi. Do gospodarzy przyjechały Biernatka, Domisław, Krzemieniewo, Nadziejewo, Raciniewo, Sierpowo, Sokole i Wyczechy. Młodzież z Bińcza odmalowała przystanki i krawężniki. W dwa tygodnie stanęła szatnia, na którą materiały przekazały rada sołecka i urząd. Ostatnie porządki skończono w noc przed turniejem. [133](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
 
 Sołtysi zaczęli od rzutu lotką. Na koniec zostawiono linę i piłowanie grubych bali. W klasyfikacji ogólnej Bińcze zajęło trzecie miejsce za Krzemieniewem i Wyczechami. Strażacy z Bińcza zajęli drugie miejsce, za OSP Wyczechy. Rok później w Sokolu drużyna z Bińcza wygrała przeciąganie liny, a cały turniej wygrali gospodarze. [133](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8) [134](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
 
