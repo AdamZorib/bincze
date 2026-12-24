@@ -1610,6 +1610,8 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Pomóc
 
 ## Mapa okolicy
 
+[Mapa i dzisiejsze zdjęcie lotnicze w jednym kadrze, z suwakiem →](https://adamzorib.github.io/czarne/wtedy-i-dzis.html#bincze)
+
 ### Bińcze (Bärenwalde)
 
 Na dawnej mapie poszukaj także Bf. Bärenwalde. Stacja leży na północny zachód od wsi, na skraju lasu. W 1925 roku zaliczano ją do tego samego obszaru dworskiego. [34](http://igrek.amzp.pl/details.php?id=7233) [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
