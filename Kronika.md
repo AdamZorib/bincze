@@ -6,6 +6,8 @@ Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `na
 
 Najstarszy zapis, który językoznawcy odnoszą do Bińcza, stoi w dokumencie wystawionym dla sąsiadów. W 1376 roku opisano granice dziewięciu włók w Olszanowie (włóka to około 17 hektarów). Pośród jezior, strumieni i wzniesień dwa razy pada słowo *Byntsche*. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
 
+Kto rządził tu, zanim Zakon zaczął spisywać granice? Najpewniej kasztelan, który w imieniu pomorskiego księcia siedział w Szczytnie nad jeziorem o tej samej nazwie. Znamy trzech kasztelanów z lat 1275–1291. Dokumentu z tamtych czasów, który wymieniałby Bińcze, nie znaleziono. [320](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Więcej na stronie [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
+
 ### Droga wzdłuż granicy
 
 W wydaniu Paula Panskego dokument nosi numer 116. Wielki mistrz Winrich von Kniprode nadaje w nim Hermanowi von dem Walde dziewięć włók „yn der Elßenow” i wylicza punkty graniczne. Linia biegnie od grobli z bali do małego Blanckenforth, dalej do strugi hohenwaldzkiej i do mniejszego jeziora Czynne. Stamtąd do większego Czynne, wzdłuż spiczastej góry „bas in den Byntsche”, czyli aż do Byntsche. Od Byntsche prowadzi do zagłębienia terenu i do miejsca zwanego Trzema Braćmi. Herman dostał też prawo połowu na jeziorze, a w zamian miał pełnić jedną służbę zbrojną. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -2644,6 +2646,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 319. [„Głos Słupski”, „By uniknąć pożarów”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71942) · PL  
    20 VII 1972, s. 3. Kontrole przed żniwami. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+320. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
+   Elbing 1937, s. 3–12 i 20–29. Kasztelania szczycieńska i zakładanie wsi. Autor chwali Zakon, bierzemy z książki tylko fakty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
