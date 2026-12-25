@@ -364,6 +364,8 @@ Dziennik urzędowy rejencji kwidzyńskiej z 30 stycznia 1884 roku. Punkt a: maj�
 
 Dobra przy wsi miały wtedy już innego pana. W marcu 1881 roku dziennik urzędowy szukał nauczyciela dla Bärenwalde i kazał kandydatom zgłaszać się do patrona szkoły, właściciela dóbr Wilkensa, mieszkającego w Sypniewie. W innych drukach to nazwisko ma pisownię Wilckens. Powiatu ogłoszenie nie podaje, ale nazwisko pasuje do naszej wsi. Kupił majątek najpewniej po styczniu 1876 roku, bo wtedy jeszcze tu, w Bińczu, zmarła żona Franza von Zitzewitza. Umowy nie znamy. Księga adresowa z 1885 roku zapisuje przy Bińczu jeszcze nazwisko von Zitzewitz. Takie księgi drukowano jednak często z nieaktualnych wykazów. [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280) [58](https://archive.org/details/17524144128888bsb-11654085)
 
+Hans Wilckens zdał w 1879 roku maturę w Chojnicach. Nie był tam uczniem, przystąpił tylko do egzaminu. Czy to on kupił majątek przed 1881 rokiem, czy ktoś z jego rodziny, nie wiemy. W 1886 roku w spisie dawnych maturzystów zapisano go już jako właściciela dóbr w Bińczu. [331](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n46)
+
 Ktoś z rodziny von Zitzewitz mieszkał jednak we wsi nadal. 1 września 1887 roku pani von Zitzewitz z Bińcza ogłosiła, że wydzierżawi owoce ze swojego ogrodu. Chętni mieli przyjść do niej osobiście. [306](https://bibliotekacyfrowa.eu/Content/84195/90165.pdf#page=4) Imienia nie podała.
 
 27 października 1883 roku podporucznik rezerwy Hans Wilkens z Bärenwalde zawarł umowę majątkową z narzeczoną, panną Emmy Langner z Iłowa. Katalog rezydencji podaje, że pałac wzniosła w 1884 roku rodzina Wilkens. Dokumentu budowy nie znamy, ale data pasuje do ślubu. W grudniu 1886 roku Wilkens został zastępcą naczelnika obwodu urzędowego Łoża, a w październiku 1887 roku naczelnikiem na sześć lat. [70](https://archive.org/details/pbc.gda.pl.Nr_52_72952) [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze) [74](https://archive.org/details/pbc.gda.pl.Nr_050_75704) [53](http://www.territorial.de/pommern/schlocha/loosen.htm)
@@ -2722,6 +2724,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 330. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    Königliches Statistisches Bureau, Berlin 1874. S. 486–487, nr 100 „Bärenwalde”: 377 osób, 32 domy, 120 urodzonych na miejscu; w 1867 roku 411 osób. Części w przypisie. — Odczyt ze skanu · XII 2026
+
+331. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1886](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n46) · DE  
+   S. 52, rok 1879: „*Hans Wilckens, ev., Rittergutsbesitzer in Bärwalde Kr. Schlochau”. Gwiazdka oznacza maturzystę spoza szkoły. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
