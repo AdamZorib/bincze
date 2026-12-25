@@ -48,7 +48,7 @@ Zajrzeliśmy do tej księgi. W sierpniu 1408 roku wielki mistrz Ulrich von Jungi
 
 Odpowiedź na pytanie z tytułu jest krótka. Według nauczyciela Priebego dokument był w Bińczu jeszcze na kilka lat przed 1884 rokiem. Potem ślad się urywa. Żaden z historyków, którzy o nim pisali, nie znał jego treści. Sam artykuł Priebego też jej nie podaje i nie wymienia roku. Autor dodaje tylko, że zaginął również dokument dla sąsiedniego Hohenwalde. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-Nie było też gdzie szukać odpisu. Stare księgi zamku w Człuchowie zaginęły, także ta zwana czerwoną. Benwitz powtórzył za starszym dziennikiem, że w 1721 roku księżna Anna Radziwiłłowa kazała zabrać zamkowe archiwum w czterech skrzyniach do Białej. Na miejscu została tylko księga zielona, z odpisami z pierwszej połowy XVII wieku. [325](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=25)
+Nie było też gdzie szukać odpisu. Stare księgi zamku w [Człuchowie](https://adamzorib.github.io/czluchow/) zaginęły, także ta zwana czerwoną. Benwitz powtórzył za starszym dziennikiem, że w 1721 roku księżna Anna Radziwiłłowa kazała zabrać zamkowe archiwum w czterech skrzyniach do Białej. Na miejscu została tylko księga zielona, z odpisami z pierwszej połowy XVII wieku. [325](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=25)
 
 ![Zaginiony przywilej z 1342 roku](assets/beer.webp)
 
