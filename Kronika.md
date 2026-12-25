@@ -737,6 +737,10 @@ Pierwszy numer dziennika szczecińskiej dyrekcji kolei wyszedł 1 września 1945
 
 Poczta działała najpóźniej 1 stycznia 1948 roku. Była to agencja najniższego, trzeciego stopnia, otwarta od ósmej do piętnastej. Listy przywożono pociągiem z linii Chojnice–Szczecinek. [262](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0)
 
+### Kartka z wyrokiem
+
+21 maja 1946 roku partyzanci majora Zygmunta Szendzielarza „Łupaszki” wracali z Bobolic. Walczyli z władzą komunistyczną. Wieźli dwóch ludzi z tamtejszej placówki Urzędu Bezpieczeństwa. Na krótkim postoju między [Olszanowem](https://adamzorib.github.io/olszanowo/#maj46) a Bińczem obu rozstrzelali. Przy ciałach zostawili kartkę z wyrokiem „za zdradę Narodu Polskiego”. Jedne dokumenty nazywają zabitych referentami, inne wartownikami. [332](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
+
 ### Z jedną walizką
 
 Czesław Badziński przyjechał do Bińcza 7 września 1946 roku. Tę datę pamiętał dokładnie. Od 1939 roku był w niewoli. Wcześniej osiadł tu jego ojciec, bo gospodarstwo pod Tucholą spłonęło. „Przyjeżdżam, patrzę, Bińcze wieś ładna, od razu mi się tu spodobało” – opowiadał po latach dziennikarzowi. On miał jedną walizkę i żona jedną. Dom był pusty, a ziemia zaniedbana. Rok później ojciec zmarł i syn przejął gospodarstwo. [242](http://bibliotekacyfrowa.eu/Content/1902/Image001.pdf#page=9)
@@ -1289,6 +1293,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1 IX 1945** — Dyrektor kolei w Szczecinie chwali załogę stacji w Bińczu za odbudowę. [261](https://polona.pl/preview/9fc057af-0072-47e0-83e8-9d77d3426e58)
 
 **24 II 1946** — Poświęcenie dawnego zboru na kościół katolicki. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze)
+
+**21 V 1946** — Partyzanci „Łupaszki” rozstrzeliwują dwóch ludzi z Urzędu Bezpieczeństwa między Olszanowem a Bińczem. [332](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
 
 **7 IX 1946** — Czesław Badziński przyjeżdża do Bińcza. Później będzie tu sołtysem. [242](http://bibliotekacyfrowa.eu/Content/1902/Image001.pdf#page=9)
 
@@ -2727,6 +2733,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 331. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1886](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n46) · DE  
    S. 52, rok 1879: „*Hans Wilckens, ev., Rittergutsbesitzer in Bärwalde Kr. Schlochau”. Gwiazdka oznacza maturzystę spoza szkoły. — Odczyt ze skanu · XII 2026
+
+332. [Tomasz Łabuszewski, Oddziały partyzanckie 5 Brygady Wileńskiej AK na Pomorzu, Warmii i Mazurach 1945–1947](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf) · PL  
+   Instytut Pamięci Narodowej, Warszawa–Jedwabno 2017, s. 27: przejazd szwadronu 21 V 1946 roku i śmierć dwóch funkcjonariuszy między Olszanowem a Bińczem. — Opracowanie historyka · odczyt · XII 2026
 
 ## O opracowaniu
 
