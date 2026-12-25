@@ -739,7 +739,7 @@ Poczta działała najpóźniej 1 stycznia 1948 roku. Była to agencja najniższe
 
 ### Kartka z wyrokiem
 
-21 maja 1946 roku partyzanci majora Zygmunta Szendzielarza „Łupaszki” wracali z Bobolic. Walczyli z władzą komunistyczną. Wieźli dwóch ludzi z tamtejszej placówki Urzędu Bezpieczeństwa. Na krótkim postoju między [Olszanowem](https://adamzorib.github.io/olszanowo/#maj46) a Bińczem obu rozstrzelali. Przy ciałach zostawili kartkę z wyrokiem „za zdradę Narodu Polskiego”. Jedne dokumenty nazywają zabitych referentami, inne wartownikami. [332](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
+21 maja 1946 roku partyzanci majora Zygmunta Szendzielarza „Łupaszki” wracali z Bobolic. Walczyli z władzą komunistyczną. Wieźli dwóch ludzi z tamtejszej placówki Urzędu Bezpieczeństwa. Na krótkim postoju między [Olszanowem](https://adamzorib.github.io/olszanowo/#maj46) a Bińczem obu rozstrzelali. Przy ciałach zostawili kartkę z wyrokiem „za zdradę Narodu Polskiego”. Jedne źródła nazywają zabitych referentami, inne wartownikami. [332](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
 
 ### Z jedną walizką
 
