@@ -1218,13 +1218,13 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **VII 1887** — W stawie znaleziono beczkę z ołowianymi dzbanami i mosiężną misą. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72202791)
 
-**17–24 VIII 1887** — Botanik Robert Caspary mieszka w Bińczu u właściciela dóbr Wilckensa. [20](https://archive.org/details/schriftenderphys29phys/page/n102/mode/1up)
-
 **17 VII 1887** — Zjazd pszczelarzy z całego powiatu w Bińczu. [304](https://bibliotekacyfrowa.eu/Content/84161/90129.pdf#page=3)
 
-**VII–VIII 1888** — Botanik Taubert widzi pniaki po wyciętych lasach bukowych na północ od wsi. [247](https://archive.org/details/schriftender718881889natu/page/n504/mode/2up)
+**17–24 VIII 1887** — Botanik Robert Caspary mieszka w Bińczu u właściciela dóbr Wilckensa. [20](https://archive.org/details/schriftenderphys29phys/page/n102/mode/1up)
 
 **27 V 1888** — Linia przerwana po powodzi. Podróżnych wozi omnibus. [250](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690229/page/n2/mode/2up)
+
+**VII–VIII 1888** — Botanik Taubert widzi pniaki po wyciętych lasach bukowych na północ od wsi. [247](https://archive.org/details/schriftender718881889natu/page/n504/mode/2up)
 
 **V 1889** — W jeziorze koło Skowarnek znaleziono ciało Bösego, robotnika z lasu koło Bińcza. [166](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72208823/page/n1/mode/1up)
 
@@ -1330,11 +1330,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1970** — Rolnicy uprawiają w Bińczu 305 z 613 hektarów ziemi ornej. [314](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
+**12 VII 1971** — PGR Bińcze gości naradę wszystkich państwowych gospodarstw powiatu człuchowskiego. [318](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71034)
+
 **29 IX 1971** — Bińcze przechodzi z gromady Barkowo do gromady Czarne. [119](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
 **9 X 1971** — Pracownik PGR Bińcze opowiada gazecie o nowych domach bez wody i o zimnej szkole. [297](https://bibliotekacyfrowa.eu/Content/71270/PDF/77398-0001.pdf#page=3)
-
-**12 VII 1971** — PGR Bińcze gości naradę wszystkich państwowych gospodarstw powiatu człuchowskiego. [318](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71034)
 
 **9 XII 1972** — Uchwała tworzy gminę Czarne z Bińczem jako jednym z sołectw. [120](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
 
@@ -1388,9 +1388,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **I 2010** — Parafia w Bińczu ma 1798 wiernych. [272](https://bibliotekacyfrowa.eu/Content/82605/89606.pdf#page=6)
 
-**30 VI 2010** — Ostatni dzień poczty w Bińczu. Zastępuje ją pocztowóz. [295](https://bibliotekacyfrowa.eu/Content/82633/89804.pdf#page=4)
-
 **9 IV 2010** — Bińcze w cyklu „Sołectwo pod lupą”: 519 mieszkańców i budowa nowej świetlicy. [296](https://bibliotekacyfrowa.eu/Content/82621/89616.pdf#page=9)
+
+**30 VI 2010** — Ostatni dzień poczty w Bińczu. Zastępuje ją pocztowóz. [295](https://bibliotekacyfrowa.eu/Content/82633/89804.pdf#page=4)
 
 **2015** — W szkole czworo uczniów. [189](https://bip.czarne.pl/dokumenty/2813)
 
