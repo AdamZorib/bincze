@@ -677,15 +677,29 @@ W sierpniu 1912 roku parafia dostała nowego duchownego. Pastor Krickau z Schape
 
 Kiedy Biernatka oddzieliła się od Bińcza? Gmina wskazuje rok 1929, atlas dziedzictwa ewangelickiego rok 1928, a gminny program opieki nad zabytkami pisze, że była folwarkiem Bińcza do 1800 roku. Urzędową granicę przesunięto wcześniej. 29 grudnia 1883 roku majątek przy hucie przyłączono do obszaru Raciniewo. [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248) Dlatego zapewne w 1903 roku wydawca księgi adresowej przypisywał Bärenwalder Glashütte do Raciniewa. Przy nazwach pochodzących od huty trzeba za każdym razem sprawdzić, czy mowa o własności, granicach jednostki urzędowej czy o osadzie. [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [15](https://bip.czarne.pl/dokumenty/2671) [23](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) [50](https://adamzorib.github.io/biernatka/)
 
-W 1930 roku, według gminnej kroniki, majątek w Bińczu rozparcelowano i powstały gospodarstwa chłopskie. Urzędowe kalendarium obwodu Łoża notuje następny krok: 1 stycznia 1931 roku obszar dworski Bińcze stał się gminą wiejską. Ze wszystkich obszarów dworskich obwodu przetrwał najdłużej. [4](https://czarne.pl/solectwo-bincze.html) [53](http://www.territorial.de/pommern/schlocha/loosen.htm)
+Gminna kronika pisze, że majątek w Bińczu rozparcelowano w 1930 roku i powstały gospodarstwa chłopskie. Niemieckie gazety pokazują, że zaczęto wcześniej, najpóźniej jesienią 1928 roku. [341](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GW4RY67V3ECHTF6UTEJ3Z3MMJZ2VRFLF?issuepage=1) [342](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OJ2TI3U5EKZRTV7CFCXWRJ4CLF5VPNUJ?issuepage=9) Urzędowe kalendarium obwodu Łoża notuje następny krok: 1 stycznia 1931 roku obszar dworski Bińcze stał się gminą wiejską. Ze wszystkich obszarów dworskich obwodu przetrwał najdłużej. [4](https://czarne.pl/solectwo-bincze.html) [53](http://www.territorial.de/pommern/schlocha/loosen.htm)
 
 Podział nie objął wszystkiego. Tak pisze książka dawnych mieszkańców powiatu, wydana w Kilonii w 1976 roku. Od 1930 roku przeważały jednak w Bińczu małe gospodarstwa. Gmina miała 1958 hektarów i 101 gospodarstw domowych. [328](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland)
 
-Skutki widać na mapie z lat 1934–1935. Przy drogach wychodzących ze wsi na północny wschód i południowy zachód oraz na jej południowym krańcu stoją rzędy jednakowych zagród. Tak zwykle wyglądają na mapach gospodarstwa osadnicze. W Szczecinie zachowały się opisy dwóch tomów akt dotyczących gospodarstw rentowych, czyli spłacanych w rocznych ratach, z lat 1927–1937 oraz 1937–1942. Mogą pomóc w ustaleniu, komu przypadły poszczególne działki. [34](http://igrek.amzp.pl/details.php?id=7233) [32](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=12&_Seria_delta=60&_Seria_id_serii=382736&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+### Osadnicy z Westfalii
 
-O podziale mówiono też w Reichstagu. 25 czerwca 1930 roku komunistyczny poseł Putz nazwał Bińcze i Domisław „wzorcowymi osiedlami” założonymi latem 1929 roku. Osadnicy wprowadzali się od sierpnia do października. W maju 1930 roku mieli mu powiedzieć, że najchętniej zapytaliby kogoś, ile im zapłaci, żeby mogli wrócić do domu. Obiecano im ziemię pod koniczynę i dwukośne łąki, a zastali, według posła, lotny piasek i pokrzywy. Putz atakował rządową politykę osadniczą i nie rozdzielał, co widział w której wsi. Rok założenia, 1929, jest o rok wcześniejszy niż w gminnej kronice. [221](https://www.digitale-sammlungen.de/de/view/bsb00000112?page=575)
+Skąd przyjechali nowi gospodarze? Mówią o tym gazety z drugiego końca Niemiec. W listopadzie 1928 roku dzielony majątek obejrzało jedenastu kandydatów na osadników spod Bocholtu i Borken w Westfalii. Prowadził ich Hügging z Hemden. Wszyscy postanowili osiąść tu razem. Na Wielkanoc 1929 roku przyjechało następnych dwudziestu pięciu. Dwunastu zdecydowało się na miejscu. Byli głównie z okolic Münsteru i Paderborn. Potem zgłosiło się jeszcze sześciu. W maju wolnych było już tylko dziesięć do dwunastu pełnych gospodarstw. Mniejsze, na jednego konia, były wszystkie zajęte. [342](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OJ2TI3U5EKZRTV7CFCXWRJ4CLF5VPNUJ?issuepage=9)
+
+![„Landwirtschaftliche Existenzgründung”](assets/osadnicy1929.webp)
+
+Po polsku: jak założyć gospodarstwo. Gazeta z Büren koło Paderborn zachęca do osiedlenia się w Bińczu, 25 maja 1929 roku. [342](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OJ2TI3U5EKZRTV7CFCXWRJ4CLF5VPNUJ?issuepage=9)
+
+Ile to kosztowało? Ziemię w Bińczu i Domisławiu dzieliła spółka „Grenzmark-Siedlung”. Jedna gazeta podaje jej adres w Berlinie, inna w Pile. [341](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GW4RY67V3ECHTF6UTEJ3Z3MMJZ2VRFLF?issuepage=1) [343](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H22HKZCYVCJFV6LKKLMUL2BATP5ANBRH?issuepage=15) W listopadzie 1928 roku gazeta ze Stuttgartu podała jej warunki. Gospodarstwo miało średnio 80 mórg, czyli około 20 hektarów. Najpierw płaciło się 6000 marek, a za inwentarz jeszcze 4000. Przez trzy lata nie było żadnych opłat. Później osadnik miał płacić co roku 13 marek od morgi. [341](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GW4RY67V3ECHTF6UTEJ3Z3MMJZ2VRFLF?issuepage=1) W sierpniu 1929 roku ogłoszenie w innej gazecie wymieniało gospodarstwa po 60 do 70 mórg. Budowa była prawie skończona, a zboże na polu kupowało się razem z ziemią. [343](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H22HKZCYVCJFV6LKKLMUL2BATP5ANBRH?issuepage=15)
+
+Latem 1930 roku następna wycieczka jechała pociągiem dwanaście godzin. Wysiadła w [Wierzchowie](https://adamzorib.github.io/wierzchowo/) i jeszcze tego samego dnia chodziła po Bińczu. Osadnicy byli z okolic Münsteru i Oldenburga, a jeden znad dolnego Renu. Mówili, że są zadowoleni, choć początek jest trudny. Domy wyglądały jeszcze goło. Osadnicy prosili, żeby przyjechać za trzy lata, bo wtedy będzie tu wyglądać inaczej. Autor relacji chwalił gościnność i ziemię. Sam też postanowił się osiedlić, ale najpewniej w innym miejscu. Czekał dopiero na budowę domów, a w Bińczu osadnicy już mieszkali. [346](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3K2PSEND6UVKKLDMD4ECHOD6XJFKTJH?issuepage=14)
+
+W czerwcu 1930 roku, w tygodniu Zielonych Świątek, nowe osiedla objeżdżało także ośmiu księży. Siedmiu było z Westfalii, jeden znad dolnego Renu. Towarzyszył im prałat Kaller z Piły, zwierzchnik tutejszych katolików. Byli w [Barkowie](https://adamzorib.github.io/barkowo/), w Bińczu i w [Sąpolnie](https://adamzorib.github.io/sapolno/). [345](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3IY5K7M673QAELYK5DXCIUOTSKQ7KEM7?issuepage=5) Pamiętajmy, kto to pisał. Gazety drukowały relacje, które miały zachęcić następnych. Urzędy popierały też osiedlanie Niemców blisko polskiej granicy. [341](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GW4RY67V3ECHTF6UTEJ3Z3MMJZ2VRFLF?issuepage=1) Przeciwnik rządu widział tę samą wieś inaczej.
+
+O podziale mówiono też w Reichstagu. 25 czerwca 1930 roku komunistyczny poseł Putz nazwał Bińcze i Domisław „wzorcowymi osiedlami” założonymi latem 1929 roku. Osadnicy wprowadzali się od sierpnia do października. W maju 1930 roku mieli mu powiedzieć, że najchętniej zapytaliby kogoś, ile im zapłaci, żeby mogli wrócić do domu. Obiecano im ziemię pod koniczynę i dwukośne łąki, a zastali, według posła, lotny piasek i pokrzywy. Mówił też o opłatach. Obiecywano 14,10 marki rocznie od morgi, a w umowie miało być 17,80. Putz atakował rządową politykę osadniczą i nie rozdzielał, co widział w której wsi. Rok 1929 zgadza się z gazetami, bo w sierpniu budowa była prawie skończona. [221](https://www.digitale-sammlungen.de/de/view/bsb00000112?page=575)
 
 Dwa ogłoszenia z tygodnika „Ostland” pokazują wieś w chwili podziału. 8 grudnia 1929 roku założono w Baerenwalde koło Deutscher Ostbund, organizacji Niemców z ziem utraconych po 1918 roku. Wstąpiło trzynaście osób, a przewodniczącym został zarządca gorzelni. Gorzelnia zatem jeszcze pracowała. We wrześniu 1930 roku wystawiono na sprzedaż działkę młyńską: dwa domki, stajnię, młyn elektryczny ze stacją transformatorową, dwie i pół morgi roli i pół morgi łąki, za 18 000 marek. W 1789 roku Goldbeck zanotował tu młyn wodny. Nie wiadomo, czy oba opisy dotyczą tego samego budynku. [101](https://archive.org/details/dlibra.bibliotekaelblaska.pl.03.11288304) [102](https://archive.org/details/dlibra.bibliotekaelblaska.pl.38.13753026) [12](https://archive.org/details/10000859bsb/page/n159/mode/1up)
+
+Skutki widać na mapie z lat 1934–1935. Przy drogach wychodzących ze wsi na północny wschód i południowy zachód oraz na jej południowym krańcu stoją rzędy jednakowych zagród. Tak zwykle wyglądają na mapach gospodarstwa osadnicze. W Szczecinie zachowały się opisy dwóch tomów akt dotyczących gospodarstw rentowych, czyli spłacanych w rocznych ratach, z lat 1927–1937 oraz 1937–1942. Mogą pomóc w ustaleniu, komu przypadły poszczególne działki. [34](http://igrek.amzp.pl/details.php?id=7233) [32](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=12&_Seria_delta=60&_Seria_id_serii=382736&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 Co powstało w miejsce jednego gospodarstwa dworskiego, pokazuje księga adresowa z 1939 roku. W wykazie spółdzielni powiatu pięć ma siedzibę w Bärenwalde: zaopatrzenia i zbytu, gorzelnicza, elektryczna, wodociągowa oraz płatkarnia ziemniaczana dla całego powiatu. Gorzelnię i wodociąg, które kiedyś należały do dworu, prowadzili teraz wspólnie gospodarze. [110](https://archive.org/details/PommerschesAdressbuecher)
 
@@ -697,11 +711,31 @@ Fragment arkusza Ruthenberg z uzupełnieniami z 1935 roku. U dołu Bärenwalde. 
 
 Ten sam arkusz w powiększeniu. Po wschodniej stronie głównej drogi park i podpis Gut, czyli majątek. Naprzeciw, po stronie zachodniej, kościół. Przy drodze wychodzącej ze wsi na zachód dwa pola z krzyżami: cmentarze. Na południu wsi rząd jednakowych zagród. [34](http://igrek.amzp.pl/details.php?id=7233)
 
-Katalog pałaców wiąże rok 1930 z zakupem rezydencji przez zgromadzenie zakonne. Ten sam rok podaje gminny program opieki nad zabytkami: dwór sprzedano wtedy Kościołowi. Początek domu zakonnego źródła datują różnie. Gmina pisze o styczniu 1938 roku, atlas dziedzictwa ewangelickiego o 1 października 1938 roku. Zakup nieruchomości i uruchomienie domu mogły dzielić lata. Aktu kupna nie znamy. Dom należał do wschodnioniemieckiej prowincji Misjonarzy Świętej Rodziny. [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze) [15](https://bip.czarne.pl/dokumenty/2671) [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436)
+### Zakonnicy kupują pałac
 
-Historyk seminarium pisze, że w czasie wojny w budynku mieściła się Hitlerjugend. Urzędowa książka telefoniczna Rzeszy na 1942 rok notuje jednak pod centralą w Barkowie abonenta „Missionshaus-Cor Jesu, Bärenwalde”, numer 23. Dom misyjny figurował więc pod własną nazwą jeszcze w trzecim roku wojny. Obie wiadomości da się pogodzić, jeśli budynek zajęto później albo tylko w części. To domysł. [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436) [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
+4 lutego 1930 roku gazeta z Saksonii podała, że pałac w Bińczu przeszedł na własność zgromadzenia Świętej Rodziny z Wanne-Eickel w Westfalii. Zakonnicy chcieli tu otworzyć szkołę dla przyszłych misjonarzy. Pierwsi mieli przyjechać w najbliższych tygodniach. [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6SKPQZ4K52NXO6QAIJVL2SDV2WWNET6?issuepage=7) Uczestnik letniej wycieczki pisał już o szkole misyjnej w dawnym pałacu. Dzięki niej osadnicy mieli swój kościół w środku wsi. Dotychczasowy kościół w Bińczu był ewangelicki. Pomylił tylko zakony, bo napisał o „białych ojcach”. [346](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3K2PSEND6UVKKLDMD4ECHOD6XJFKTJH?issuepage=14)
 
-W 1914 roku Bärenwalde miało własną sieć z jedenastoma numerami. W 1942 roku trzeba go szukać pod centralą w Barkowie. Pięć wpisów ma tam dopisek Bärenwalde: gospoda Emila Reddiesa, dom misyjny, ekspedycja towarowa kolei, mleczarnia Heinricha Feuerbacha i leśniczówka. Inni mieszkańcy wsi mogli figurować bez dopisku, więc liczby telefonów z obu lat nie da się porównać. [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610) [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
+![Pałac zmienia właściciela](assets/misja1930.webp)
+
+Wiadomość z 4 lutego 1930 roku: „Das Schloß … ist in den Besitz der Ordensgesellschaft von der hl. Familie … übergegangen”. Po polsku: pałac przeszedł na własność zgromadzenia Świętej Rodziny. [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6SKPQZ4K52NXO6QAIJVL2SDV2WWNET6?issuepage=7)
+
+Rok 1930 podają też katalog pałaców i gminny program opieki nad zabytkami. Początek domu zakonnego źródła datują jednak różnie. Gmina pisze o styczniu 1938 roku, atlas dziedzictwa ewangelickiego o 1 października 1938 roku. Skąd ta różnica, nie wiemy. Aktu kupna nie znamy. Dom należał do wschodnioniemieckiej prowincji Misjonarzy Świętej Rodziny. [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze) [15](https://bip.czarne.pl/dokumenty/2671) [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436)
+
+Historyk seminarium pisze, że w czasie wojny w budynku mieściła się Hitlerjugend. Urzędowa książka telefoniczna Rzeszy na 1942 rok notuje jednak pod centralą w Barkowie abonenta „Missionshaus-Cor Jesu, Bärenwalde”, numer 23. Dom misyjny figurował więc pod własną nazwą jeszcze w trzecim roku wojny. Obie wiadomości da się pogodzić, jeśli zajęto tylko część budynku. To domysł. O Hitlerjugend w Bińczu mówi też list z marca 1941 roku. [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436) [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
+
+### List chłopców z Hanoweru
+
+W czasie wojny dzieci z miast zagrożonych bombami wysyłano na wieś. Młodsze trafiały do rodzin, a starsi uczniowie do obozów. Obozem kierował nauczyciel, a poza lekcjami rządziła Hitlerjugend. [347](https://de.wikipedia.org/wiki/Kinderlandverschickung) Taki obóz był w Bińczu. W marcu 1941 roku mieszkało w nim 31 chłopców z Hanoweru. Trzech z nich, po dwanaście i trzynaście lat, napisało do gazety w swoim mieście. [348](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ALUFLI4FBB2ZPNMNKMWB2542FX2QVITT?issuepage=6)
+
+Opisali niedzielę 16 marca. Był to państwowy dzień pamięci poległych żołnierzy. [349](https://de.wikipedia.org/wiki/Heldengedenktag) O ósmej obudził ich gwizdek. Umyli się w zimnej wodzie, posłali łóżka i zamietli sypialnię, bo grupa dostawała za nieporządek punkty karne. Przed śniadaniem był apel przy fladze. Na śniadanie dostali zupę mleczną i po dwie kromki z masłem. Na obiad był rosół z makaronem, mięso, ziemniaki i kapusta. Po południu poszli pod pomnik poległych we wsi. Razem z weteranami poprzedniej wojny złożyli dwa wieńce. [348](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ALUFLI4FBB2ZPNMNKMWB2542FX2QVITT?issuepage=6)
+
+Potem czekała ich niespodzianka. Poszli do żwirowni, godzinę drogi, szukać skamieniałości. Prawie wszyscy kładli się na brzuchu. Wkrótce jeden zawołał: „Mam jedną!”. Znaleźli dużo skamieniałych muszli. O dziewiątej wieczorem zaczynała się cisza nocna. [348](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ALUFLI4FBB2ZPNMNKMWB2542FX2QVITT?issuepage=6)
+
+Chłopcy piszą, że bardzo im się tu podoba. O bombach nie ma ani słowa. List podpisał też opiekun z Hitlerjugend, a gazety kontrolowało wtedy państwo. [348](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ALUFLI4FBB2ZPNMNKMWB2542FX2QVITT?issuepage=6) W jakim domu mieszkali, chłopcy nie napisali. Dom miał piętro, sypialnie, jadalnię i park. To najpewniej dawny pałac. Historyk seminarium pisze, że w czasie wojny była w nim Hitlerjugend. [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436)
+
+### Telefony w Bińczu
+
+W 1914 roku Bärenwalde miało własną sieć z jedenastoma numerami. W 1942 roku trzeba go szukać pod centralą w Barkowie. Pięć wpisów ma tam dopisek Bärenwalde: gospoda Emila Reddiesa, dom misyjny, ekspedycja towarowa kolei, mleczarnia Heinricha Feuerbacha i leśniczówka. Inni mieszkańcy wsi mogli figurować bez dopisku, więc liczby telefonów z obu lat nie da się porównać. [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610) [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
 
 Od 1 marca 1928 roku do Bińcza można było zadzwonić z Krakowa. Krakowska gazeta wydrukowała listę niemieckich miejscowości, z którymi miasto dostało połączenie. Obok Hanoweru i Duisburga było na niej kilkanaście nazw z okolic Człuchowa, wśród nich Bärenwalde, Domslaff i Loosen, czyli Bińcze, Domisław i Łoża. Dlaczego wybrano akurat te miejsca, gazeta nie wyjaśnia. [244](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS001737_1928_058/page/n12/mode/1up)
 
@@ -855,7 +889,7 @@ Od 1 stycznia 1972 roku rolnicy indywidualni z Bińcza mieli płacić obniżony 
 
 W lutym 1958 roku misjonarze założyli w Bińczu niższe seminarium duchowne. Zgłaszali się dorośli, którzy chcieli studiować teologię, lecz brakowało im matury. W murowanym, dwupiętrowym budynku było siedemnaście pomieszczeń, w tym pięć dużych sal i kaplica. Na codzienną mszę przychodzili również mieszkańcy wsi. [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436)
 
-Autor opracowania nie nazywa tego budynku pałacem. Że chodzi o dawny dwór, wynika z zestawienia z gminnym programem opieki nad zabytkami, według którego dwór służył kolejno jako siedziba zakonu, internat i szkoła. W 1961 roku zakon zalegał za niego z czynszem. Do kogo budynek wtedy formalnie należał, tego nie ustaliliśmy. [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436) [15](https://bip.czarne.pl/dokumenty/2671)
+Autor opracowania nie nazywa tego budynku pałacem. Że chodzi o dawny dwór, wynika z zestawienia z gminnym programem opieki nad zabytkami, według którego dwór służył kolejno jako siedziba zakonu, internat i szkoła. Potwierdza to gazeta z 1930 roku, bo pisze, że zakon dostał pałac. [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6SKPQZ4K52NXO6QAIJVL2SDV2WWNET6?issuepage=7) W 1961 roku zakon zalegał za niego z czynszem. Do kogo budynek wtedy formalnie należał, tego nie ustaliliśmy. [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436) [15](https://bip.czarne.pl/dokumenty/2671)
 
 Dekret erekcyjny seminarium się nie zachował. W planie Służby Bezpieczeństwa ze stycznia 1960 roku mowa o 42 alumnach. Na miejscu uczyli się tylko historii Kościoła. Po południu jeździli do szkół wieczorowych w Człuchowie i Szczecinku, do klas dziesiątej i jedenastej. To był słaby punkt całego przedsięwzięcia. Kiedy ministerstwo zażądało od uczniów szkół wieczorowych zaświadczeń o zatrudnieniu, seminarzyści nie mieli czego przedstawić. [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436)
 
@@ -1288,13 +1322,21 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **VII 1928** — Pracownika do mleczarni szuka zarząd majątku. [153](https://archive.org/details/molkereizeitung422unse/page/n173/mode/1up)
 
-**1930** — Parcelacja dóbr według historii sołectwa. [4](https://czarne.pl/solectwo-bincze.html)
+**XI 1928** — Jedenastu kandydatów na osadników z Westfalii ogląda dzielony majątek. [342](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OJ2TI3U5EKZRTV7CFCXWRJ4CLF5VPNUJ?issuepage=9)
+
+**VIII–X 1929** — Według posła Putza osadnicy wprowadzają się do nowych domów. [221](https://www.digitale-sammlungen.de/de/view/bsb00000112?page=575)
+
+**4 II 1930** — Gazeta: pałac przeszedł na własność zakonu. [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6SKPQZ4K52NXO6QAIJVL2SDV2WWNET6?issuepage=7)
+
+**1930** — Według historii sołectwa podział dóbr. Gazety pokazują, że zaczął się najpóźniej w 1928 roku. [4](https://czarne.pl/solectwo-bincze.html)
 
 **1 I 1931** — Obszar dworski Bińcze staje się gminą wiejską. [53](http://www.territorial.de/pommern/schlocha/loosen.htm)
 
-**1938** — W dawnym dworze powstaje dom Misjonarzy Świętej Rodziny. [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
+**1938** — Według gminy i atlasu dziedzictwa ewangelickiego w pałacu otwarto dom Misjonarzy Świętej Rodziny. Pałac mieli od 1930 roku. [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6SKPQZ4K52NXO6QAIJVL2SDV2WWNET6?issuepage=7) [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
 **25 IV 1939** — Plac kościelny i dwie lipy z Bińcza trafiają na listę pomników przyrody. [254](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=167)
+
+**III 1941** — Chłopcy z Hanoweru piszą list z obozu w Bińczu. [348](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ALUFLI4FBB2ZPNMNKMWB2542FX2QVITT?issuepage=6)
 
 **1942** — Książka telefoniczna notuje dom misyjny, mleczarnię i gospodę. [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
 
@@ -1518,6 +1560,10 @@ Spis z 2 grudnia 1895 roku pokazuje, gdzie ci ludzie mieszkali. Było ich 330 w 
 
 **Herman von dem Walde** — Odbiorca dziewięciu włók w Olszanowie w 1376 roku.
 
+**Hügging** — Z Hemden w Westfalii. W listopadzie 1928 roku przywiózł pierwszą grupę kandydatów na osadników.
+
+**Kaller, Maximilian** — Prałat z Piły, w latach 1926–1930 zwierzchnik tutejszych katolików.
+
 **Kaul** — Nadinspektor dóbr, 1894.
 
 **Koch, Rudolph (od 1908 von)** — Członek zarządu Deutsche Banku, konsul i właściciel dóbr najpóźniej od 1908 roku.
@@ -1547,6 +1593,8 @@ Spis z 2 grudnia 1895 roku pokazuje, gdzie ci ludzie mieszkali. Było ich 330 w 
 **Priebe, Georg** — Podoficer, na liście poległych z czerwca 1918 roku.
 
 **Priebe, Paul** — Ur. 21 VII 1856. Nauczyciel i badacz historii miejscowej. Prawdopodobny autor notatki z 1884 roku.
+
+**Putz** — Poseł komunistyczny. W czerwcu 1930 roku mówił w Reichstagu o osadnikach w Bińczu i Domisławiu.
 
 **Słowikowski, Antoni** — Pierwszy powojenny naczelnik poczty w Bińczu. W kwietniu 2000 roku wypowiadał się o znalezisku przy szkole.
 
@@ -1659,7 +1707,7 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Pomóc
 
 15. Książka Tadeusza Gasztolda o roku 1945 na Pomorzu Zachodnim, wydana w Koszalinie w 1976 roku. Może być źródłem gminnych wiadomości o jeńcach i lotnisku. Nie jest dostępna w sieci. [4](https://czarne.pl/solectwo-bincze.html)
 
-16. Akt kupna dworu przez Misjonarzy Świętej Rodziny. Źródła podają 1930 albo 1938 rok. [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze) [4](https://czarne.pl/solectwo-bincze.html) [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
+16. Akt kupna dworu przez Misjonarzy Świętej Rodziny. Gazeta z 4 lutego 1930 roku pisze, że pałac już zmienił właściciela. [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6SKPQZ4K52NXO6QAIJVL2SDV2WWNET6?issuepage=7) Inne źródła podają 1930 albo 1938 rok. [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze) [4](https://czarne.pl/solectwo-bincze.html) [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
 
 17. Wyładunek transportów akcji „Wisła” na stacji Bińcze w maju 1947 roku. Znamy tylko urywek wykazu z wydawnictwa źródłowego z 1993 roku. Pełna tabela pokaże wszystkie składy, liczbę osób i dni przyjazdu. [203](https://archive.org/details/akcjawisadokumen0000misi)
 
@@ -1735,7 +1783,7 @@ Im 18. Jahrhundert gehörte Bärenwalde den Familien von Weiher, von Somnitz und
 
 Durch die Heirat der Pauline von Brunn kam das Gut 1830 an Ernst von Zitzewitz († 1861). Ende 1883 wurde das Gut bei der alten Glashütte vom Gutsbezirk abgetrennt und zu Ruthenberg gelegt. Seit spätestens 1881 gehörte das Hauptgut Wilkens. Hans Wilckens starb am 23. Mai 1891, seine Witwe Emmy geb. Langner heiratete 1893 Paul Freiherr von der Goltz. Am 31. August 1899 meldete die Thorner Presse den Verkauf durch die Baronin an Rittmeister von Willisen für 525 000 Mark. Spätestens 1908 war Kommerzienrat Rudolph Koch in Berlin Besitzer. Von 1878 bis 1909 gehörte Koch dem Vorstand der Deutschen Bank an. Bei der Reichsbank war er Mitglied des Zentralausschusses. [129](https://www.deutsche-biographie.de/gnd136109608.html) Die Bahnstrecke Schlochau–Hammerstein wurde am 16. Januar 1878 eröffnet. Der Bahnhof liegt nordwestlich des Dorfes am Waldrand. [57](https://archive.org/details/gothaischesgenea1919goth) [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248) [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280) [82](https://archive.org/details/pbc.gda.pl.Nr_03_75094) [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_207_160978) [94](https://archive.org/details/archivfurstammun10rheu) [17](https://www.bahnstatistik.de/Direktionen/RBD_Danzig.htm)
 
-Die Volkszählung vom 16. Juni 1925 ergab für den Gutsbezirk Bärenwalde 422 Einwohner in 80 Haushalten. Zum Bezirk gehörten auch der Bahnhof, das Forsthaus, Neubergen und Zehnruthen. Am 1. Januar 1931 wurde der Gutsbezirk in eine Landgemeinde umgewandelt. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [53](http://www.territorial.de/pommern/schlocha/loosen.htm)
+Die Volkszählung vom 16. Juni 1925 ergab für den Gutsbezirk Bärenwalde 422 Einwohner in 80 Haushalten. Zum Bezirk gehörten auch der Bahnhof, das Forsthaus, Neubergen und Zehnruthen. Spätestens seit Herbst 1928 wurde das Gut in Bauernstellen aufgeteilt. Viele Siedler kamen aus Westfalen und Oldenburg. Anfang 1930 ging das Schloss an die Missionare von der Heiligen Familie über. [341](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GW4RY67V3ECHTF6UTEJ3Z3MMJZ2VRFLF?issuepage=1) [342](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OJ2TI3U5EKZRTV7CFCXWRJ4CLF5VPNUJ?issuepage=9) [346](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3K2PSEND6UVKKLDMD4ECHOD6XJFKTJH?issuepage=14) [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6SKPQZ4K52NXO6QAIJVL2SDV2WWNET6?issuepage=7) Am 1. Januar 1931 wurde der Gutsbezirk in eine Landgemeinde umgewandelt. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [53](http://www.territorial.de/pommern/schlocha/loosen.htm)
 
 Für die Familienforschung sind die evangelische Gemeinde Elsenau, zwischen etwa 1826 und 1853 Schlochau, die katholische Pfarrei Heinrichswalde und das Standesamt Loosen wichtig, um 1905 bis 1912 auch Gotzkau. Ein evangelisches Kirchenbuch für Bärenwalde aus den Jahren 1902–1926 liegt im Diözesanarchiv in Koszalin unter der Signatur 1. Die älteren Bücher gelten als verloren. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [47](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=600) [49](https://czasopisma.kul.pl/index.php/abmk/article/view/18379) [48](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [28](https://www.meyersgaz.org/place/10108074)
 
@@ -2772,6 +2820,33 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 340. [Der Gesellige, nr 229 z 1898 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
    Wiadomość z 30 września 1898 roku o rozmowach telefonicznych na wsi. W wykazie jest „Bärenwalde (Westpr.)”. — Odczyt ze skanu · XII 2026
+
+341. [Stuttgarter neues Tagblatt, 2 XI 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GW4RY67V3ECHTF6UTEJ3Z3MMJZ2VRFLF?issuepage=1) · DE  
+   S. 1: spółka „Grenzmark-Siedlung” z Berlina dzieli majątki w powiecie człuchowskim, w tym Bärenwalde i Domslaff. Wielkość gospodarstw, wpłaty i opłaty. — Odczyt ze skanu · XII 2026
+
+342. [Bürener Zeitung, 25 V 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OJ2TI3U5EKZRTV7CFCXWRJ4CLF5VPNUJ?issuepage=9) · DE  
+   S. 9: dwie wycieczki kandydatów na osadników z Westfalii do majątku Bärenwalde, w listopadzie 1928 roku i na Wielkanoc 1929 roku. — Odczyt ze skanu · XII 2026
+
+343. [Bensberger Volkszeitung, 3 VIII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H22HKZCYVCJFV6LKKLMUL2BATP5ANBRH?issuepage=15) · DE  
+   S. 15, ogłoszenie: gospodarstwa po 60–70 mórg na sprzedaż w Bärenwalde. — Odczyt ze skanu · XII 2026
+
+344. [Sächsische Volkszeitung, 4 II 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6SKPQZ4K52NXO6QAIJVL2SDV2WWNET6?issuepage=7) · DE  
+   S. 7: pałac w Bärenwalde przeszedł na własność zgromadzenia Świętej Rodziny z Wanne-Eickel. — Odczyt ze skanu · XII 2026
+
+345. [Bürener Zeitung, 19 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3IY5K7M673QAELYK5DXCIUOTSKQ7KEM7?issuepage=5) · DE  
+   S. 5: relacja duchownego znad dolnego Renu z wyjazdu do nowych osiedli. Prałat Kaller, Barkenfelde, Bärenwalde („Westfalczycy i Oldenburczycy”) i Sampohl. — Odczyt ze skanu · XII 2026
+
+346. [Marienbote, Telgte, 27 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3K2PSEND6UVKKLDMD4ECHOD6XJFKTJH?issuepage=14) · DE  
+   S. 14: relacja członka związku osadników, podpisana W. G., datowana w Münsterze 16 lipca. — Odczyt ze skanu · XII 2026
+
+347. [Kinderlandverschickung, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Kinderlandverschickung) · DE  
+   Wysyłanie dzieci z miast na wieś w czasie wojny i obozy dla starszych uczniów. — Opracowanie wtórne · odczyt XII 2026
+
+348. [Hannoverscher Kurier, 25 III 1941](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ALUFLI4FBB2ZPNMNKMWB2542FX2QVITT?issuepage=6) · DE  
+   S. 6: list trzech chłopców w wieku 12 i 13 lat z obozu w Bärenwalde, podpisany też przez opiekuna z Hitlerjugend („Lagermannschaftsführer”). — Tekst rozpoznany maszynowo · XII 2026
+
+349. [Heldengedenktag, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Heldengedenktag) · DE  
+   Państwowy dzień pamięci poległych i jego daty. W 1941 roku była to niedziela 16 marca. — Opracowanie wtórne · odczyt XII 2026
 
 ## O opracowaniu
 
