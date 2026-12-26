@@ -655,7 +655,7 @@ W lipcu 1928 roku podpis się zmienił. Pomocnika do „mleczarni dworskiej” 
 
 Cztery wycinki z „Molkerei-Zeitung”. U góry Behling szuka mleczarki, luty 1924, i mleczarnia parowa oferuje ser z kminkiem, grudzień 1926. U dołu dwa ogłoszenia zarządu majątku: lipiec 1928 i marzec 1929. [148](https://archive.org/details/molkereizeitung381unse/page/n184/mode/1up) [150](https://archive.org/details/molkereizeitung402unse/page/n1293/mode/1up) [153](https://archive.org/details/molkereizeitung422unse/page/n173/mode/1up) [154](https://archive.org/details/molkereizeitung431unse/page/n515/mode/1up)
 
-Czy Behling prowadził mleczarnię dworską, znaną z 1894 i 1903 roku, czy własną? Tego nie da się rozstrzygnąć. Kolejność ogłoszeń pasuje do dzierżawy, która skończyła się w 1928 roku. Gospoda i sklep wskazują raczej na osobny zakład we wsi. Ogłoszenia mleczarni parowej z lat 1926–1927 nie wymieniają żadnego nazwiska. W 1942 roku telefon numer 36 miała „Molkerei” Heinricha Feuerbacha. Tu też nie wiemy, o który budynek chodzi. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_178_247430) [23](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) [150](https://archive.org/details/molkereizeitung402unse/page/n1293/mode/1up) [151](https://archive.org/details/molkereizeitung411unse/page/n1460/mode/1up) [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
+Czy Behling prowadził mleczarnię dworską, znaną z 1894 i 1903 roku, czy własną? Tego nie da się rozstrzygnąć. Kolejność ogłoszeń pasuje do dzierżawy, która skończyła się w 1928 roku. Gospoda i sklep wskazują raczej na osobny zakład we wsi. Ogłoszenia mleczarni parowej z lat 1926–1927 nie wymieniają żadnego nazwiska. W 1942 roku telefon numer 36 miała „Molkerei” Heinricha Feuerbacha. On sam już wtedy nie żył. W lipcu 1941 roku sąd zapisał, że mleczarnię odziedziczyła wdowa Eva Kathrina Feuerbach. [367](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQ33274GMZZPVGSPYCZCNWBWRHIBY34C?issuepage=18) Tu też nie wiemy, o który budynek chodzi. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_178_247430) [23](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) [150](https://archive.org/details/molkereizeitung402unse/page/n1293/mode/1up) [151](https://archive.org/details/molkereizeitung411unse/page/n1460/mode/1up) [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
 
 ### Od folwarku do gospodarstw
 
@@ -702,6 +702,12 @@ Dwa ogłoszenia z tygodnika „Ostland” pokazują wieś w chwili podziału. 8 
 Skutki widać na mapie z lat 1934–1935. Przy drogach wychodzących ze wsi na północny wschód i południowy zachód oraz na jej południowym krańcu stoją rzędy jednakowych zagród. Tak zwykle wyglądają na mapach gospodarstwa osadnicze. W Szczecinie zachowały się opisy dwóch tomów akt dotyczących gospodarstw rentowych, czyli spłacanych w rocznych ratach, z lat 1927–1937 oraz 1937–1942. Mogą pomóc w ustaleniu, komu przypadły poszczególne działki. [34](http://igrek.amzp.pl/details.php?id=7233) [32](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=12&_Seria_delta=60&_Seria_id_serii=382736&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 Co powstało w miejsce jednego gospodarstwa dworskiego, pokazuje księga adresowa z 1939 roku. W wykazie spółdzielni powiatu pięć ma siedzibę w Bärenwalde: zaopatrzenia i zbytu, gorzelnicza, elektryczna, wodociągowa oraz płatkarnia ziemniaczana dla całego powiatu. Gorzelnię i wodociąg, które kiedyś należały do dworu, prowadzili teraz wspólnie gospodarze. [110](https://archive.org/details/PommerschesAdressbuecher)
+
+Część tych spółdzielni znamy też z rejestru sądu w Czarnem. 9 listopada 1929 roku uchwalono dwa statuty. Jedna spółdzielnia miała zbudować we wsi sieć elektryczną i rozprowadzać prąd, druga wodociąg. Prądem zajęli się rolnicy Karl Niederlage i Friedrich Jendraschek, wodą rolnik Erwin Pahl i stelmach Max Pöplau. W obu zarządach zasiadał właściciel majątku Heinrich Feuerbach. [363](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FQ4C7JNKCOEWED3ZJFY564QPKPUASHQ?issuepage=24) W październiku 1930 roku sąd wpisał spółdzielnię gorzelniczą. Przerabiała wspólnie ziemniaki swoich członków. [364](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6MYH6OT42OGONCV7Y4SQ5ASK5QDWA5W?issuepage=15)
+
+Z płatkarnią jest kłopot. Według sądu jej członkowie postanowili ją rozwiązać już w lipcu 1935 roku. [365](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6WRKH5RJKGH7JLFR3IE7XD23JCXHUNCM?issuepage=14) Księga adresowa wymienia ją jeszcze cztery lata później. [110](https://archive.org/details/PommerschesAdressbuecher) Mogła powtórzyć stare dane. Mogło też być tak, że zamykanie spraw trwało tak długo.
+
+W kwietniu 1936 roku w rejestrze pojawiły się dwie firmy Feuerbachów. Philipp był rolnikiem i miał tartak, Heinrich prowadził mleczarnię. [366](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5KP5AWD3MBAWSOZ2L2IAKUEEIYSG7XND?issuepage=19)
 
 ![Z Bińcza na stację, lata trzydzieste](assets/mapa.webp)
 
@@ -1350,11 +1356,15 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **VIII–X 1929** — Według posła Putza osadnicy wprowadzają się do nowych domów. [221](https://www.digitale-sammlungen.de/de/view/bsb00000112?page=575)
 
+**9 XI 1929** — Mieszkańcy Bärenwalde uchwalają statuty spółdzielni elektrycznej i wodociągowej. [363](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FQ4C7JNKCOEWED3ZJFY564QPKPUASHQ?issuepage=24)
+
 **4 II 1930** — Gazeta: pałac przeszedł na własność zakonu. [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6SKPQZ4K52NXO6QAIJVL2SDV2WWNET6?issuepage=7)
 
 **1930** — Według historii sołectwa podział dóbr. Gazety pokazują, że zaczął się najpóźniej w 1928 roku. [4](https://czarne.pl/solectwo-bincze.html)
 
 **1 I 1931** — Obszar dworski Bińcze staje się gminą wiejską. [53](http://www.territorial.de/pommern/schlocha/loosen.htm)
+
+**VII 1935** — Członkowie rozwiązują płatkarnię ziemniaczaną. [365](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6WRKH5RJKGH7JLFR3IE7XD23JCXHUNCM?issuepage=14)
 
 **1938** — Według gminy i atlasu dziedzictwa ewangelickiego w pałacu otwarto dom Misjonarzy Świętej Rodziny. Pałac mieli od 1930 roku. [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6SKPQZ4K52NXO6QAIJVL2SDV2WWNET6?issuepage=7) [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
@@ -2916,6 +2926,21 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 362. [„Dziennik Człuchowski”, Leją z szamba na pola? oraz Domowa hodowla grzyba](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039) · PL  
    9 II 2007, s. 1–2. Piotr Furtak rozmawia z mieszkańcami bloków, prezeską spółdzielni i urzędnikami. Nazwiska pomijamy. — Tekst rozpoznany maszynowo · XII 2026
+
+363. [Deutscher Reichsanzeiger, 4 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FQ4C7JNKCOEWED3ZJFY564QPKPUASHQ?issuepage=24) · DE  
+   S. 24: rejestr spółdzielni sądu w Czarnem, 5 VI 1930, spółdzielnia elektryczna i wodociągowa z Bärenwalde, statuty z 9 XI 1929. — Odczyt ze skanu · XII 2026
+
+364. [Deutscher Reichsanzeiger, 31 X 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6MYH6OT42OGONCV7Y4SQ5ASK5QDWA5W?issuepage=15) · DE  
+   S. 15: rejestr spółdzielni sądu w Czarnem, 23 X 1930, spółdzielnia gorzelnicza z Bärenwalde. — Odczyt ze skanu · XII 2026
+
+365. [Deutscher Reichsanzeiger, 26 VIII 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6WRKH5RJKGH7JLFR3IE7XD23JCXHUNCM?issuepage=14) · DE  
+   S. 14: rejestr spółdzielni sądu w Czarnem, 19 VIII 1935, płatkarnia z Bärenwalde rozwiązana w lipcu 1935. — Odczyt ze skanu · XII 2026
+
+366. [Deutscher Reichsanzeiger, 18 IV 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5KP5AWD3MBAWSOZ2L2IAKUEEIYSG7XND?issuepage=19) · DE  
+   S. 19: rejestr handlowy sądu w Czarnem, tartak Philippa i mleczarnia Heinricha Feuerbacha. — Odczyt ze skanu · XII 2026
+
+367. [Deutscher Reichsanzeiger, 4 VIII 1941](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQ33274GMZZPVGSPYCZCNWBWRHIBY34C?issuepage=18) · DE  
+   S. 18: rejestr handlowy sądu w Czarnem, 26 VII 1941, mleczarnię odziedziczyła wdowa Eva Kathrina Feuerbach. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
