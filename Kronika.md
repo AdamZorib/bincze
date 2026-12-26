@@ -891,7 +891,7 @@ Gorzelnia w Bińczu pracowała jeszcze pod koniec 2006 roku. Mieszkańcy skarży
 
 Centrum aktywności kosztowało 1 050 338,61 zł. Pół miliona złotych pochodziło z unijnego programu dla wsi na lata 2007–2013. [189](https://bip.czarne.pl/dokumenty/2813)
 
-Wiejski kościół przetrwał. 26 marca 1960 roku wpisano go do rejestru zabytków pod numerem A-167. 25 stycznia 1974 roku, według strony diecezji, powstała samodzielna parafia Świętej Rodziny w Bińczu. Atlas dziedzictwa ewangelickiego przytacza dekret z tego roku w innym brzmieniu: kościół miał zostać świątynią pomocniczą parafii w Krzemieniewie. Dekretu nie widzieliśmy. Dziś parafia należy do dekanatu Czarne i ma trzy kościoły, w Bińczu, Raciniewie i Wyczechach. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
+Wiejski kościół przetrwał. 26 marca 1960 roku wpisano go do rejestru zabytków pod numerem A-167. 25 stycznia 1974 roku powstała parafia z siedzibą w Bińczu. Strona diecezji podaje ten dzień przy dzisiejszej parafii Świętej Rodziny. Według atlasu dziedzictwa ewangelickiego parafia nazywała się wtedy Krzemieniewo, a kościół w Bińczu był pomocniczy. 13 września 1980 roku zmieniono jej nazwę na Bińcze i dopiero wtedy tutejszy kościół został parafialny. Samych dekretów nie widzieliśmy. Dziś parafia należy do dekanatu Czarne i ma trzy kościoły, w Bińczu, Raciniewie i Wyczechach. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
 Ogłoszenie konserwatora wydrukowano w lipcu 1960 roku. Kościół „w Bińczach” był wtedy filią parafii w Uniechowie. Wpis objął budynek z otoczeniem i wystrojem: ołtarz, empory, obrazy i dzwon, w liczbie pojedynczej. Konserwator nazwał go przykładem ryglowej budowli sakralnej z XVIII wieku, z wystrojem współczesnym budowie. To piąty głos w sporze o wiek kościoła. Orzeczenie nosi numer 272, dzisiejszy numer rejestru to A-167, a dawny 6. [117](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106116129) [15](https://bip.czarne.pl/dokumenty/2671)
 
@@ -1352,7 +1352,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1973 i 1981** — Pożar, a następnie rozbiórka pałacu, według katalogu rezydencji. [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze)
 
-**25 I 1974** — Erygowanie parafii Świętej Rodziny. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze)
+**25 I 1974** — Powstaje parafia z siedzibą w Bińczu. Do 1980 roku nosi nazwę Krzemieniewo. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) [5](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
 **1974** — Studnia PGR na 65 metrów. [323](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0200objasnienia.pdf)
 
