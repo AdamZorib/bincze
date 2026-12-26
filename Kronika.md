@@ -885,7 +885,15 @@ Przed żniwami 1972 roku strażacy i milicja sprawdzali w całym województwie, 
 
 Od 1 stycznia 1972 roku rolnicy indywidualni z Bińcza mieli płacić obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara gruntów ornych, liczonego według urzędowego przelicznika. Obniżkę dostały miejsca, w których wcześniej rolnicy mieli mniejsze obowiązkowe dostawy zboża, ziemniaków i zwierząt rzeźnych. Uchwała trzymała się podziału z 1971 roku, dlatego Bińcze liczono w niej jeszcze do gromady Barkowo. [216](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
-### Szkoła dla dorosłych w domu zakonnym
+### Hufiec dziewcząt w PGR
+
+W sierpniu 1971 roku gazeta zapowiedziała ośrodki stażowe w dużych gospodarstwach. Miały powstać między innymi w Bińczu i [Gockowie](https://adamzorib.github.io/gockowo/). Absolwenci szkół rolniczych uczyliby się tam praktycznej pracy przez jedenaście miesięcy. [353](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142) Czy ośrodek w Bińczu ruszył, nie wiemy.
+
+Rok później ogłoszono zapisy do hufca pracy dla dziewcząt w Bińczu. Prowadziły go Ochotnicze Hufce Pracy, państwowa organizacja, w której młodzież pracowała i się uczyła. Przyjmowano dziewczęta od osiemnastu lat, po szkole podstawowej. Przez dwa lata miały pracować w gospodarstwie i uczyć się w zasadniczej szkole rolniczej. Obiecywano od 1200 do 1500 złotych miesięcznie. Z tego dziewczęta miały płacić część kosztów jedzenia, wycenionego na 13,50 złotego dziennie. [354](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71968)
+
+Pod koniec grudnia 1972 roku gazeta napisała, że hufiec rozpoczął pracę. W gospodarstwach w Bińczu i Wendowie było razem 36 dziewcząt. Ile z nich mieszkało w Bińczu, nie podano. Artykuł wyjaśniał, skąd potrzeba. Co roku ponad 1800 dziewcząt w województwie nie miało gdzie się uczyć po podstawówce. [355](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72529) Jak długo hufiec działał, nie ustaliliśmy.
+
+### Szkoła dla dorosłych w domu zakonnym
 
 W lutym 1958 roku misjonarze założyli w Bińczu niższe seminarium duchowne. Zgłaszali się dorośli, którzy chcieli studiować teologię, lecz brakowało im matury. W murowanym, dwupiętrowym budynku było siedemnaście pomieszczeń, w tym pięć dużych sal i kaplica. Na codzienną mszę przychodzili również mieszkańcy wsi. [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436)
 
@@ -923,6 +931,10 @@ Po wojnie folwark był państwowy. Druki z lat 1952–1961 piszą o PGR Bińcze 
 
 Gorzelnia w Bińczu pracowała jeszcze pod koniec 2006 roku. Mieszkańcy skarżyli się na sadzę z jej komina. Podobny kłopot mieli ludzie w Domisławiu, gdzie gorzelnia należała do tego samego właściciela. Na wniosek burmistrza powiat chciał skontrolować obie kotłownie. Właściciel mówił, że ma wszystkie zezwolenia. [301](https://bibliotekacyfrowa.eu/Content/81645/89257.pdf#page=6)
 
+W lutym 2007 roku mieszkańcy bloków w Bińczu poskarżyli się gazecie na spółdzielnię mieszkaniową „Nadzieja” z [Wyczech](https://adamzorib.github.io/wyczechy/). Mówili o grzybie na ścianach i o przeciekającym dachu. Twierdzili, że spółdzielnia zna kłopot, ale ich lekceważy. Prezeska odpowiedziała, że o grzybie dowiedziała się dopiero z listu lokatorki. Na remonty zbierano 50 groszy od metra kwadratowego, a ocieplenie jednej ściany kosztowało 11 tysięcy złotych. Na wyższe składki, jak mówiła, lokatorzy się nie zgadzali. [362](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039)
+
+Drugi spór dotyczył szamb przy blokach. Ścieki wylewano na pola. Prezeska mówiła, że zostały zbadane, a właściciel ziemi się zgodził. Powiatowe centrum, do którego należało zgłosić taką umowę, odpowiedziało, że zezwolenia nie ma. Sprawą mieli się zająć inspektorzy ochrony środowiska. [362](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039) Jak się skończyła, nie ustaliliśmy.
+
 Centrum aktywności kosztowało 1 050 338,61 zł. Pół miliona złotych pochodziło z unijnego programu dla wsi na lata 2007–2013. [189](https://bip.czarne.pl/dokumenty/2813)
 
 Wiejski kościół przetrwał. 26 marca 1960 roku wpisano go do rejestru zabytków pod numerem A-167. 25 stycznia 1974 roku powstała parafia z siedzibą w Bińczu. Strona diecezji podaje ten dzień przy dzisiejszej parafii Świętej Rodziny. Według atlasu dziedzictwa ewangelickiego parafia nazywała się wtedy Krzemieniewo, a kościół w Bińczu był pomocniczy. 13 września 1980 roku zmieniono jej nazwę na Bińcze i dopiero wtedy tutejszy kościół został parafialny. Samych dekretów nie widzieliśmy. Dziś parafia należy do dekanatu Czarne i ma trzy kościoły, w Bińczu, Raciniewie i Wyczechach. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) [5](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
@@ -938,6 +950,14 @@ Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie z 15 lipca 1960 rok
 Wygląd świątyni zmieniały kolejne remonty. W latach siedemdziesiątych otynkowano pola między belkami. W 1983 roku dobudowano prezbiterium i zakrystię, a półkoliście zamknięte okna zastąpiono prostokątnymi. Około 1990 roku obok stanęła wolnostojąca dzwonnica. [10](https://zabytek.pl/pl/obiekty/bincze-kosciol-par-pw-swietej-rodziny)
 
 W styczniu 2010 roku parafię opisał „Dziennik Człuchowski”. Należało do niej 1798 wiernych. Pierwszym proboszczem, od 1974 do 1980 roku, był ks. Leon Guss. Potem przez 26 lat parafią kierował ks. Marian Kopeć. 1 lipca 2006 roku zastąpił go ks. Mirosław Ruszkowski. Z parafii pochodzą dwaj księża, Jan Giriatowicz i Andrzej Olejnik. Odpust w Bińczu przypadał 24 czerwca, a w Raciniewie 26 sierpnia. W Wyczechach msze odprawiano w niedziele i czwartki. [272](https://bibliotekacyfrowa.eu/Content/82605/89606.pdf#page=6)
+
+### Chłopak, który miał dwa metry
+
+W 1982 roku trener koszykarzy Gryfa Słupsk opowiedział gazecie, skąd wziął się Henryk Wardach, późniejszy reprezentant Polski. Według niego w 1978 roku poprzedni trener, Henryk Cieślak, znalazł „w miejscowości Bińcza pod Człuchowem” chłopaka, który miał dwa metry wzrostu. Zabrał go do Słupska i nauczył grać. [356](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3691) To jedyna znana nam wiadomość, która łączy Wardacha z Bińczem. Rok może być niedokładny, bo koszykówka w Gryfie zaczęła się dopiero w 1979 roku. [357](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3366) Wardach urodził się 22 lutego 1964 roku, według Wikipedii w Miastku. [359](https://pl.wikipedia.org/wiki/Henryk_Wardach) W 1978 roku miał więc trzynaście albo czternaście lat. Czy mieszkał w Bińczu, czy był tu tylko przez jakiś czas, nie wiemy.
+
+W lutym 1982 roku trafił do szerokiej kadry Polski. W październiku odszedł z Gryfa do Zagłębia Sosnowiec, tuż przed początkiem rozgrywek. Słupski trener miał o to żal, bo zawodnik obiecał zostać do końca sezonu. Przyznał jednak, że trener reprezentacji radził mu grać w pierwszej lidze. W listopadzie Wardach był z kadrą na prawie miesięcznym wyjeździe w Stanach Zjednoczonych. [356](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3691) Razem z nim ze Słupska odszedł Henryk Cieślak. [357](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3366)
+
+Z Zagłębiem Wardach zdobył mistrzostwo Polski w 1985 i 1986 roku. [360](https://web.archive.org/web/20210709191028/https://sportdziennik.com/henryk-wardach-nie-zyje/) Jesienią 1986 roku znów wybrano go na wyjazd do Stanów Zjednoczonych. [358](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3452) Grał do 2000 roku. [360](https://web.archive.org/web/20210709191028/https://sportdziennik.com/henryk-wardach-nie-zyje/) Zmarł w marcu 2018 roku. [360](https://web.archive.org/web/20210709191028/https://sportdziennik.com/henryk-wardach-nie-zyje/) [359](https://pl.wikipedia.org/wiki/Henryk_Wardach)
 
 ### Bińcze 96. Telefon do warsztatu
 
@@ -977,7 +997,9 @@ W 1988 roku na boisku Skry spotkało się dziewięć wsi. Do gospodarzy przyjech
 
 Sołtysi zaczęli od rzutu lotką. Na koniec zostawiono linę i piłowanie grubych bali. W klasyfikacji ogólnej Bińcze zajęło trzecie miejsce za Krzemieniewem i Wyczechami. Strażacy z Bińcza zajęli drugie miejsce, za OSP Wyczechy. Rok później w Sokolu drużyna z Bińcza wygrała przeciąganie liny, a cały turniej wygrali gospodarze. [133](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8) [134](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
 
-We wrześniu 2003 roku dożynki gminne połączono w Bińczu z turniejem sołectw. Drużyny żonglowały piłką, cięły kłodę ręczną piłą, zbierały ziemniaki i biegły w sztafecie rodzinnej. Wygrało Nadziejewo przed Krzemieniewem. Za to wieniec gospodarzy zajął pierwsze miejsce i sołectwo dostało 300 złotych. [282](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=6)
+W styczniu 1989 roku „Głos Pomorza” zbierał w Słupsku dary w akcji „Prezent dla dziecka”. Czwarta klasa z Bińcza przysłała pocztą paczkę ze słodyczami, książkami i zabawkami. Na wieczku kartonu wypisano nazwiska dzieci, które zbierały dary. [361](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3893)
+
+We wrześniu 2003 roku dożynki gminne połączono w Bińczu z turniejem sołectw. Drużyny żonglowały piłką, cięły kłodę ręczną piłą, zbierały ziemniaki i biegły w sztafecie rodzinnej. Wygrało Nadziejewo przed Krzemieniewem. Za to wieniec gospodarzy zajął pierwsze miejsce i sołectwo dostało 300 złotych. [282](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=6)
 
 W lutym 2009 roku piłkarze Skry Bińcze wygrali powiatową ligę halową. Zdobyli 22 punkty, o cztery więcej niż drugi Radpol. Puchar wręczał starosta Aleksander Gappa. Powiedział, że zwycięzcy reprezentują jego rodzinną miejscowość. [287](https://bibliotekacyfrowa.eu/Content/82342/89556.pdf#page=15)
 
@@ -1394,11 +1416,15 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **9 XII 1972** — Uchwała tworzy gminę Czarne z Bińczem jako jednym z sołectw. [120](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
 
+**27 XII 1972** — Gazeta pisze, że w PGR zaczął pracę hufiec dziewcząt. [355](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72529)
+
 **1973 i 1981** — Pożar, a następnie rozbiórka pałacu, według katalogu rezydencji. [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze)
 
 **25 I 1974** — Powstaje parafia z siedzibą w Bińczu. Do 1980 roku nosi nazwę Krzemieniewo. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) [5](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
 **1974** — Studnia PGR na 65 metrów. [323](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0200objasnienia.pdf)
+
+**1978** — Według gazety z 1982 roku trener ze Słupska znajduje w Bińczu Henryka Wardacha, późniejszego reprezentanta Polski w koszykówce. [356](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3691)
 
 **V 1981** — Tygodnik „Zbliżenia” pisze, że pałacyk w Bińczu zniknął. [243](http://bibliotekacyfrowa.eu/Content/2174/Image001.pdf#page=9)
 
@@ -1433,6 +1459,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **XI 2003** — Dawna kucharka z przedszkola w Bińczu opowiada gazecie o stu latach życia. [302](https://bibliotekacyfrowa.eu/Content/74591/81510.pdf#page=2)
 
 **2005** — W szkole uczy się 33 dzieci. [188](https://bip.czarne.pl/dokumenty/2096)
+
+**II 2007** — Mieszkańcy bloków spierają się ze spółdzielnią o grzyb i ścieki. [362](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039)
 
 **IX 2007** — Straż pożarna w Bińczu obchodzi sześćdziesięciolecie i dostaje nowy wóz bojowy. [285](https://bibliotekacyfrowa.eu/Content/82262/89386.pdf#page=8)
 
@@ -2858,6 +2886,36 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 352. [„Norddeutsche Allgemeine Zeitung”, 13 VII 1879, s. 3](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNRQCXLMEXOXTIIK3CXHOQ6Y447BGIJC?issuepage=3) · DE  
    Ogłoszenie sądu w Człuchowie z 1 VII 1879 o przymusowej licytacji majątku Franza von Zitzewitza w Bińczu, 1122 ha 80 a 81 m². — Tekst rozpoznany maszynowo · XII 2026
+
+353. [„Głos Koszaliński”, ośrodki stażowe dla absolwentów szkół rolniczych](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142) · PL  
+   24 VIII 1971, s. 3. Zapowiedź ośrodków, między innymi w Bińczu i Gockowie. — Tekst rozpoznany maszynowo · XII 2026
+
+354. [„Głos Koszaliński”, zapisy do hufca pracy dla dziewcząt w Bińczu](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71968) · PL  
+   16 VIII 1972, s. 5. Warunki przyjęcia, nauka i zapłata. — Tekst rozpoznany maszynowo · XII 2026
+
+355. [„Głos Koszaliński”, artykuł o hufcach pracy w województwie](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72529) · PL  
+   27 XII 1972, nr 362, s. 6. Waldemar Pakulski. Liczba dziewcząt podana razem dla Bińcza i Wendowa. — Tekst rozpoznany maszynowo · XII 2026
+
+356. [„Głos Pomorza”, Opuścił Słupsk bez pożegnania](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3691) · PL  
+   8 XI 1982, s. 9. Rozmowa z trenerem Gryfa Słupsk Krzysztofem Cieślakiem o Henryku Wardachu. — Tekst rozpoznany maszynowo · XII 2026
+
+357. [„Głos Pomorza”, historia koszykówki w Słupsku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3366) · PL  
+   18 IV 1985, nr 90, s. 7. O drużynie Gryfa i odejściu Wardacha razem z trenerem. — Tekst rozpoznany maszynowo · XII 2026
+
+358. [„Głos Pomorza”, 14 zawodników jedzie po naukę do USA](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3452) · PL  
+   3 XI 1986, nr 257, s. 7. Skład kadry koszykarzy przed wyjazdem. — Tekst rozpoznany maszynowo · XII 2026
+
+359. [Wikipedia, Henryk Wardach](https://pl.wikipedia.org/wiki/Henryk_Wardach) · PL  
+   Data i miejsce urodzenia, kluby, tytuły, data śmierci. O Bińczu nie wspomina. — Odczytano 26 XII 2026
+
+360. [„Sport” (Katowice), Henryk Wardach nie żyje](https://web.archive.org/web/20210709191028/https://sportdziennik.com/henryk-wardach-nie-zyje/) · PL  
+   23 III 2018. Zagłębie od 1982 roku, dwa tytuły mistrza Polski, koniec kariery w 2000 roku. O Bińczu nie wspomina. — Kopia w archive.org, odczytano 26 XII 2026
+
+361. [„Głos Pomorza”, akcja „Prezent dla dziecka”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3893) · PL  
+   18 I 1989, s. 8. Paczka od czwartej klasy z Bińcza. Nazwiska dzieci pomijamy. — Tekst rozpoznany maszynowo · XII 2026
+
+362. [„Dziennik Człuchowski”, Leją z szamba na pola? oraz Domowa hodowla grzyba](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039) · PL  
+   9 II 2007, s. 1–2. Piotr Furtak rozmawia z mieszkańcami bloków, prezeską spółdzielni i urzędnikami. Nazwiska pomijamy. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
