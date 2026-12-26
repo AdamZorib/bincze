@@ -392,7 +392,7 @@ Dziennik urzędowy rejencji pokazuje pierwsze tygodnie z bliska. Jeszcze w paźd
 
 Osunięć było więcej. Według rządowego sprawozdania na naprawę nasypów między Bińczem a Chojnicami zużyto 29 tysięcy metrów sześciennych ziemi. Na stacji w Bińczu postawiono wtedy dom dla kolejarzy z pomieszczeniem do obsługi podróżnych i przesyłek. [236](https://www.digitale-sammlungen.de/de/view/bsb11383457?page=874)
 
-Pieniądze na tę kolej zbierano już zimą z 1869 na 1870 rok. Na liście udziałowców jest panna Marie von Zitzewitz z Bińcza z kwotą trzech tysięcy talarów. Czy zapłaciła, nie wiemy, bo wielu podpisanych po cichu zwolniono z wpłaty. [219](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=63)
+Podpisy pod udziałami w tej kolei zbierano już zimą z 1869 na 1870 rok. Na liście udziałowców jest panna Marie von Zitzewitz z Bińcza z kwotą trzech tysięcy talarów. Dalej stoi pani von Zitzewitz z domu von Brunn, przy kwocie piętnastu tysięcy. To najpewniej Pauline, matka Marie. W druku jest „Baerwalde”, czyli nazwa miasta Barwice. Ale tak samo, „von Zitzewitz, geb. von Brunn”, podpisywała swoje ogłoszenia Pauline z Bińcza. Czy obie zapłaciły, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [219](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=63)
 
 Niecały miesiąc przed otwarciem linii, 20 grudnia 1877 roku, sąd z Czarnego miał licytować w Bińczu sprzęt budowlany: 32 wagoniki, taczki, ponad kilometr starych szyn oraz kuźnię ze stajnią postawioną z desek na terenie kolei. Czyje to było, nie wiemy. [217](https://www.digitale-sammlungen.de/de/view/bsb11355009?page=391)
 
@@ -584,7 +584,7 @@ Miejscowość na listach to z reguły miejsce urodzenia, nie zamieszkania. Data
 
 Paul Birkholz był na listach trzy razy. W styczniu i w czerwcu 1918 roku zapisano go jako lekko rannego, w grudniu jako poległego. August Komischke w czerwcu 1918 roku był lekko ranny, we wrześniu trafił na listę poległych. [160](https://des.genealogy.net/eingabe-verlustlisten/search)
 
-Cztery wpisane osoby nosiły nazwisko Priebe, tak jak nauczyciel z Bińcza. Wicefeldfebel rezerwy Paul i Fritz byli ranni w 1915 roku. Podporucznik rezerwy Ernst był ranny według listy ze stycznia 1918 roku, a w maju uznano go za zaginionego. Podoficer Georg poległ. Możliwe, że to ten sam nauczyciel „Georg Priede-Bärenwalde”, o którym gazeta pisała w 1916 roku przy Krzyżu Żelaznym. Lista nie podaje jednak zawodu. Czy byli to krewni nauczyciela Paula Priebego, nie wiemy. [160](https://des.genealogy.net/eingabe-verlustlisten/search) [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_075_169684)
+Cztery wpisane osoby nosiły nazwisko Priebe, tak jak nauczyciel z Bińcza. Wicefeldfebel rezerwy Paul i Fritz byli ranni w 1915 roku. Podporucznik rezerwy Ernst był ranny według listy ze stycznia 1918 roku, a w maju uznano go za zaginionego. W czerwcu podano, że jest w niewoli. Podoficer Georg poległ. Możliwe, że to ten sam nauczyciel „Georg Priede-Bärenwalde”, o którym gazeta pisała w 1916 roku przy Krzyżu Żelaznym. Lista nie podaje jednak zawodu. Czy byli to krewni nauczyciela Paula Priebego, nie wiemy. [160](https://des.genealogy.net/eingabe-verlustlisten/search) [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_075_169684)
 
 ![Podoficer Georg Priebe na liście strat](assets/listystrat.webp)
 
@@ -2400,7 +2400,7 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
    Skarga 14: kolonia Neubergen, cztery domy i 76 mieszkańców, przydzielona do okręgu Heinrichswalde. — Odczyt ze skanu · XII 2026
 
 219. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=63) · DE  
-   S. 37–57. Poz. 456: panna Marie von Zitzewitz, Bärenwalde, 3000 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+   S. 37–57. Poz. 456: panna Marie von Zitzewitz, Bärenwalde, 3000 talarów. Poz. 492 (s. 54): „Frau v. Zitzewitz geb. v. Brunn”, w druku „Baerwalde”, 15 000 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
 
 220. [Ilustrowany Kurier Polski z 18 IV 1948 r.](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-087718_253791/page/n4/mode/1up) · PL  
    Ogłoszenie Państwowych Nieruchomości Ziemskich w Koszalinie o remoncie gorzelń: „Biskupnica, powiat Człuchów, zespół Binicz”. Powtórzone 21 IV. — Odczyt ze skanu · XII 2026
