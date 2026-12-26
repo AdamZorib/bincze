@@ -414,6 +414,8 @@ Za koleją przyszła poczta. 15 grudnia 1885 roku dotychczasowy punkt pomocniczy
 
 Nie była to pierwsza próba. Agencję pocztową o nazwie Bärenwalde otwarto już około 1878 roku, a w 1882 roku ją zamknięto. Dlaczego, urzędowy dziennik nie podał. [226](https://www.digitale-sammlungen.de/de/view/bsb11363618?page=35) [227](https://www.digitale-sammlungen.de/de/view/bsb11501996?page=398)
 
+Pod koniec września 1898 roku gazeta z Grudziądza ogłosiła, że z telegrafu w Bińczu można też dzwonić. Były połączenia z Człuchowem, Białym Borem, Debrznem i ponad trzydziestoma innymi miejscowościami. Trzy minuty kosztowały 25 fenigów, a powyżej 50 kilometrów markę. Drugie 25 fenigów płaciło się za to, że ktoś przyprowadził rozmówcę do aparatu. [340](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+
 Stację postawiono na północny zachód od wsi, na skraju lasu. Tor biegnie tam granicą pól i boru. Od dworu dzieliło ją według księgi adresowej z 1903 roku półtora kilometra, według leksykonu Meyersa dwa. Dla podróżnego, który miał w papierach adres Bärenwalde, wysiadka z pociągu oznaczała więc jeszcze kawałek drogi. Dla rachmistrza spisowego budynki stacji były osobną pozycją wśród zamieszkanych miejsc obszaru dworskiego. [34](http://igrek.amzp.pl/details.php?id=7233) [23](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) [28](https://www.meyersgaz.org/place/10108074) [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 ### Wizyta profesora z Królewca
@@ -1251,6 +1253,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **19 II 1896** — Sikawka z Bińcza jedzie do pożaru stodoły w Biskupnicy. [167](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up)
 
 **1896** — Przewodnik dla rowerzystów prowadzi trasę z Czarnego do Koronowa przez Bińcze. [255](https://www.digitale-sammlungen.de/de/view/bsb11809197?page=334)
+
+**30 IX 1898** — Gazeta: z Bińcza można już zadzwonić do Człuchowa. [340](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
 **31 VIII 1899** — Wiadomość z Człuchowa: baronowa von der Goltz sprzedała dobra rotmistrzowi von Willisenowi za 525 000 marek. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_207_160978)
 
@@ -2765,6 +2769,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 339. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 7: „Bärenwalde mit Bärenwalder Hütte”, wyznanie ewangelickie, dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach. — Odczyt ze skanu · XII 2026
+
+340. [Der Gesellige, nr 229 z 1898 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+   Wiadomość z 30 września 1898 roku o rozmowach telefonicznych na wsi. W wykazie jest „Bärenwalde (Westpr.)”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
