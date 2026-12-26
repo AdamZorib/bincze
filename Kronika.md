@@ -525,6 +525,8 @@ Pierwsza z 49 szkół podlegających inspektorowi w Człuchowie. Skrót *Pr. Fri
 
 Jedna klasa i stu uczniów. Jak pogodzić tę liczbę z wielkością wsi? W 1887 roku do bińczeńskiej gminy szkolnej należała jeszcze osada po dawnej hucie szkła. Dopiero w 1896 roku władze ją wydzieliły i nakazały urządzić tam osobną izbę szkolną. Nie wiemy, ile spośród stu dzieci przychodziło od strony dzisiejszej Biernatki. [127](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF%20czarno-bia%C5%82y/34856_cz-b_300.pdf#page=131) [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_188_257751)
 
+W wykazie z listopada 1900 roku Bińcze i osada przy hucie stoją w jednym wierszu, jako szkoły ewangelickie. Razem miały dwie posady nauczycieli. [339](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
+
 Almanach na 1911 rok wymienia już dwie osobne szkoły. Bärenwalde i Bärenwalderhütte trafiły do tej samej rubryki *Schulen mit einer Lehrkraft*. W każdej pracowała jedna osoba. [25](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
 ![Bińcze i huta w almanachu szkolnym](assets/szkola.webp)
@@ -2760,6 +2762,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 338. [Der Gesellige, nr 190, 16 VIII 1891 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_190_245760/page/n1) · DE  
    Zapowiedź: książę Albrecht przyjedzie 2 września do Słupska na trzy dni. — Odczyt ze skanu · XII 2026
+
+339. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 7: „Bärenwalde mit Bärenwalder Hütte”, wyznanie ewangelickie, dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
