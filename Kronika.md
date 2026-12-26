@@ -88,9 +88,7 @@ W spisie są trzy karczmy. Przed wsią pracował młyn „na rzeczce płynącej 
 
 Gminna strona wylicza dla drugiej połowy XVI wieku szlacheckich posiadaczy: trzech Winterów z 20 łanami i dwoma folwarkami, Doręgowską z 2 łanami i M. Mrowskiego z 7 łanami i folwarkiem. Źródła nie podaje. To rejestr poborowy, czyli spis podatkowy, z 1570 roku, wydany drukiem w 1911 roku. Imiona i liczby się w nim zgadzają. [4](https://czarne.pl/solectwo-bincze.html) [162](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=240)
 
-Jest jeszcze starszy ślad podatkowy. Około 1510 roku arcybiskup gnieźnieński kazał spisać swoje dziesięciny. Na Pomorzu płacono je pieniędzmi, po sześć groszy od łanu, czyli od kilkunastu hektarów. Bińcze, zapisane jako Berwolth, płaciło tylko od pięciu łanów, razem 30 groszy. [Gwieździn](https://adamzorib.github.io/gwiezdzin/) płacił wtedy od 21, a [Krępsk](https://adamzorib.github.io/krepsk/) od 24. [312](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) Dlaczego z Bińcza szło tak mało, spis nie mówi.
-
-Bińcze ma tam dwa osobne wpisy. Pierwszy, „Berwaldt”, liczy 50 łanów. Paweł Winter miał folwark, 6 osiadłych łanów, dwóch zagrodników i młyn o jednym kole. Baltazar Winter miał 8 łanów, z tego 2 przy folwarku. Marcin Winter płacił od 8 łanów i jednego zagrodnika, a pani „Darringsche” od 2. Razem wyszło 15 florenów i 26 groszy. Drugi wpis, „Berenwaldt”, wymienia Michała „Mrawskiego”. Miał 7 łanów, z tego 5 przy folwarku, i zapłacił floren i 10 groszy. Obie sumy przeliczyliśmy i się zgadzają. Floren miał 30 groszy. [162](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=240)
+W rejestrze z 1570 roku Bińcze ma dwa osobne wpisy. Pierwszy, „Berwaldt”, liczy 50 łanów. Paweł Winter miał folwark, 6 osiadłych łanów, dwóch zagrodników i młyn o jednym kole. Baltazar Winter miał 8 łanów, z tego 2 przy folwarku. Marcin Winter płacił od 8 łanów i jednego zagrodnika, a pani „Darringsche” od 2. Razem wyszło 15 florenów i 26 groszy. Drugi wpis, „Berenwaldt”, wymienia Michała „Mrawskiego”. Miał 7 łanów, z tego 5 przy folwarku, i zapłacił floren i 10 groszy. Obie sumy przeliczyliśmy i się zgadzają. Floren miał 30 groszy. [162](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=240)
 
 ![Bińcze w rejestrze z 1570 roku](assets/pobor1570.webp)
 
@@ -99,6 +97,8 @@ Dwa wpisy z wydania z 1911 roku, s. 220 i 237. U góry trzej Winterowie i p
 Wpisy różnią się co do kościoła. Pierwszy zalicza wieś do parafii w [Chrząstowie](https://adamzorib.github.io/chrzastowo/), po niemiecku Christfelde. Drugi mówi o wsi, „w której jest kościół”. Skąd ta różnica, nie wiemy. Wydawca w indeksie połączył oba wpisy. [162](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=240)
 
 Gmina wymienia też F. Gockowskiego z 2 łanami. W żadnym z dwóch wpisów go nie ma, więc tej wiadomości nie potwierdzamy. Atlas dziedzictwa ewangelickiego dodaje Macieja Ostkowskiego. Jak działy szlacheckie mają się do wsi z sołtysem i trzydziestoma gburami, żadne z tych źródeł nie wyjaśnia. Słownik nazw odsyła przy roku 1565 do wydania lustracji. Tego wydania jeszcze nie sprawdziliśmy. [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [2](https://rcin.org.pl/dlibra/publication/15428/edition/2836/?language=pl)
+
+Jest jeszcze starszy ślad podatkowy. Około 1510 roku arcybiskup gnieźnieński kazał spisać swoje dziesięciny. Na Pomorzu płacono je pieniędzmi, po sześć groszy od łanu, czyli od kilkunastu hektarów. Bińcze, zapisane jako Berwolth, płaciło tylko od pięciu łanów, razem 30 groszy. [Gwieździn](https://adamzorib.github.io/gwiezdzin/) płacił wtedy od 21, a [Krępsk](https://adamzorib.github.io/krepsk/) od 24. [312](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) Dlaczego z Bińcza szło tak mało, spis nie mówi.
 
 > **Zasadzka nad Kamionką**  
 > Gmina opisuje wydarzenie z czerwca 1612 roku. Zaciężni pułkownika Denhoffa, zapewne nieopłaceni, grabili gospodarstwa. Chłopi z Bińcza, Barkowa, Chrząstowa, Uniechowa, Biskupnicy i Strzeczony, uzbrojeni w kosy i widły, urządzili na nich zasadzkę w zaroślach koło młyna nad Kamionką. Zginąć miało 33 żołnierzy i markietanka. Strat chłopów opis nie zna. Sprawa trafiła na dwór królewski, ale do rozprawy nie doszło, bo pułk wyruszył pod Smoleńsk. Strona nie wskazuje źródła, a relacji współczesnej zdarzeniu nie znaleźliśmy. [4](https://czarne.pl/solectwo-bincze.html)
@@ -127,9 +127,9 @@ Kościół w Bińczu był w XVII wieku ważny także dla miasta. W 1609 roku w C
 
 O dawnych pastorach z Bińcza mówi dokument z 1740 roku. Trzej starzy mieszkańcy [Debrzna](https://adamzorib.github.io/debrzno/) zeznali pod przysięgą, że od dawna przyjeżdżali do nich pastorzy z okolicy, także z Bährenwalde. Chrzcili, dawali śluby i chowali zmarłych, gdy miejscowy pastor chorował albo wyjechał. [230](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=26)
 
-Ernst Bahr, który w 1938 roku odtwarzał granice dekanatów, miał z Bińczem kłopot. Wśród kościołów przydzielonych w 1617 roku do Czarnego Bärenwalde nie ma. W wizytacji z 1653 roku kościół stoi tylko na liście świątyń protestanckich. Bahr uznał więc, że dekanatu nie da się ustalić. Ksiądz Paweł Panske w 1925 roku zaliczył Barenwalde do zborów, które szlachta założyła od nowa, bez starszego kościoła katolickiego. Dowodu nie podał. Przeciw temu przemawiają cztery włóki kościelne z lustracji, którą przytacza gmina. [260](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) [4](https://czarne.pl/solectwo-bincze.html) W rejestrze podatkowym z 1682 roku znalazł Bärenwalde wśród wsi szlacheckich. [175](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+Ernst Bahr, który w 1938 roku odtwarzał granice dekanatów, miał z Bińczem kłopot. Wśród kościołów przydzielonych w 1617 roku do Czarnego Bärenwalde nie ma. W wizytacji z 1653 roku kościół stoi tylko na liście świątyń protestanckich. Bahr uznał więc, że dekanatu nie da się ustalić. W rejestrze podatkowym z 1682 roku znalazł Bärenwalde wśród wsi szlacheckich. [175](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) Ksiądz Paweł Panske w 1925 roku zaliczył Barenwalde do zborów, które szlachta założyła od nowa, bez starszego kościoła katolickiego. Dowodu nie podał. Przeciw temu przemawiają cztery włóki kościelne z lustracji, którą przytacza gmina. [260](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) [4](https://czarne.pl/solectwo-bincze.html)
 
-Z XVII wieku pochodziły dwa dzwony z brązu, opisane jeszcze w niemieckim inwentarzu ogłoszonym w 1942 roku. Starszy odlał Jochim Carstede w 1610 roku. Ksiądz Romuald Frydrychowicz, który w 1926 roku spisał dzwony diecezji chełmińskiej, podaje przy tym samym ludwisarzu i kościele rok 1613. Dzwonu nie widzieliśmy, więc daty nie rozstrzygamy. [259](https://polona.pl/preview/76fd95dc-aefb-45ca-9b66-db3ebd302dd2) Zostawił na nim dolnoniemieckie słowa *Godt der Here schop mi*, „Bóg, Pan, stworzył mnie”. [5](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
+Z XVII wieku pochodziły dwa dzwony z brązu, opisane jeszcze w niemieckim inwentarzu ogłoszonym w 1942 roku. Starszy odlał Jochim Carstede w 1610 roku. Ksiądz Romuald Frydrychowicz, który w 1926 roku spisał dzwony diecezji chełmińskiej, podaje przy tym samym ludwisarzu i kościele rok 1613. Dzwonu nie widzieliśmy, więc daty nie rozstrzygamy. [259](https://polona.pl/preview/76fd95dc-aefb-45ca-9b66-db3ebd302dd2) Carstede zostawił na dzwonie dolnoniemieckie słowa *Godt der Here schop mi*, „Bóg, Pan, stworzył mnie”. [5](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
 Młodszy odlał Franz Dubois w 1643 roku. Łaciński napis to wers psalmu: *Laudate Dominum in cimbalis bene sonantibus*, chwalcie Pana na cymbałach dźwięcznych. Obok znalazły się trzy nazwiska: Adam Wedelstede, Michael Becker i Andreas Wentzke. Opis dzwonu nie wyjaśnia, jaką rolę odegrał każdy z nich. Podpowiada to rejestr podatkowy z 1648 roku. Jako właścicieli Bińcza wymienia Wedelstedę, Węcką i Bekiera. Na dzwonie są więc najpewniej nazwiska tych samych trzech rodzin. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) O tym, co wiadomo o dzwonach po 1945 roku, piszemy w ostatnim rozdziale. [5](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
@@ -169,7 +169,7 @@ Dziesięć lat po Priebem o tym samym staroście napisał R. von Flanß. Według
 
 Inne źródła mówią w tym miejscu o Franciszku Wejherze. Gmina pisze, że na początku XVIII wieku wieś należała do starosty hamersztyńskiego, czyli czarneńskiego, Franciszka Teodora Wejhera, pochowanego w kościele w Bińczu 31 maja 1735 roku. Że był starostą, potwierdza rejestr królewskiej kancelarii. 27 listopada 1714 roku prawo do starostwa dostała wspólnie z nim żona, Albertyna z Jackowskich. Starostwo to dobra królewskie oddane w zarząd. Takie prawo pozwalało żonie trzymać je razem z mężem. O Bińczu ani o pochówku ten wpis nie mówi. [193](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) Kronika Biernatki podaje, że w 1717 roku Bińcze należało do starosty Franciszka Wejhera. [50](https://adamzorib.github.io/biernatka/) Karta cmentarza przykościelnego z 1992 roku przypisuje właśnie jemu epitafium „znane z przedwojennej fotografii”. Napis przepisany w 1884 roku rozstrzyga, że tablica z portretem należała do Georga Ernsta. O epitafium Franciszka Priebe nie wspomina. Pisze tylko, że następni starostowie leżą w rodzinnym grobie pod ołtarzem. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) Karta dodaje, że przy przebudowie świątyni epitafia wywieziono. Dokąd, nie podaje. Według atlasu epitafium Franciszka oglądano jeszcze po wojnie. [4](https://czarne.pl/solectwo-bincze.html) [51](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze-cmentarz.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
-**Kto był kim wśród Wejherów?** Ernst Magnus był starostą i zmarł w 1693 albo 1694 roku. Tablica z portretem w kościele należała do Georga Ernsta. Napis na niej nie nazywa go starostą. Arkadiusz Kamiński, który opisał starostów czarneńskich, uważa jednak, że był bratem Franciszka Teodora i trzymał z nim starostwo aż do śmierci. [371](https://web.archive.org/web/20160809193254/http://bibliotekawczluchowie.pl/zalaczniki/Starostwoie-czarne%C5%84scy.pdf) Franciszek Teodor był starostą. Gmina pisze, że pochowano go tu 31 maja 1735 roku. Ta data budzi wątpliwość. Historyk Paweł Czaplewski znalazł starostę jeszcze w sierpniu tego roku na sejmiku w Malborku. [257](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de) Atlas podaje za powiatowym kalendarzem z 1928 roku, że Franz von Weiher kupił dobra w Bińczu w 1719 roku, zmarł w 1746 roku i spoczął w rodzinnej krypcie w kościele. To najpewniej ten sam człowiek. Kamiński podaje dokładny dzień śmierci Franciszka Teodora: 22 lipca 1746 roku. [371](https://web.archive.org/web/20160809193254/http://bibliotekawczluchowie.pl/zalaczniki/Starostwoie-czarne%C5%84scy.pdf) Atlas i Bär wymieniają tę samą córkę, Margarethę Veronikę, zmarłą w 1769 roku. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114) Franz Karl, najpewniej jego syn, także był starostą i zmarł w 1763 roku. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) [235](https://www.digitale-sammlungen.de/de/view/bsb11575769?page=114) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
+**Kto był kim wśród Wejherów?** Ernst Magnus był starostą i zmarł w 1693 albo 1694 roku. Tablica z portretem w kościele należała do Georga Ernsta. Napis na niej nie nazywa go starostą. Arkadiusz Kamiński, który opisał starostów czarneńskich, uważa jednak, że był bratem Franciszka Teodora i trzymał z nim starostwo aż do śmierci. [371](https://web.archive.org/web/20160809193254/http://bibliotekawczluchowie.pl/zalaczniki/Starostwoie-czarne%C5%84scy.pdf) Franciszek Teodor był starostą. Data pochówku, którą podaje gmina, budzi wątpliwość. Historyk Paweł Czaplewski znalazł starostę jeszcze w sierpniu 1735 roku na sejmiku w Malborku. [257](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de) Atlas podaje za powiatowym kalendarzem z 1928 roku, że Franz von Weiher kupił dobra w Bińczu w 1719 roku, zmarł w 1746 roku i spoczął w rodzinnej krypcie w kościele. To najpewniej ten sam człowiek. Kamiński podaje dokładny dzień śmierci Franciszka Teodora: 22 lipca 1746 roku. [371](https://web.archive.org/web/20160809193254/http://bibliotekawczluchowie.pl/zalaczniki/Starostwoie-czarne%C5%84scy.pdf) Atlas i Bär wymieniają tę samą córkę, Margarethę Veronikę, zmarłą w 1769 roku. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114) Franz Karl, najpewniej jego syn, także był starostą i zmarł w 1763 roku. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) [235](https://www.digitale-sammlungen.de/de/view/bsb11575769?page=114) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
 
 ### Siostry dzielą majątek
 
@@ -211,8 +211,6 @@ W 1789 roku Johann Friedrich Goldbeck opisał Berenwalde jako dobra szlacheckie 
 
 Opisowa część tej samej książki dodaje dwie rzeczy. Bińcze, Olszanowo i [Drzonowo](https://adamzorib.github.io/drzonowo/) wymieniono jako trzy dobra szlacheckie z luterańskimi kościołami parafialnymi. O rzeczce w Bińczu napisano, że „porusza tutejszy młyn”. Był to więc młyn wodny. Samą rzekę Goldbeck nazywa raz Ziehn, raz Zahne. Mapa z lat trzydziestych XX wieku podpisuje strumień na zachód od wsi jako Zierfließ. [12](https://archive.org/details/10000859bsb/page/n159/mode/1up) [34](http://igrek.amzp.pl/details.php?id=7233)
 
-Dolina tego strumienia jest o wiele starsza od wsi. Geolog Günther Maas opisał ją około 1900 roku. Między Neubergen a Zehnruthen woda z topniejącego lądolodu przerwała łuk wzgórz ze żwiru i kamieni i wyżłobiła szerokie obniżenie. Drugi łuk otacza północny koniec dużego jeziora na południe od Bińcza. W wykopie tuż przy szosie Maas widział, jak ciasno leżą w nim głazy. [327](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n266/mode/1up)
-
 ![Berenwalde w topografii z 1789 roku](assets/goldbeck.webp)
 
 Johann Friedrich Goldbeck, część II, wykaz miejscowości, s. 10. Warto przeczytać wiersz razem z nagłówkami rubryk. [12](https://archive.org/details/10000859bsb/page/n159/mode/1up)
@@ -220,6 +218,8 @@ Johann Friedrich Goldbeck, część II, wykaz miejscowości, s. 10. Warto przecz
 Trzydzieści osiem pozycji w katastrze i trzydzieści osiem dymów szesnaście lat później to zbieżność, która kusi. Kataster liczył jednak gospodarzy, a Goldbeck domy razem z dworem, plebanią i młynem. Żadnemu nazwisku nie da się na tej podstawie przypisać konkretnego domu. [11](https://www.odessa3.org/collections/land/wprussia/) [12](https://archive.org/details/10000859bsb/page/n159/mode/1up)
 
 Kilka lat po Goldbecku przyszli tu mierniczy ministra Schroettera. Na ich mapie z lat 1796–1802 wieś jest jedną długą ulicą. Kościół stoi po zachodniej stronie, dwór po wschodniej. Nad rzeką podpisano smolarnię, młyn i tartak, a niżej folwark Zehnruthen. [321](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [Starą mapę można tam nałożyć na dzisiejsze zdjęcie](https://adamzorib.github.io/czarne/okolica-1800.html#bincze).
+
+Dolina strumienia na zachód od wsi jest o wiele starsza niż sama wieś. Geolog Günther Maas opisał ją około 1900 roku. Między Neubergen a Zehnruthen woda z topniejącego lądolodu przerwała łuk wzgórz ze żwiru i kamieni i wyżłobiła szerokie obniżenie. Drugi łuk otacza północny koniec dużego jeziora na południe od Bińcza. W wykopie tuż przy szosie Maas widział, jak ciasno leżą w nim głazy. [327](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n266/mode/1up)
 
 ### Ile lat ma kościół?
 
@@ -230,7 +230,7 @@ Starsze druki niemieckie mówią co innego. Lambeck w 1850 roku i inwentarz zaby
 Jest jeszcze czwarta data. Sprawozdanie konserwatora prowincji za 1906 rok zalicza drewniane kościoły powiatu człuchowskiego do najstarszych i dodaje, że dla ewangelickiego w Bärenwalde „przekazano rok budowy 1499”. Skąd pochodzi ten przekaz, sprawozdanie nie mówi. [93](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181)
 
 > **Co można rozstrzygnąć**  
-> Wspólnota ewangelicka istniała tu od XVI wieku. Dla budowli mamy cztery daty: 1499 w przekazie zanotowanym w 1907 roku, 1592 na chorągiewce, 1761 w polskiej ewidencji i 1829 u Harnocha. Mogą dotyczyć różnych etapów, na przykład budowy, przebudowy i gruntownej naprawy. Bez dokumentacji prac albo badania wieku drewna nie da się wskazać jednej. O późniejszych zmianach, z lat siedemdziesiątych i z 1983 roku, piszemy w rozdziale powojennym. [10](https://zabytek.pl/pl/obiekty/bincze-kosciol-par-pw-swietej-rodziny) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [93](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181)
+> Wspólnota ewangelicka istniała tu od XVI wieku. Dla budowli mamy cztery daty: 1499 w przekazie ze sprawozdania za 1906 rok, 1592 na chorągiewce, 1761 w polskiej ewidencji i 1829 u Harnocha. Mogą dotyczyć różnych etapów, na przykład budowy, przebudowy i gruntownej naprawy. Bez dokumentacji prac albo badania wieku drewna nie da się wskazać jednej. O późniejszych zmianach, z lat siedemdziesiątych i z 1983 roku, piszemy w rozdziale powojennym. [10](https://zabytek.pl/pl/obiekty/bincze-kosciol-par-pw-swietej-rodziny) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [93](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181)
 
 ## 1800–1899 · Dwie osady pod jedną nazwą
 
@@ -290,6 +290,8 @@ Gdańska gazeta z sierpnia 1853 roku tłumaczy, skąd wziął się ten etat. Ust
 
 Druki urzędowe prowadzą jeszcze inaczej. Podręcznik z 1858 roku i tabela Jacobsona z 1868 roku wpisują w rubryce parafii ewangelickiej samo Bärenwalde. Księga adresowa z 1903 roku ma już Olszanowo. Katolików wszystkie trzy przypisują do [Uniechowa](https://adamzorib.github.io/uniechow/). Kto szuka metryki z lat 1826–1868, powinien sprawdzić trzy siedziby: Bińcze, Człuchów i Olszanowo. Co zachowało się z ksiąg, opisujemy w części Gdzie szukać metryk. [55](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n343/mode/1up) [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) [23](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up)
 
+W wyborach 1893 roku mieszkańcy Neubergen, dzisiejszego Przygórza, głosowali w Heinrichswalde, czyli w Uniechowie, a nie razem z Bińczem. Złożono na to skargę. Komisja parlamentu uznała, że jeśli kolonia należy do dóbr Bińcze, podział był niezgodny z prawem. Kazała to sprawdzić. Neubergen miało wtedy cztery domy i 76 mieszkańców. [218](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=777)
+
 ### Co widział pruski statystyk?
 
 W podręczniku wydanym w 1868 roku E. Jacobson rozłożył Bińcze na dwa wiersze jednej pozycji. Pierwszy to dobra rycerskie. Drugi nosi nazwę *Bärenwalde, Glashütte* i oznaczenie *Gut*, majątek. Huta była więc już wtedy przede wszystkim gospodarstwem. W innych miejscach tabeli stoją dwa folwarki należące do dóbr, Neubergen i Zehnruthen. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
@@ -328,7 +330,7 @@ Około 1816 roku „Th. v. Brunn, auf Bärenwalde” zamówił w Halle książk
 
 W 1823 roku w dobrach wybuchł pożar. Spłonęły stodoła i dwa budynki dla zwierząt. Właściciel von Brunn dostał z ubezpieczenia 1700 talarów. [191](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n68/mode/1up)
 
-W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Jest wśród nich „Gutsbesitzer v. Brunn zu Bärenwalde”, właściciel Bińcza. Trzy lata później ten sam człowiek najpewniej otworzył stary grób przy folwarku Bergen. [234](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
+W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Jest wśród nich „Gutsbesitzer v. Brunn zu Bärenwalde”, właściciel Bińcza. [234](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
 Dwór najpewniej chciał ulepszyć łąki. W 1838 roku dobra Bärenwalde koło Hammersteinu były związane ze spółką akcyjną do melioracji łąk, z zarządem w Słupsku. Akcja kosztowała 15 talarów. Wiosną inspektor Hennig miał objechać grunty członków i ustalić na miejscu, gdzie odwadniać, a gdzie nawadniać. Bińcze zapisano jako ostatni przystanek. Nazwiska właściciela ogłoszenie nie podaje. Czy prace przeprowadzono, nie wiemy. [192](https://www.digitale-sammlungen.de/de/view/bsb10795748?page=209)
 
@@ -348,11 +350,9 @@ Pod koniec życia Ernst ciężko chorował. W maju 1860 roku właściciel z Biń
 
 Po śmierci Ernsta w 1861 roku dobra się rozeszły. Syna Franza almanach nazywa „dawniejszym” panem na Bińczu. Część przy hucie została przy wdowie. Jej syn Konrad, urodzony w Bińczu w 1848 roku, zmarł w 1882 roku „w domu matki w Bärenwalder Hütte”. Wdowa rozporządzała jednak dużą częścią dóbr. W październiku 1872 roku ogłosiła z Bärenwalde dzierżawę dwóch majątków na dwanaście lat: Ruthenberg, około 2000 mórg roli, i Neuberg, około 1000 mórg. Neuberg to najpewniej późniejszy folwark Neubergen. W lipcu 1875 roku chciała oba majątki sprzedać. Podała wtedy 6000 mórg. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659579/page/n2/mode/1up) [165](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81645539/page/n2/mode/1up) W sierpniu 1883 roku wdowa, podpisana „von Zitzewitz, geb. von Brunn”, ogłosiła w szczecińskiej gazecie, że chce sprzedać dobra Bärenwalde i Ruthenberg, razem 6843 morgi, w tym 2016 mórg lasu. Zachwalała ogród, park, las bukowy i dziesięć minut jazdy do stacji. Dodała, że Bärenwalde jest posiadłością „stuletnią”. Zgadza się to z rokiem 1781, od którego księgi wymieniają von Brunna. [57](https://archive.org/details/gothaischesgenea1919goth) [59](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) [69](https://archive.org/details/jbc.bj.uj.edu.pl.0353_NDIGCZAS042923_103076022) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
 
-Ponad rok później majątki nadal czekały na kupca. 10 października 1884 roku ta sama pani von Zitzewitz dała ogłoszenie do berlińskiej „Germanii”, gazety czytanej przez katolików. Napisała więc, że mieszkają tu katolicy i ewangelicy, a do katolickich kościołów w najbliższych miastach jest pół godziny jazdy. Polecała Bärenwalde jako miejsce do mieszkania w ładnej okolicy. Skoro patronem szkoły był już Wilkens, najpewniej sprzedawała tylko część przy dawnej hucie. [238](https://www.digitale-sammlungen.de/de/view/bsb11459115?page=72)
-
 Konrad zdał maturę w gimnazjum w Szczecinku. Wymienia go szkolny program z 1869 roku. Uczył się tam sześć lat i wybrał studia prawnicze. [231](https://www.digitale-sammlungen.de/de/view/bsb10215132?page=20)
 
-Almanach mówi też, co stało się z Franzem, najstarszym synem. Ożenił się w 1862 roku w Elblągu z Karoline Baum. W Bińczu urodzili się ich synowie: Ernst w 1864 i Franz Georg w 1866 roku. Karoline zmarła w Bińczu 31 stycznia 1876 roku. We wrześniu 1880 roku Franz ożenił się ponownie, już w Chojnicach, i tam zmarł w 1897 roku. Z głównym majątkiem rozstał się więc najpewniej między tymi dwiema datami. Dokumentu sprzedaży nie znamy. Młodszy syn, wnuk pana na Bińczu, został sekretarzem pocztowym w Prudniku na Śląsku. [57](https://archive.org/details/gothaischesgenea1919goth) [59](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) [69](https://archive.org/details/jbc.bj.uj.edu.pl.0353_NDIGCZAS042923_103076022) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
+Almanach mówi też, co stało się z Franzem, najstarszym synem. Ożenił się w 1862 roku w Elblągu z Karoline Baum. W Bińczu urodzili się ich synowie: Ernst w 1864 i Franz Georg w 1866 roku. Karoline zmarła w Bińczu 31 stycznia 1876 roku. We wrześniu 1880 roku Franz ożenił się ponownie, już w Chojnicach, i tam zmarł w 1897 roku. W 1879 roku sąd wyznaczył licytację jego dóbr. Piszemy o tym niżej. Młodszy syn, wnuk pana na Bińczu, został sekretarzem pocztowym w Prudniku na Śląsku. [57](https://archive.org/details/gothaischesgenea1919goth) [59](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) [69](https://archive.org/details/jbc.bj.uj.edu.pl.0353_NDIGCZAS042923_103076022) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
 
 Jesienią 1874 roku Franz na pewno jeszcze tu gospodarował. Spis urzędników stanu cywilnego, ogłoszony 1 października, nazywa go właścicielem dóbr i przełożonym obszaru dworskiego w Bińczu. Miał zastępować Riecka z Wyczech, który prowadził księgi urodzeń, ślubów i zgonów dla okręgu Łoża. [315](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
@@ -362,9 +362,11 @@ Jesienią 1874 roku Franz na pewno jeszcze tu gospodarował. Spis urzędników s
 
 Dziennik urzędowy rejencji kwidzyńskiej z 30 stycznia 1884 roku. Punkt a: majątek owdowiałej Pauline von Zitzewitz z domu von Brunn. Punkt b: grunt panny Marie von Zitzewitz. Oba przechodzą z obszaru Bärenwalde do obszaru Ruthenberg. [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248)
 
-Dobra przy wsi miały wtedy już innego pana. W marcu 1881 roku dziennik urzędowy szukał nauczyciela dla Bärenwalde i kazał kandydatom zgłaszać się do patrona szkoły, właściciela dóbr Wilkensa, mieszkającego w Sypniewie. W innych drukach to nazwisko ma pisownię Wilckens. Powiatu ogłoszenie nie podaje, ale nazwisko pasuje do naszej wsi. W lipcu 1879 roku dobra należały jeszcze do Franza von Zitzewitza. Sąd w Człuchowie wyznaczył ich przymusową licytację na 20 września. Dobra miały niespełna 1123 hektary. [352](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNRQCXLMEXOXTIIK3CXHOQ6Y447BGIJC?issuepage=3) Wyniku nie znamy. [50](https://adamzorib.github.io/biernatka/) Wilkens dostał je więc najpewniej między lipcem 1879 a marcem 1881 roku. Księga adresowa z 1885 roku zapisuje przy Bińczu jeszcze nazwisko von Zitzewitz. Takie księgi drukowano jednak często z nieaktualnych wykazów. [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280) [58](https://archive.org/details/17524144128888bsb-11654085)
+Dobra przy wsi miały wtedy już innego pana. W lipcu 1879 roku należały jeszcze do Franza von Zitzewitza. Sąd w Człuchowie wyznaczył ich przymusową licytację na 20 września. Dobra miały niespełna 1123 hektary. [352](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNRQCXLMEXOXTIIK3CXHOQ6Y447BGIJC?issuepage=3) Wyniku nie znamy. [50](https://adamzorib.github.io/biernatka/) W marcu 1881 roku dziennik urzędowy szukał nauczyciela dla Bärenwalde i kazał kandydatom zgłaszać się do patrona szkoły, właściciela dóbr Wilkensa, mieszkającego w Sypniewie. W innych drukach to nazwisko ma pisownię Wilckens. Powiatu ogłoszenie nie podaje, ale nazwisko pasuje do naszej wsi. Wilkens dostał dobra najpewniej między lipcem 1879 a marcem 1881 roku. Księga adresowa z 1885 roku zapisuje przy Bińczu jeszcze nazwisko von Zitzewitz. Takie księgi drukowano jednak często z nieaktualnych wykazów. [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280) [58](https://archive.org/details/17524144128888bsb-11654085)
 
 Hans Wilckens zdał w 1879 roku maturę w Chojnicach. Nie był tam uczniem, przystąpił tylko do egzaminu. Czy to on kupił majątek przed 1881 rokiem, czy ktoś z jego rodziny, nie wiemy. W 1886 roku w spisie dawnych maturzystów zapisano go już jako właściciela dóbr w Bińczu. [331](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n46)
+
+Ogłoszenie z 1883 roku nie wystarczyło. 10 października 1884 roku wdowa von Zitzewitz szukała kupca przez berlińską „Germanię”, gazety czytanej przez katolików. Napisała więc, że mieszkają tu katolicy i ewangelicy, a do katolickich kościołów w najbliższych miastach jest pół godziny jazdy. Polecała Bärenwalde jako miejsce do mieszkania w ładnej okolicy. Skoro patronem szkoły był już Wilkens, najpewniej sprzedawała tylko część przy dawnej hucie. [238](https://www.digitale-sammlungen.de/de/view/bsb11459115?page=72)
 
 Ktoś z rodziny von Zitzewitz mieszkał jednak we wsi nadal. 1 września 1887 roku pani von Zitzewitz z Bińcza ogłosiła, że wydzierżawi owoce ze swojego ogrodu. Chętni mieli przyjść do niej osobiście. [306](https://bibliotekacyfrowa.eu/Content/84195/90165.pdf#page=4) Imienia nie podała.
 
@@ -372,45 +374,45 @@ Ktoś z rodziny von Zitzewitz mieszkał jednak we wsi nadal. 1 września 1887 ro
 
 Sześć lat później urząd ten objął ktoś inny. W styczniu 1894 roku naczelnikiem obwodu mianowano barona von der Goltza, właściciela dóbr w Bärenwalde. W 1897 roku baron wszedł do sejmiku powiatowego, a almanach parafii, przytoczony w atlasie, wymienia go jako patrona kościoła obok panny von Zitzewitz. Jak dobra przeszły z Wilkensa na Goltza, mówią dwa druki. 23 maja 1891 roku Hans Wilckens zmarł. Gazety podały przyczynę: założył się, że wjedzie konno do pokoju, i uderzył przy tym głową tak mocno, że odtąd chorował. Najpewniej o nim pisała już w styczniu inna gazeta, nie podając nazwiska. Właściciel dużego majątku w okolicy Debrzna chciał wskoczyć na koniu na stół bilardowy w gospodzie. Już w drzwiach koń podskoczył i jeździec uderzył głową w górną belkę. Mimo rany objechał stół dookoła i wyjechał na dwór. [334](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_010_245421/page/n4) Ciało Wilckensa przewieziono do Gothy. Wdowa, Emmy z domu Langner, wyszła 26 marca 1893 roku w Iłowie za mąż za Paula von der Goltza, urodzonego w 1863 roku podporucznika kawalerii Landwehry. Almanach rodów baronowskich nazywa go odtąd „panem na Bärenwalde”. Majątek przeszedł więc przez małżeństwo, nie przez sprzedaż. Dlatego w 1899 roku sprzedawała baronowa, a nie baron. Już w 1895 roku to ona, jako spadkobierczyni ojca, sprzedała rodzinne Iłowo. [82](https://archive.org/details/pbc.gda.pl.Nr_03_75094) [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_283_264824) [5](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html) [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_120_155452) [104](https://archive.org/details/gothaischesgenea481unse) [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_304_158725)
 
-W czerwcu 1897 roku baron dostał dyplom za owce na wystawie zwierząt w Człuchowie. [248](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507/page/n1/mode/2up)
-
 Paul von der Goltz nie był tu jednak obcy. Jego matką była Albertine von Zitzewitz, córka dawnych właścicieli Bińcza i Pauline z domu von Brunn. 26 marca 1862 roku wyszła w Bärenwalde za Albrechta Sigismunda von der Goltza z Pagdanzig. Paul, ich pierwszy syn, urodził się 5 stycznia 1863 roku. Tę samą datę podaje przy panu na Bärenwalde almanach z 1898 roku. Baron ożenił się więc z właścicielką dóbr, które wcześniej należały do jego dziadków. [182](https://archive.org/details/bub_gb_k29TAAAAcAAJ/page/n363/mode/1up)
-
-Z tych lat pochodzą pierwsze wiadomości o zakładach przy dworze. W sierpniu 1894 roku nadinspektor Kaul szukał przez gazetę mleczarza do mleczarni z napędem parowym, przerabiającej około 500 litrów na masło. W październiku 1898 roku zarządca Krause przyjmował ucznia do „nowo zbudowanej gorzelni”. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_178_247430) [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_237_259298)
 
 We wrześniu 1891 roku, kilka miesięcy po śmierci Wilckensa, w okolicy ćwiczył XVII Korpus Armijny. [337](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_244_245820/page/n1) 2 września na dworcu w Bińczu wysiadł książę Albrecht pruski, który rządził wtedy Brunszwikiem. Dworzec był ustrojony. Z jednej strony stały dzieci ze szkół w okolicy i zaśpiewały dwie pieśni. Z drugiej stały stowarzyszenia z Hammersteinu. Książę zagadywał ludzi, a z landratem rozmawiał o żniwach. Zjadł śniadanie w restauracji i odjechał powozem w cztery kare konie na paradę do Schönwerder, czyli do dzisiejszych [Skowarnek](https://adamzorib.github.io/skowarnki/). Wszystko trwało kilka minut. [333](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_206_245778/page/n2) Wojsko miało w Skowarnkach plac ćwiczeń, wydzierżawiony od pana Holtza. [335](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_204_245775/page/n2) We dworze w Bińczu przygotowano dla księcia kwaterę. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_205_245776)
 
-Jeszcze tego samego dnia książę pojechał na inspekcję do Słupska. Na stacji w dzisiejszych Kępicach czekał na niego Otto von Bismarck, od półtora roku już nie kanclerz. Mieszkał wtedy niedaleko, w swoim majątku w Warcinie, i chciał tam zostać do października. Wyglądał blado, ale krzepko, napisała gazeta. Widać było jednak, że trudno mu stać prosto jak żołnierz. Powiedział, że powitać księcia to jego obowiązek. Rozmawiali dwadzieścia minut. [336](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_207_245779/page/n0) W Słupsku książę miał zostać trzy dni, więc w Bińczu raczej nie nocował. [338](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_190_245760/page/n1)
+Jeszcze tego samego dnia książę pojechał na inspekcję do Słupska. Na stacji w dzisiejszych Kępicach czekał na niego Otto von Bismarck, od półtora roku już nie kanclerz. Rozmawiali dwadzieścia minut. [336](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_207_245779/page/n0) W Słupsku książę miał zostać trzy dni, więc w Bińczu raczej nie nocował. [338](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_190_245760/page/n1)
 
 W 1896 roku wśród świń barona wybuchła różyca. Landrat Kersten zaproponował próbę. Z Domisławia przywieziono dwie zaszczepione świnie i zamknięto je na kilka tygodni z chorymi. Dostały nawet krew i mięso padłej sztuki. Nie zachorowały, a ich właściciel Bernsten ogłosił to w prasie jako dowód, że szczepionka działa. [222](https://www.digitale-sammlungen.de/de/view/bsb12026415?page=72)
+
+W czerwcu 1897 roku baron dostał dyplom za owce na wystawie zwierząt w Człuchowie. [248](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507/page/n1/mode/2up)
+
+Z tych lat pochodzą pierwsze wiadomości o zakładach przy dworze. W sierpniu 1894 roku nadinspektor Kaul szukał przez gazetę mleczarza do mleczarni z napędem parowym, przerabiającej około 500 litrów na masło. W październiku 1898 roku zarządca Krause przyjmował ucznia do „nowo zbudowanej gorzelni”. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_178_247430) [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_237_259298)
 
 ### Pociąg zatrzymuje się poza wsią
 
 Budowę zaczęła prywatna Pomorska Kolej Centralna, *Pommersche Centralbahn*. Spółka zbankrutowała, a linię dokończyło państwo pruskie. [351](https://de.wikipedia.org/wiki/Pommersche_Centralbahn) 1 listopada 1877 roku pociągi z Chojnic dotarły do Człuchowa. 16 stycznia 1878 roku otwarto odcinek długości 30,46 kilometra z Człuchowa przez Bärenwalde do Hammerstein, dzisiejszego Czarnego, a 15 maja dalszy, do Szczecinka. W 1925 roku stacja dostała urzędowy dopisek: Bärenwalde (Kr Schlochau). [17](https://www.bahnstatistik.de/Direktionen/RBD_Danzig.htm) [18](https://www.polrails.net/linia-kolejowa-nr-210-chojnice-runowo-pomorskie-2024r/4139)
 
-Dziennik urzędowy rejencji pokazuje pierwsze tygodnie z bliska. Jeszcze w październiku 1877 roku gazeta zapowiadała otwarcie na 1 grudnia. Ostatecznie dyrekcja Kolei Wschodniej ogłosiła dzień 16 stycznia 1878 roku i rozkład: dwa pociągi mieszane, towarowo-osobowe, dziennie w każdą stronę, z wagonami drugiej, trzeciej i czwartej klasy. Bärenwalde było przystankiem i na razie przyjmowało tylko podróżnych. Przesyłki wagonowe dopuszczono od 1 lutego. Zanim to nastąpiło, między Bińczem a Czarnem osunął się nasyp i podróżni przesiadali się w miejscu uszkodzenia. [67](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665436) [65](https://archive.org/details/pbc.gda.pl.Nr_04_74352) [66](https://archive.org/details/pbc.gda.pl.Nr_06_74354)
-
-Osunięć było więcej. Według rządowego sprawozdania na naprawę nasypów między Bińczem a Chojnicami zużyto 29 tysięcy metrów sześciennych ziemi. Na stacji w Bińczu postawiono wtedy dom dla kolejarzy z pomieszczeniem do obsługi podróżnych i przesyłek. [236](https://www.digitale-sammlungen.de/de/view/bsb11383457?page=874)
-
 Podpisy pod udziałami w tej kolei zbierano już zimą z 1869 na 1870 rok. Na liście udziałowców jest panna Marie von Zitzewitz z Bińcza z kwotą trzech tysięcy talarów. Dalej stoi pani von Zitzewitz z domu von Brunn, przy kwocie piętnastu tysięcy. To najpewniej Pauline, matka Marie. W druku jest „Baerwalde”, czyli nazwa miasta Barwice. Ale tak samo, „von Zitzewitz, geb. von Brunn”, podpisywała swoje ogłoszenia Pauline z Bińcza. Czy obie zapłaciły, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [219](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=63)
 
 Niecały miesiąc przed otwarciem linii, 20 grudnia 1877 roku, sąd z Czarnego miał licytować w Bińczu sprzęt budowlany: 32 wagoniki, taczki, ponad kilometr starych szyn oraz kuźnię ze stajnią postawioną z desek na terenie kolei. Czyje to było, nie wiemy. [217](https://www.digitale-sammlungen.de/de/view/bsb11355009?page=391)
 
-Wiosną 1888 roku ten sam odcinek przerwała powódź, a ruch przywrócono pod koniec czerwca. Jesienią 1890 roku trwały roboty ziemne pod drugi tor. 9 października koło Bińcza lora z ładunkiem złamała nogę robotnikowi, którego odwieziono aż do Szczecinka, bo w Czarnem nie było szpitala. W lipcu 1891 roku dwie kompanie 1. Pułku Kolejowego doszły z układaniem szyn do Bińcza. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690221) [78](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392231) [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_157_245725)
+Dziennik urzędowy rejencji pokazuje pierwsze tygodnie z bliska. Jeszcze w październiku 1877 roku gazeta zapowiadała otwarcie na 1 grudnia. Ostatecznie dyrekcja Kolei Wschodniej ogłosiła dzień 16 stycznia 1878 roku i rozkład: dwa pociągi mieszane, towarowo-osobowe, dziennie w każdą stronę, z wagonami drugiej, trzeciej i czwartej klasy. Bärenwalde było przystankiem i na razie przyjmowało tylko podróżnych. Przesyłki wagonowe dopuszczono od 1 lutego. Zanim to nastąpiło, między Bińczem a Czarnem osunął się nasyp i podróżni przesiadali się w miejscu uszkodzenia. [67](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665436) [65](https://archive.org/details/pbc.gda.pl.Nr_04_74352) [66](https://archive.org/details/pbc.gda.pl.Nr_06_74354)
 
-W połowie marca 1889 roku pociągi zatrzymał śnieg. Zaspy zamknęły tory z Bińcza w obie strony, do Chojnic i do Szczecinka. [310](https://bibliotekacyfrowa.eu/Content/84952/91909.pdf#page=2) Po kilku dniach linia znów była przejezdna.
+Osunięć było więcej. Według rządowego sprawozdania na naprawę nasypów między Bińczem a Chojnicami zużyto 29 tysięcy metrów sześciennych ziemi. Na stacji w Bińczu postawiono wtedy dom dla kolejarzy z pomieszczeniem do obsługi podróżnych i przesyłek. [236](https://www.digitale-sammlungen.de/de/view/bsb11383457?page=874)
+
+Wiosną 1888 roku odcinek między Bińczem a Czarnem przerwała powódź, a ruch przywrócono pod koniec czerwca. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690221)
 
 Co powódź z 1888 roku znaczyła dla podróżnych, opisał jeden z nich w gdańskiej gazecie. 27 maja jechał przez Szczecinek do Gdańska. Kupując bilet, nie dowiedział się, że linia jest przerwana. Dopiero w drodze powiedział mu o tym konduktor. Z Hammersteinu do Bińcza przewieziono go omnibusem, czyli dużym wozem konnym. Do Chojnic dotarł o dziewiątej wieczorem i musiał tam nocować. Kolej oddała mu 50 fenigów. [250](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690229/page/n2/mode/2up)
 
-W tym samym 1888 roku na stacji w Bińczu uciekł konwojentom szewc Louis Böhm z [Czarnego](https://adamzorib.github.io/czarne/miasto/). Podejrzewano, że oszukał swoich wierzycieli. Złapano go w stodole w Szczecinku i wieziono do Chojnic. Dopiero jesienią jego kryjówkę w Berlinie odkrył tamtejszy dorożkarz. W lutym 1889 roku sprawę opisała gazeta z Chojnic. [369](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84937)
+W tym samym 1888 roku na stacji w Bińczu uciekł konwojentom szewc Louis Böhm z [Czarnego](https://adamzorib.github.io/czarne/miasto/). Podejrzewano, że oszukał swoich wierzycieli. Złapano go w stodole pod Szczecinkiem [377](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84939) i wieziono do Chojnic. Dopiero jesienią jego kryjówkę w Berlinie odkrył tamtejszy dorożkarz. W lutym 1889 roku sprawę opisała gazeta z Chojnic. [369](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84937) 1 marca sąd w Chojnicach skazał Böhma na dwa lata i dziewięć miesięcy ciężkiego więzienia. [378](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84940) Więcej o nim pisze [kronika Czarnego](https://adamzorib.github.io/czarne/miasto/#bohm1889).
+
+W połowie marca 1889 roku pociągi zatrzymał śnieg. Zaspy zamknęły tory z Bińcza w obie strony, do Chojnic i do Szczecinka. [310](https://bibliotekacyfrowa.eu/Content/84952/91909.pdf#page=2) Po kilku dniach linia znów była przejezdna.
 
 6 maja 1890 roku woda uszkodziła nasyp między Bińczem a Czarnem. Po trzygodzinnej ulewie z gradem wieczorny pociąg spóźnił się o godzinę. [251](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392032/page/n1/mode/2up)
+
+Jesienią 1890 roku trwały roboty ziemne pod drugi tor. 9 października koło Bińcza lora z ładunkiem złamała nogę robotnikowi, którego odwieziono aż do Szczecinka, bo w Czarnem nie było szpitala. W lipcu 1891 roku dwie kompanie 1. Pułku Kolejowego doszły z układaniem szyn do Bińcza. [78](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392231) [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_157_245725)
 
 Dojechać tu można było także rowerem. Przewodnik niemieckiego związku rowerzystów z 1896 roku opisuje trasę z Czarnego przez Bińcze i Debrzno do Koronowa, razem 91 kilometrów. Z Czarnego do Bińcza było 15,2 kilometra, z Bińcza do Debrzna 14,6. [255](https://www.digitale-sammlungen.de/de/view/bsb11809197?page=334)
 
 25 czerwca 1913 roku na stację przyszli uczniowie z Debrzna. Wyruszyli o trzeciej nad ranem. Na dworcu zagotowali coś do picia na nowej kuchence na drewno, a potem pojechali do Hammersteinu oglądać strzelanie artylerii. [252](https://archive.org/details/kpbc.umk.pl.1786_Konigliches_Progymnasium_zu_1914_001_237042/page/n5/mode/2up)
-
-W wyborach 1893 roku mieszkańcy Neubergen, dzisiejszego Przygórza, głosowali w Heinrichswalde, czyli w Uniechowie, a nie razem z Bińczem. Złożono na to skargę. Komisja parlamentu uznała, że jeśli kolonia należy do dóbr Bińcze, podział był niezgodny z prawem. Kazała to sprawdzić. Neubergen miało wtedy cztery domy i 76 mieszkańców. [218](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=777)
 
 Za koleją przyszła poczta. 15 grudnia 1885 roku dotychczasowy punkt pomocniczy zastąpiła agencja pocztowa „Bärenwalde (Westpreußen)”, położona dwa kilometry na południe od stacji, czyli we wsi. W styczniu 1886 roku otwarto przy niej placówkę telegraficzną. [72](https://archive.org/details/pbc.gda.pl.Nr_51_75649) [73](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_020_138963)
 
@@ -428,38 +430,30 @@ Latem 1887 roku profesor Robert Caspary z Królewca badał roślinność jezior 
 
 Była to jedna z jego ostatnich wypraw. Caspary zmarł 18 września 1887 roku i nie zdążył opracować notatek. Sprawozdanie ułożył z nich dr Abromeit i przedstawił na zjeździe pruskiego towarzystwa botanicznego. W druku z 1888 roku gospodarz z Bińcza jest już gospodarzem „zmarłego”. Kronika Biernatki podaje, że profesor zmarł w Iłowie w powiecie złotowskim. Z Iłowa pochodziła żona Wilkensa. Być może to rodzinne znajomości gospodarzy wyznaczyły trasę ostatniej podróży uczonego. [20](https://archive.org/details/schriftenderphys29phys/page/n102/mode/1up) [50](https://adamzorib.github.io/biernatka/) [70](https://archive.org/details/pbc.gda.pl.Nr_52_72952)
 
-Rok później rośliny powiatu badał Taubert. Zapisał, że jeszcze kilka lat wcześniej na północ od Bińcza rosły piękne lasy bukowe. Właściciel kazał je wyciąć z chciwości i niczego nie posadził. Na dużym obszarze zostały setki potężnych pniaków. Taubert chciał, żeby rząd zakazał takiej gospodarki, bo wysusza i jałowi ziemię. Nazwiska właściciela nie podał. [247](https://archive.org/details/schriftender718881889natu/page/n504/mode/2up)
+![Sierpień 1887 roku w sprawozdaniu botanika](assets/caspary.webp)
 
-W lipcu 1889 roku do lasu w Bińczu zajrzał jeszcze jeden badacz roślin, Max Grütter. Mieszkał wtedy w [Biskupnicy](https://adamzorib.github.io/biskupnica/). W bińczańskim lesie zapisał żarnowiec, krzew, który kwitnie na żółto. [370](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178)
-
-Tamtego lata w samym Bińczu też coś znaleziono. 18 lipca 1887 roku, miesiąc przed przyjazdem profesora, z czyszczonego stawu wydobyto beczkę pełną starych rzeczy. Na dnie ołowianych dzbanów i od środka na wieczkach widać było jeszcze bardzo dobrze Ukrzyżowanie. Tygle, najpewniej z brązu, miały od 10 do 20 centymetrów średnicy. [304](https://bibliotekacyfrowa.eu/Content/84161/90129.pdf#page=3) Całą zawartość beczki wylicza ramka poniżej.
+Sprawozdanie dr. Abromeita z rękopiśmiennych notatek Roberta Caspary’ego, druk z 1888 roku, s. 89. W pierwszym wierszu mylna data „17. 9.” i nazwisko gospodarza: Wilckens. [20](https://archive.org/details/schriftenderphys29phys/page/n102/mode/1up)
 
 > **Beczka w stawie**  
-> Miesiąc przed przyjazdem botanika gazeta doniosła o „osobliwym znalezisku” z Bińcza. Przy czyszczeniu stawu, który od lat się kurczył, znaleziono drewnianą beczkę. Były w niej trzy ołowiane dzbany, jakich używa się przy komunii, masywna mosiężna misa podobna do chrzcielnej, pięć metalowych tygli na nóżkach, miedziany kociołek, starodawny grot włóczni, wędzidła, części łańcuchów i kawałek pługa. Beczka stała pod warstwą torfu i grubą warstwą mułu. Kto i kiedy ją ukrył, gazeta nie zgaduje. Co stało się z przedmiotami, nie wiemy. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72202791)
+> 18 lipca 1887 roku, miesiąc przed przyjazdem botanika, w Bińczu czyszczono staw, który od lat się kurczył. Znaleziono w nim drewnianą beczkę. Gazeta nazwała to „osobliwym znaleziskiem”. Były w niej trzy ołowiane dzbany, jakich używa się przy komunii, masywna mosiężna misa podobna do chrzcielnej, pięć metalowych tygli na nóżkach, miedziany kociołek, starodawny grot włóczni, wędzidła, części łańcuchów i kawałek pługa. Na dnie dzbanów i od środka na wieczkach widać było jeszcze bardzo dobrze Ukrzyżowanie. Tygle, najpewniej z brązu, miały od 10 do 20 centymetrów średnicy. [304](https://bibliotekacyfrowa.eu/Content/84161/90129.pdf#page=3) Beczka stała pod warstwą torfu i grubą warstwą mułu. Kto i kiedy ją ukrył, gazeta nie zgaduje. Co stało się z przedmiotami, nie wiemy. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72202791)
 
 ![Osobliwe znalezisko, lipiec 1887 roku](assets/beczka.webp)
 
 Thorner Ostdeutsche Zeitung z 24 lipca 1887 roku, korespondencja z Człuchowa z 22 lipca. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72202791)
 
-![Sierpień 1887 roku w sprawozdaniu botanika](assets/caspary.webp)
+Rok później rośliny powiatu badał Taubert. Zapisał, że jeszcze kilka lat wcześniej na północ od Bińcza rosły piękne lasy bukowe. Właściciel kazał je wyciąć z chciwości i niczego nie posadził. Na dużym obszarze zostały setki potężnych pniaków. Taubert chciał, żeby rząd zakazał takiej gospodarki, bo wysusza i jałowi ziemię. Nazwiska właściciela nie podał. [247](https://archive.org/details/schriftender718881889natu/page/n504/mode/2up)
 
-Sprawozdanie dr. Abromeita z rękopiśmiennych notatek Roberta Caspary’ego, druk z 1888 roku, s. 89. W pierwszym wierszu mylna data „17. 9.” i nazwisko gospodarza: Wilckens. [20](https://archive.org/details/schriftenderphys29phys/page/n102/mode/1up)
+W lipcu 1889 roku do lasu w Bińczu zajrzał jeszcze jeden badacz roślin, Max Grütter. Mieszkał wtedy w [Biskupnicy](https://adamzorib.github.io/biskupnica/). W bińczańskim lesie zapisał żarnowiec, krzew, który kwitnie na żółto. [370](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178)
 
 ### Sprzedaż odnotowana w kilku wierszach
 
-31 sierpnia 1899 roku korespondent z Człuchowa doniósł toruńskiej gazecie o zmianie własności. Dobra rycerskie Bärenwalde, z dopiskiem „Dorf”, czyli wieś, sprzedała baronowa von der Goltz rotmistrzowi von Willisenowi za 525 000 marek. Sprzedającą była baronowa, nie baron. Dwa dni później małżonkowie Goltz ustanowili przed sądem w Czarnem pełną rozdzielność majątkową. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_207_160978) [90](https://archive.org/details/pbc.gda.pl.Nr_40_74528)
+31 sierpnia 1899 roku korespondent z Człuchowa doniósł toruńskiej gazecie o zmianie własności. Dobra rycerskie Bärenwalde, z dopiskiem „Dorf”, czyli wieś, sprzedała baronowa von der Goltz rotmistrzowi von Willisenowi za 525 000 marek. Dwa dni później małżonkowie Goltz ustanowili przed sądem w Czarnem pełną rozdzielność majątkową. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_207_160978) [90](https://archive.org/details/pbc.gda.pl.Nr_40_74528)
 
 ![Pięćset dwadzieścia pięć tysięcy marek](assets/sprzedaz99.webp)
 
 Thorner Presse z 3 września 1899 roku. „Das Rittergut Bärenwalde (Dorf) ist von der Baronin v. d. Goltz für 525 000 Mark an Herrn Rittmeister v. Willisen verkauft worden.” [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_207_160978)
 
-W grudniu 1899 roku grudziądzki „Der Gesellige” odnotował skutek uboczny. Baron, który „sprzedał swój majątek”, stracił miejsce w sejmiku powiatowym, a na jego miejsce wybrano asesora sądowego dr. Gausego. Księga adresowa z 1903 roku zapisuje właściciela jako von Willissen, przez dwa s. [21](https://kpbc.umk.pl/Content/259544/PDF/KM_02475_1899_299.pdf#page=2) [23](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up)
-
-### Polowania na zające
-
-7 grudnia 1889 roku szesnastu strzelców zabiło 122 zające i lisa. Królem polowania został landrat Kersten z Człuchowa, z piętnastoma zającami. Do saren gospodarz strzelać zabronił. Leśniczy Metzing pisał z dumą, że dawniej nie trafiano nawet pięćdziesięciu zajęcy. Zimą dokarmiał zwierzynę i tępił wszystko, co na nią polowało. W kilka lat zginęło 61 lisów, 254 ptaki drapieżne, 27 psów i 14 kotów. [225](https://www.digitale-sammlungen.de/de/view/bsb11661007?page=517)
-
-Dziesięć lat później, w pierwszą zimę po sprzedaży majątku, wynik był skromniejszy. W grudniu 1899 roku na dobrach rycerskich Bärenwalde siedmiu strzelców upolowało 43 zające. W pobliskim Olszanowie padło ich dwadzieścia i jeden lis. [156](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_296_259541/page/n4/mode/1up)
+W grudniu 1899 roku grudziądzki „Der Gesellige” odnotował skutek uboczny. Baron, który „sprzedał swój majątek”, stracił miejsce w sejmiku powiatowym, a na jego miejsce wybrano asesora sądowego dr. Gausego. [21](https://kpbc.umk.pl/Content/259544/PDF/KM_02475_1899_299.pdf#page=2)
 
 Sprzedaży dóbr przy wsi nie należy mylić z inną, z tego samego lata. 27 sierpnia 1899 roku gazeta podała, że dobra rycerskie Bärenwalde panny Marie von Zitzewitz kupił na licytacji przymusowej Ernst von Zitzewitz za 103 000 marek. Gazeta dodała, że rodzina miała je ponad sto lat. Chodziło najpewniej o majątek przy dawnej hucie, od 1884 roku zaliczany do Raciniewa. Notatka tego nie precyzuje. W ciągu jednego tygodnia zmieniły więc właścicieli oba majątki noszące tę samą nazwę. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_201_259446) [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248) [50](https://adamzorib.github.io/biernatka/)
 
@@ -469,7 +463,13 @@ Panna Marie miała też mniejszy majątek, trochę ponad 120 hektarów, zapisany
 
 Der Gesellige, nr 299 z 21 grudnia 1899 roku. Informacja o zmianie w sejmiku ukazała się dwa dni po dacie korespondencji. O samej sprzedaży gazety pisały już we wrześniu. [21](https://kpbc.umk.pl/Content/259544/PDF/KM_02475_1899_299.pdf#page=2) [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_207_160978)
 
-### Dwie śmierci i sikawka
+### Polowania na zające
+
+7 grudnia 1889 roku szesnastu strzelców zabiło 122 zające i lisa. Królem polowania został landrat Kersten z Człuchowa, z piętnastoma zającami. Do saren gospodarz strzelać zabronił. Leśniczy Metzing pisał z dumą, że dawniej nie trafiano nawet pięćdziesięciu zajęcy. Zimą dokarmiał zwierzynę i tępił wszystko, co na nią polowało. W kilka lat zginęło 61 lisów, 254 ptaki drapieżne, 27 psów i 14 kotów. [225](https://www.digitale-sammlungen.de/de/view/bsb11661007?page=517)
+
+Dziesięć lat później, w pierwszą zimę po sprzedaży majątku, wynik był skromniejszy. W grudniu 1899 roku na dobrach rycerskich Bärenwalde siedmiu strzelców upolowało 43 zające. W pobliskim Olszanowie padło ich dwadzieścia i jeden lis. [156](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_296_259541/page/n4/mode/1up)
+
+### Wypadki w okolicy i sikawka strażacka
 
 W maju 1889 roku w jeziorze koło Schönwerder, dziś Skowarnek, znaleziono ciało robotnika Bösego z Krzemieniewa. Zimą pracował w lesie bärenwaldzkim i nagle zniknął. Gazeta podejrzewała zbrodnię. Wyniku śledztwa nie znamy. [166](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72208823/page/n1/mode/1up)
 
@@ -541,11 +541,13 @@ W pierwszej linii po nazwie Altbraa występują obie miejscowości. Na tej samej
 
 ### Priebe na konferencji i wśród pszczelarzy
 
-Posada w Bińczu wakowała od 1 lipca 1877 roku i ponownie od 1 kwietnia 1881 roku. Ogłoszenia nie podają, komu ją powierzono. W programie konferencji nauczycieli na 31 sierpnia 1887 roku w Debrznie widnieje referat nauczyciela Priebego z Bärenwalde. W styczniu 1893 roku osoba o tym samym nazwisku i zawodzie stanęła na czele towarzystwa pszczelarskiego w [Barkowie](https://adamzorib.github.io/barkowo/). Kalendarz na 1892 rok wymienia nauczyciela Priebego jako prezesa koła w Chrząstowie. Miejscowość zapisano tam „Bärwalde”. [241](https://www.digitale-sammlungen.de/de/view/bsb11560167?page=141) Czy to dwa koła, czy jedno pod inną nazwą, nie wiemy. [64](https://archive.org/details/pbc.gda.pl.Nr_18_75193) [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280) [76](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689620) [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.018.10605978)
+Posada w Bińczu wakowała od 1 lipca 1877 roku i ponownie od 1 kwietnia 1881 roku. Ogłoszenia nie podają, komu ją powierzono. W programie konferencji nauczycieli na 31 sierpnia 1887 roku w Debrznie widnieje referat nauczyciela Priebego z Bärenwalde. [64](https://archive.org/details/pbc.gda.pl.Nr_18_75193) [68](https://archive.org/details/pbc.gda.pl.Nr_10_75280) [76](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689620)
 
 Na konferencję w Debrznie przyjechało 200 nauczycieli. Najpierw Hugo Conwentz, dyrektor gdańskiego muzeum, opowiedział o przyrodzie powiatu człuchowskiego. Mówił, że w tutejszych torfowiskach leżą szczątki łosi, reniferów i niedźwiedzi, a bobry zniknęły z okolicy dopiero na początku XIX wieku. Później wystąpił Priebe z wykładem z psychologii. [305](https://bibliotekacyfrowa.eu/Content/84198/90168.pdf#page=2) Według programu dowodził, że pokazywanie rzeczy na lekcji musi nadążać za rozwojem dziecka.
 
 W połowie lat osiemdziesiątych Priebe mówił do nauczycieli z całej prowincji, zebranych w Iławie. Temat dobrze znał: jak uczyć w szkole, w której jest jedna klasa i jeden nauczyciel. Opisał, z czym się tam zmaga. Dzieci chodzą nieregularnie, klasy są przepełnione, a nauka trwa krócej. Jeśli nauczyciel chce prowadzić każdą grupę dokładnie według programu, ma dla niej tylko chwilę. Priebe radził więc patrzeć na to, ile dziecko potrafi przyjąć, i uczyć je samodzielności. „Możliwie jedno po drugim, możliwie rzadko jedno przez drugie”, mówił. Po wykładzie dyskutowano, ale niczego nie uchwalono. [240](https://www.digitale-sammlungen.de/de/view/bsb11870314?page=571)
+
+Nauczyciele mieli też własne towarzystwo wędrowne. Zbierało się co kwartał, za każdym razem w innej wsi. 19 stycznia 1889 roku przyszła kolej na Bińcze i przyjechali prawie wszyscy członkowie. Churszynski z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) mówił o tym, jak korzystać na lekcjach z przysłów. Towarzystwo trzymało się zasady, że na zebraniach mówi się tylko o pracy w szkole. [307](https://bibliotekacyfrowa.eu/Content/84862/91859.pdf#page=3)
 
 Do Bińcza zjeżdżali się też pszczelarze z całego powiatu. 17 lipca 1887 roku, mimo deszczu, przyjechało na doroczne zebranie trzydziestu kilku panów, w tym dwóch z Chojnic. Wysłuchali instruktora, który wrócił z ośmiodniowego objazdu pasiek. Potem obejrzeli pasiekę z 50 rojami. Ćwiczyli wybieranie i wirowanie miodu, a także wypędzanie pszczół z ula bębnieniem, żeby utworzyć nowe rodziny. [304](https://bibliotekacyfrowa.eu/Content/84161/90129.pdf#page=3) Czyja była ta pasieka, gazeta nie podała.
 
@@ -553,7 +555,7 @@ Rok 1888 był dla pszczół fatalny. Korespondent z Bińcza napisał w maju 1889
 
 18 sierpnia 1889 roku pszczelarze znów zebrali się w Bińczu. Rozmawiali o tym, czego nauczył ich rok 1888. Postanowili, że doświadczony pszczelarz przynajmniej raz w roku obejrzy pasiekę każdego członka i sprawdzi matki. Mówiono też o zgnilcu, zaraźliwej chorobie pszczelich larw. Na koniec próbowano odwirować gęsty miód wrzosowy. [309](https://bibliotekacyfrowa.eu/Content/85106/92076.pdf#page=3)
 
-Nauczyciele mieli też własne towarzystwo wędrowne. Zbierało się co kwartał, za każdym razem w innej wsi. 19 stycznia 1889 roku przyszła kolej na Bińcze i przyjechali prawie wszyscy członkowie. Churszynski z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) mówił o tym, jak korzystać na lekcjach z przysłów. Towarzystwo trzymało się zasady, że na zebraniach mówi się tylko o pracy w szkole. [307](https://bibliotekacyfrowa.eu/Content/84862/91859.pdf#page=3)
+Kalendarz na 1892 rok wymienia nauczyciela Priebego jako prezesa koła w Chrząstowie. Miejscowość zapisano tam „Bärwalde”. [241](https://www.digitale-sammlungen.de/de/view/bsb11560167?page=141) W styczniu 1893 roku osoba o tym samym nazwisku i zawodzie stanęła na czele towarzystwa pszczelarskiego w [Barkowie](https://adamzorib.github.io/barkowo/). [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.018.10605978) Czy to dwa koła, czy jedno pod inną nazwą, nie wiemy.
 
 11 lutego 1914 roku toruńska „Die Presse” doniosła o przyznaniu emerytowanemu nauczycielowi Priebemu z Bińcza Orła Kawalerów Królewskiego Orderu Domowego Hohenzollernów. Czy wszystkie te wiadomości dotyczą Paula? Zgodność miejsca, zawodu i zainteresowań przemawia za połączeniem zwłaszcza wzmianek z lat 1884–1887. W notatce o odznaczeniu brakuje imienia. Jeszcze ostrożniej trzeba czytać wiadomość z 1916 roku. Podano w niej inne imię i inną pisownię nazwiska, „Georg Priede-Bärenwalde”. [26](https://kpbc.umk.pl/Content/168587/PDF/KM_01427_1914_035.pdf#page=6) [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_075_169684) [126](https://archive.org/details/verzeichnisvonfo00richuoft/page/n75/mode/1up) [127](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF%20czarno-bia%C5%82y/34856_cz-b_300.pdf#page=131)
 
@@ -669,9 +671,11 @@ Kim był nowy właściciel? Urodził się w 1847 roku w Gandersheim. W księdze 
 
 Berlin znał Kocha jako bankiera, a miejscowa gazeta pisała o nim jako o konsulu generalnym. Biogram wyjaśnia dlaczego. Przez dziesięć lat kierował tureckim konsulatem generalnym, po czym otrzymał godność honorowego konsula generalnego. Jego dobra obejmowały także sąsiednie Adelig Rutenberg i Neuberge. [129](https://www.deutsche-biographie.de/gnd136109608.html) [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_213_166711)
 
+We wrześniu 1912 roku pod Czarnem odbywały się manewry. W sobotę rano następca tronu wstąpił na krótko do dóbr Bärenwalde, „należących do konsula generalnego Kocha”, i zjadł tam śniadanie z kwaterującym we dworze generałem. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_213_166711)
+
 Koch ma też udział w jednym z najsłynniejszych znalezisk z okolicy. Podarował muzeum w Gdańsku dużą czarną urnę z Olszanowa, pokrytą rysunkami ludzi i zwierząt. 7 kwietnia 1914 roku pokazał ją tam profesor Kumm. Uznał, że to „bez wątpienia” sceny myśliwskie. Jak wyglądają, pokazuje [Kronika Olszanowa](https://adamzorib.github.io/olszanowo/#polowanie). [263](https://archive.org/details/schriftende1419151918natu/page/n51/mode/1up)
 
-We wrześniu 1912 roku pod Czarnem odbywały się manewry. W sobotę rano następca tronu wstąpił na krótko do dóbr Bärenwalde, „należących do konsula generalnego Kocha”, i zjadł tam śniadanie z kwaterującym we dworze generałem. Trzy lata później majątkiem kierował „v. Koch’sche Hauptverwaltung”, zarząd główny z własnym urzędem rentowym, który przez gazetę szukał pracownicy znającej rachunkowość, stenografię i maszynę do pisania. W 1918 roku Rudolf von Koch występuje jako „Fideikommißherr”, czyli właściciel majątku niepodzielnego, dziedziczonego w jednej linii. Książka telefoniczna z 1914 roku pokazuje to od strony technicznej. Bińcze miało własną sieć z jedenastoma numerami. Numer 1 należał do von Kocha, siódemka do zarządu dóbr, jedenastka do leśnictwa, dziesiątka do folwarku Neubergen. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_213_166711) [98](https://archive.org/details/dlibra.bibliotekaelblaska.pl.234.17880584) [100](https://archive.org/details/deutsche-forst-zeitung-33) [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610)
+W 1915 roku majątkiem kierował „v. Koch’sche Hauptverwaltung”, zarząd główny z własnym urzędem rentowym, który przez gazetę szukał pracownicy znającej rachunkowość, stenografię i maszynę do pisania. W 1918 roku Rudolf von Koch występuje jako „Fideikommißherr”, czyli właściciel majątku niepodzielnego, dziedziczonego w jednej linii. [98](https://archive.org/details/dlibra.bibliotekaelblaska.pl.234.17880584) [100](https://archive.org/details/deutsche-forst-zeitung-33) W 1914 roku dobra miały cztery telefony. Więcej o nich w części Telefony w Bińczu. [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610)
 
 ![Jedenaście numerów w 1914 roku](assets/telefon14.webp)
 
@@ -679,7 +683,7 @@ Spis abonentów sieci Bärenwalde, Westpr. Większość numerów należy do gosp
 
 W sierpniu 1912 roku parafia dostała nowego duchownego. Pastor Krickau z Schapen w prowincji hanowerskiej został powołany do kościołów w Olszanowie, Bińczu i Raciniewie. W grudniu 1914 roku wieczorny pociąg rozbił na przejeździe do Neubergen, tuż za stacją, wóz piwny ze składu szczecineckiego browaru w Czarnem. Zginęły oba konie, woźnica zdążył się uratować. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_203_166688) [97](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069575)
 
-Kiedy Biernatka oddzieliła się od Bińcza? Gmina wskazuje rok 1929, atlas dziedzictwa ewangelickiego rok 1928, a gminny program opieki nad zabytkami pisze, że była folwarkiem Bińcza do 1800 roku. Urzędową granicę przesunięto wcześniej. 29 grudnia 1883 roku majątek przy hucie przyłączono do obszaru Raciniewo. [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248) Dlatego zapewne w 1903 roku wydawca księgi adresowej przypisywał Bärenwalder Glashütte do Raciniewa. Przy nazwach pochodzących od huty trzeba za każdym razem sprawdzić, czy mowa o własności, granicach jednostki urzędowej czy o osadzie. [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [15](https://bip.czarne.pl/dokumenty/2671) [23](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) [50](https://adamzorib.github.io/biernatka/)
+Kiedy Biernatka oddzieliła się od Bińcza? Gmina wskazuje rok 1929, atlas dziedzictwa ewangelickiego rok 1928, a gminny program opieki nad zabytkami pisze, że była folwarkiem Bińcza do 1800 roku. Urzędową granicę przesunięto jednak już 29 grudnia 1883 roku. [71](https://archive.org/details/pbc.gda.pl.Nr_05_76248) Dlatego zapewne w 1903 roku wydawca księgi adresowej przypisywał Bärenwalder Glashütte do Raciniewa. Przy nazwach pochodzących od huty trzeba za każdym razem sprawdzić, czy mowa o własności, granicach jednostki urzędowej czy o osadzie. [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) [15](https://bip.czarne.pl/dokumenty/2671) [23](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) [50](https://adamzorib.github.io/biernatka/)
 
 Gminna kronika pisze, że majątek w Bińczu rozparcelowano w 1930 roku i powstały gospodarstwa chłopskie. Niemieckie gazety pokazują, że zaczęto wcześniej, najpóźniej jesienią 1928 roku. [341](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GW4RY67V3ECHTF6UTEJ3Z3MMJZ2VRFLF?issuepage=1) [342](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OJ2TI3U5EKZRTV7CFCXWRJ4CLF5VPNUJ?issuepage=9) Urzędowe kalendarium obwodu Łoża notuje następny krok: 1 stycznia 1931 roku obszar dworski Bińcze stał się gminą wiejską. Ze wszystkich obszarów dworskich obwodu przetrwał najdłużej. [4](https://czarne.pl/solectwo-bincze.html) [53](http://www.territorial.de/pommern/schlocha/loosen.htm)
 
@@ -697,7 +701,7 @@ Ile to kosztowało? Ziemię w Bińczu i Domisławiu dzieliła spółka „Gren
 
 Zimą 1930 roku następna wycieczka jechała pociągiem dwanaście godzin. Wysiadła w [Wierzchowie](https://adamzorib.github.io/wierzchowo/) i jeszcze tego samego dnia chodziła po Bińczu. Osadnicy byli z okolic Münsteru i Oldenburga, a jeden znad dolnego Renu. Mówili, że są zadowoleni, choć początek jest trudny. Domy wyglądały jeszcze goło. Osadnicy prosili, żeby przyjechać za trzy lata, bo wtedy będzie tu wyglądać inaczej. Autor relacji chwalił gościnność i ziemię. Sam też postanowił się osiedlić, ale najpewniej w innym miejscu. Czekał dopiero na budowę domów, a w Bińczu osadnicy już mieszkali. Gazety wydrukowały jego relację w lutym, a jedna powtórzyła ją w lipcu. [350](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZE6RFPAG6HKA7SZFEQ4XYP7JIKTE6XA?issuepage=5) [346](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3K2PSEND6UVKKLDMD4ECHOD6XJFKTJH?issuepage=14)
 
-W czerwcu 1930 roku, w tygodniu Zielonych Świątek, nowe osiedla objeżdżało także ośmiu księży. Siedmiu było z Westfalii, jeden znad dolnego Renu. Towarzyszył im prałat Kaller z Piły, zwierzchnik tutejszych katolików. Byli w [Barkowie](https://adamzorib.github.io/barkowo/), w Bińczu i w [Sąpolnie](https://adamzorib.github.io/sapolno/). [345](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3IY5K7M673QAELYK5DXCIUOTSKQ7KEM7?issuepage=5) Pamiętajmy, kto to pisał. Gazety drukowały relacje, które miały zachęcić następnych. Urzędy popierały też osiedlanie Niemców blisko polskiej granicy. [341](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GW4RY67V3ECHTF6UTEJ3Z3MMJZ2VRFLF?issuepage=1) Przeciwnik rządu widział tę samą wieś inaczej.
+W czerwcu 1930 roku, w tygodniu Zielonych Świątek, nowe osiedla objeżdżało także ośmiu księży. Siedmiu było z Westfalii, jeden znad dolnego Renu. Towarzyszył im prałat Kaller z Piły, zwierzchnik tutejszych katolików. Byli w [Barkowie](https://adamzorib.github.io/barkowo/), w Bińczu i w [Sąpolnie](https://adamzorib.github.io/sapolno/). [345](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3IY5K7M673QAELYK5DXCIUOTSKQ7KEM7?issuepage=5) Takie relacje w gazetach miały zachęcić następnych osadników. Urzędy popierały też osiedlanie Niemców blisko polskiej granicy. [341](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GW4RY67V3ECHTF6UTEJ3Z3MMJZ2VRFLF?issuepage=1) Przeciwnik rządu widział tę samą wieś inaczej.
 
 O podziale mówiono też w Reichstagu. 25 czerwca 1930 roku komunistyczny poseł Putz nazwał Bińcze i Domisław „wzorcowymi osiedlami” założonymi latem 1929 roku. Osadnicy wprowadzali się od sierpnia do października. W maju 1930 roku mieli mu powiedzieć, że najchętniej zapytaliby kogoś, ile im zapłaci, żeby mogli wrócić do domu. Obiecano im ziemię pod koniczynę i dwukośne łąki, a zastali, według posła, lotny piasek i pokrzywy. Mówił też o opłatach. Obiecywano 14,10 marki rocznie od morgi, a w umowie miało być 17,80. Putz atakował rządową politykę osadniczą i nie rozdzielał, co widział w której wsi. Rok 1929 zgadza się z gazetami, bo w sierpniu budowa była prawie skończona. [221](https://www.digitale-sammlungen.de/de/view/bsb00000112?page=575)
 
@@ -723,7 +727,7 @@ Ten sam arkusz w powiększeniu. Po wschodniej stronie głównej drogi park i pod
 
 ### Zakonnicy kupują pałac
 
-4 lutego 1930 roku gazeta z Saksonii podała, że pałac w Bińczu przeszedł na własność zgromadzenia Świętej Rodziny z Wanne-Eickel w Westfalii. Zakonnicy chcieli tu otworzyć szkołę dla przyszłych misjonarzy. Pierwsi mieli przyjechać w najbliższych tygodniach. [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6SKPQZ4K52NXO6QAIJVL2SDV2WWNET6?issuepage=7) W lutym uczestnik zimowej wycieczki pisał, że w dawnym pałacu wkrótce będzie szkoła misyjna. [350](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZE6RFPAG6HKA7SZFEQ4XYP7JIKTE6XA?issuepage=5) W lipcu, kiedy tekst wydrukowano drugi raz, szkoła miała już tam być. Dzięki niej osadnicy mieli swój kościół w środku wsi. Dotychczasowy kościół w Bińczu był ewangelicki. Pomylił tylko zakony, bo napisał o „białych ojcach”. [346](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3K2PSEND6UVKKLDMD4ECHOD6XJFKTJH?issuepage=14)
+4 lutego 1930 roku gazeta z Saksonii podała, że pałac w Bińczu przeszedł na własność zgromadzenia Świętej Rodziny z Wanne-Eickel w Westfalii. Zakonnicy chcieli tu otworzyć szkołę dla przyszłych misjonarzy. Pierwsi mieli przyjechać w najbliższych tygodniach. [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6SKPQZ4K52NXO6QAIJVL2SDV2WWNET6?issuepage=7) W lutym uczestnik zimowej wycieczki pisał, że w dawnym pałacu wkrótce będzie szkoła misyjna. [350](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZE6RFPAG6HKA7SZFEQ4XYP7JIKTE6XA?issuepage=5) W lipcu, kiedy tekst wydrukowano drugi raz, szkoła miała już tam być. Dzięki niej osadnicy mieli swój kościół w środku wsi. Dotychczasowy kościół w Bińczu był ewangelicki. Autor relacji pomylił tylko nazwę zakonu, bo napisał o „białych ojcach”. [346](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3K2PSEND6UVKKLDMD4ECHOD6XJFKTJH?issuepage=14)
 
 ![Pałac zmienia właściciela](assets/misja1930.webp)
 
@@ -741,7 +745,7 @@ Opisali niedzielę 16 marca. Był to państwowy dzień pamięci poległych żoł
 
 Potem czekała ich niespodzianka. Poszli do żwirowni, godzinę drogi, szukać skamieniałości. Prawie wszyscy kładli się na brzuchu. Wkrótce jeden zawołał: „Mam jedną!”. Znaleźli dużo skamieniałych muszli. O dziewiątej wieczorem zaczynała się cisza nocna. [348](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ALUFLI4FBB2ZPNMNKMWB2542FX2QVITT?issuepage=6)
 
-Chłopcy piszą, że bardzo im się tu podoba. O bombach nie ma ani słowa. List podpisał też opiekun z Hitlerjugend, a gazety kontrolowało wtedy państwo. [348](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ALUFLI4FBB2ZPNMNKMWB2542FX2QVITT?issuepage=6) W jakim domu mieszkali, chłopcy nie napisali. Dom miał piętro, sypialnie, jadalnię i park. To najpewniej dawny pałac. Historyk seminarium pisze, że w czasie wojny była w nim Hitlerjugend. [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436)
+Chłopcy piszą, że bardzo im się tu podoba. O bombach nie ma ani słowa. List podpisał też opiekun z Hitlerjugend, a gazety kontrolowało wtedy państwo. [348](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ALUFLI4FBB2ZPNMNKMWB2542FX2QVITT?issuepage=6) W jakim domu mieszkali, chłopcy nie napisali. Dom miał piętro, sypialnie, jadalnię i park. To najpewniej dawny pałac.
 
 ### Telefony w Bińczu
 
@@ -753,10 +757,6 @@ Od 1 marca 1928 roku do Bińcza można było zadzwonić z Krakowa. Krakowska gaz
 
 Centrala Barkenfelde, czyli Barkowo. Numer 23: dom misyjny. Numer 36: mleczarnia Heinricha Feuerbacha. Numer 32: ekspedycja towarowa kolei. Numer 41: leśniczówka. Numer 22: gospoda Emila Reddiesa. Nazwiska abonentów to dane sprzed ponad osiemdziesięciu lat. [121](https://archive.org/details/rtb-1-aach-berlichingen/RTB_1_Aach-Berlichingen/page/n424/mode/1up)
 
-## 1945–1989 · Wieś zmienia nazwę, pałac zmienia przeznaczenie
-
-Na mapie z lat trzydziestych droga ze wsi na stację ma po jednej stronie las, po drugiej otwarte pola. Tędy w lutym 1945 roku przeszedł front. [4](https://czarne.pl/solectwo-bincze.html) [34](http://igrek.amzp.pl/details.php?id=7233)
-
 ### Rozkład jazdy z lipca 1944 roku
 
 Rozkład ważny od 3 lipca 1944 roku wymienia na stacji Bärenwalde po pięć pociągów w każdą stronę. Do Człuchowa i Chojnic odjeżdżały o 6.55, 10.17, 14.31, 17.47 i 23.05. Do Czarnego i Szczecinka o 6.49, 8.19, 14.02, 16.49 i 21.24. Falista linia przy części godzin oznacza pociąg, który nie kursował codziennie albo jeździł tylko przez pewien czas. W 1878 roku zaczynano od dwóch par pociągów dziennie. Późniejszego niemieckiego rozkładu tej linii nie znamy. Czy w drugiej połowie 1944 roku pociągi trzymały się tabeli, druk nie mówi. [159](https://archive.org/details/pbc.gda.pl.Amtlicher_Taschenfahrplan_1944_1945/page/n41/mode/1up) [65](https://archive.org/details/pbc.gda.pl.Nr_04_74352)
@@ -764,6 +764,10 @@ Rozkład ważny od 3 lipca 1944 roku wymienia na stacji Bärenwalde po pięć po
 ![Pociągi przez Bärenwalde, 1944](assets/rozklad1944.webp)
 
 Fragment tabeli 124m rozłożony na dwie części. U góry pociągi do Chojnic, czytane w dół. U dołu pociągi do Szczecinka, czytane w górę. [159](https://archive.org/details/pbc.gda.pl.Amtlicher_Taschenfahrplan_1944_1945/page/n41/mode/1up)
+
+## 1945–1989 · Wieś zmienia nazwę, pałac zmienia przeznaczenie
+
+Na mapie z lat trzydziestych droga ze wsi na stację ma po jednej stronie las, po drugiej otwarte pola. Tędy w lutym 1945 roku przeszedł front. [4](https://czarne.pl/solectwo-bincze.html) [34](http://igrek.amzp.pl/details.php?id=7233)
 
 ### Luty 1945 roku
 
@@ -789,8 +793,6 @@ Ile gospodarstw zajęli osadnicy w samej wsi i ilu Niemców stąd wysiedlono, ni
 
 Pierwszy numer dziennika szczecińskiej dyrekcji kolei wyszedł 1 września 1945 roku. Na siódmej stronie wydrukowano pochwały. Listę otwiera Jan Nestoruk ze stacji Bärenwalde, czyli z Bińcza. Obok niego wymieniono Stanisława Kryka ze stacji w Człuchowie. Dyrektor dziękował im i wszystkim pracownikom obu stacji „za gorliwą pracę nad odbudową i zabezpieczeniem urządzeń stacyjnych”. Stacja miała więc już polską obsługę, ale w druku jeszcze niemiecką nazwę. [261](https://polona.pl/preview/9fc057af-0072-47e0-83e8-9d77d3426e58)
 
-Poczta działała najpóźniej 1 stycznia 1948 roku. Była to agencja najniższego, trzeciego stopnia, otwarta od ósmej do piętnastej. Listy przywożono pociągiem z linii Chojnice–Szczecinek. [262](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0)
-
 ### Kartka z wyrokiem
 
 21 maja 1946 roku partyzanci majora Zygmunta Szendzielarza „Łupaszki” wracali z Bobolic. Walczyli z władzą komunistyczną. Wieźli dwóch ludzi z tamtejszej placówki Urzędu Bezpieczeństwa. Na krótkim postoju między [Olszanowem](https://adamzorib.github.io/olszanowo/#maj46) a Bińczem obu rozstrzelali. Przy ciałach zostawili kartkę z wyrokiem „za zdradę Narodu Polskiego”. Jedne źródła nazywają zabitych referentami, inne wartownikami. [332](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
@@ -815,11 +817,11 @@ Stacja w Bińczu przydała się wysiedlonym jeszcze raz. W latach pięćdziesią
 
 ### Barwice czy Bińcze?
 
-Gmina podaje, że w pierwszym okresie używano przejściowej nazwy Barwice, a od 1946 roku Bińcze. W dziennikach urzędowych Barwic przy Bińczu nie ma. Jedyny znany nam druk to informator przemysłowy z 1948 roku, w którym gorzelnia rolnicza ma adres „Barwice Bincze, tel. 1, p. Henryków, pow. Człuchów”. Henryków to przejściowa nazwa [Uniechowa](https://adamzorib.github.io/uniechow/#nazwa), po niemiecku Heinrichswalde. Pod tą nazwą wieś jest też w dzienniku urzędowym z marca 1947 roku. [368](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n13/mode/1up) Barwice są urzędową nazwą miasta Bärwalde w powiecie szczecineckim. Dwa niemieckie Bärwalde i Bärenwalde łatwo było pomylić. [4](https://czarne.pl/solectwo-bincze.html) [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS017020_1948_001) [113](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf)
+Gmina podaje, że w pierwszym okresie używano przejściowej nazwy Barwice, a od 1946 roku Bińcze. W dziennikach urzędowych Barwic przy Bińczu nie ma. Jedyny znany nam druk to informator przemysłowy z 1948 roku, w którym gorzelnia rolnicza ma adres „Barwice Bincze, tel. 1, p. Henryków, pow. Człuchów”. Henryków to przejściowa nazwa [Uniechowa](https://adamzorib.github.io/uniechow/#nazwa), po niemiecku Heinrichswalde. Uniechów jest pod tą nazwą także w dzienniku urzędowym z marca 1947 roku. [368](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n13/mode/1up) Barwice są urzędową nazwą miasta Bärwalde w powiecie szczecineckim. Dwa niemieckie Bärwalde i Bärenwalde łatwo było pomylić. [4](https://czarne.pl/solectwo-bincze.html) [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS017020_1948_001) [113](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf)
 
 Urzędowy ślad znajdujemy w rozporządzeniu z 15 marca 1947 roku. W „Monitorze Polskim” naprzeciw niemieckiego Bärenwalde podano polską nazwę, końcówkę dopełniacza i przymiotnik: Bińcze, -cza, binecki. Trzy wiersze niżej stoi sąsiednie Barkowo. Dzisiejszy wykaz urzędowy podaje przymiotnik bińczeński. [37](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=1) [125](https://dziennikustaw.gov.pl/D2013000020001.pdf)
 
-Szczeciński dziennik wojewódzki z kwietnia 1947 roku dodaje nazwy osad: Zehnruthen to Wygonki, Neubergen to Przygórze, leśniczówka Bärenwalde to Trzciniec, a dawna huta to Trzcinne. Rok później ten sam dziennik, wyliczając gromady gminy [Cierznie](https://adamzorib.github.io/cierznie/), użył jeszcze nazw tymczasowych. Przy gromadzie „Bincze” stoją majątki Nowa Góra i Dziesięcinów. Kto szuka przodków w aktach z tych lat, powinien znać obie pary nazw. Trzcinne i Trzciniec się nie przyjęły. Wygonki są dziś kolonią, a Przygórze przysiółkiem Raciniewa. [112](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [113](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf) [125](https://dziennikustaw.gov.pl/D2013000020001.pdf)
+Szczeciński dziennik wojewódzki z kwietnia 1947 roku dodaje nazwy osad: Zehnruthen to Wygonki, Neubergen to Przygórze, leśniczówka Bärenwalde to Trzciniec, a dawna huta to Trzcinne. Rok później ten sam dziennik, wyliczając gromady gminy [Cierznie](https://adamzorib.github.io/cierznie/), użył jeszcze nazw tymczasowych. Przy gromadzie „Bincze” stoją majątki Nowa Góra i Dziesięcinów. W czerwcu 1950 roku dziennik ogłosił, że mają się nazywać Przygórze i Wygonki. [172](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up) Kto szuka przodków w aktach z tych lat, powinien znać obie pary nazw. Trzcinne i Trzciniec się nie przyjęły. Wygonki są dziś kolonią, a Przygórze przysiółkiem Raciniewa. [112](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [113](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf) [125](https://dziennikustaw.gov.pl/D2013000020001.pdf)
 
 ![Gromada Bincze z Nową Górą i Dziesięcinowem](assets/gromada48.webp)
 
@@ -837,73 +839,7 @@ Po wojnie w granicach Polski znalazły się trzy domy wschodnioniemieckiej prowi
 
 Bińcze nie miało wtedy własnej parafii. Ksiądz Krieger w latach 1946–1950 administrował parafią w Uniechowie, a w liście z lipca 1948 roku, który streszcza atlas dziedzictwa ewangelickiego, występuje jako jej administrator mieszkający w Bińczu. Mieszkańcy mogli uczestniczyć w nabożeństwach zarówno w dawnym zborze, jak i w kaplicy domu zakonnego. [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436) [5](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
-Z tego samego lata pochodzi wiadomość o dzwonie. Urząd likwidacyjny rozdzielał dwa poniemieckie dzwony z kościoła w Cierzniach. W piśmie z 31 sierpnia 1948 roku zapisano, że jeden z nich znajduje się w kościele filialnym w Bińczu. Co stało się z dawnymi dzwonami Bińcza z 1610 i 1643 roku, tego źródła nie mówią. [5](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
-
-### Gdy Bińcze było siedzibą gromady
-
-W styczniu 1947 roku na liście przedsiębiorstw przechodzących na własność państwa znalazł się parowy tartak przy majątku w Bińczu. W rubryce właściciela jest kreska. Zakładem zarządzał Urząd Ziemski. W lutym wpis powtórzono. [171](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n12/mode/1up)
-
-Wiosną 1948 roku Bińcze było najpewniej siedzibą zespołu państwowych majątków. Należała do niego Biskupnica, gdzie zamierzano wyremontować gorzelnię. Gazeta wydrukowała nazwę wsi jako „Binicz”. Powiat i sąsiedztwo Biskupnicy wskazują na Bińcze. [220](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-087718_253791/page/n4/mode/1up)
-
-Znamy nazwisko administratora tego zespołu: Przewoźny. Historyk Zenon Romanow wymienia go wśród ludzi z dawnych rodzin ziemiańskich, którzy po wojnie zarządzali państwowymi majątkami. Imienia nie podaje. [245](https://www.zapiskihistoryczne.pl/files/issues/67d88793d74741273b3da584557a51b4_ZH_2017_3_05_Romanow_N-bd.pdf#page=6)
-
-Stacja w Bińczu służyła też do wywozu cegły. Jan Grugiel z Rzeczenicy wspominał, że rozbierano tam domy zniszczone w czasie wojny. Cegłę zwożono na stacje w [Przechlewie](https://adamzorib.github.io/przechlewo/) i Bińczu, a stamtąd jechała do Gdyni i Warszawy. Było to najpewniej w 1951 roku. [246](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=138)
-
-Powiat człuchowski zmieniał w tych latach województwa. Od lipca 1945 roku należał do pomorskiego ze stolicą w Bydgoszczy, od maja 1946 roku do szczecińskiego, od czerwca 1950 roku do koszalińskiego. W marcu 1949 roku rada powiatowa prosiła o powrót do Bydgoszczy. Wniosku nie uwzględniono. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
-
-W czerwcu 1950 roku szczeciński dziennik ogłosił zmianę nazw dwóch pobliskich majątków. Nowa Góra, dawniej Neubergen, została Przygórzem, a Dziesięcinów, dawniej Zehnruthen, Wygonkami. Obie nowe nazwy były już w wykazie z 1947 roku. [112](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [172](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
-
-W maju 1951 roku wagi i odważniki z gminy Cierznie, a więc i z Bińcza, miano sprawdzać w [Lędyczku](https://adamzorib.github.io/ledyczek/). Wyznaczono na to trzy dni, od 15 do 17 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [211](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
-
-W kwietniu 1952 roku gazety drukowały długie listy zakładów, które przysłały Bolesławowi Bierutowi życzenia i zobowiązania na sześćdziesiąte urodziny. Są wśród nich PGR Bińcze i stacja kolejowa w Bińczu. Co zobowiązały się zrobić, lista nie podaje. [205](https://archive.org/details/bc.wbp.lodz.pl.GlosRobotniczy1952nr089_z_111111/page/n1/mode/1up)
-
-Spis telefonów na 1954 rok wymienia w centrali Bińcze dziewięć numerów. Pod nagłówkiem „Państwowe Gospodarstwa Rolne” stoją cztery: kancelaria, gorzelnia, tartak i majątek Stara Huta, czyli dzisiejsza Biernatka. Pozostałe należały do gminnej kasy spółdzielczej, gminnej spółdzielni „Samopomoc Chłopska”, dworca, rolniczego zespołu spółdzielczego „Zjednoczenie” i sołtysa. Centrala działała od ósmej do piętnastej. Szkoły ani domu zakonnego w spisie nie ma. To znaczy tylko tyle, że nie zapisano przy nich telefonu. [207](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n28/mode/1up) [50](https://adamzorib.github.io/biernatka/)
-
-W 1948 roku Bińcze było jedną z ośmiu gromad gminy Cierznie, obok Cierzni, Domisławia, Krzemieniewa, [Prusinowa](https://adamzorib.github.io/prusinowo/), Rozwor, [Sokola](https://adamzorib.github.io/sokole/) i Sierpowa. Gromada była wtedy częścią gminy, zwykle jedną wsią. Jesienią 1954 roku gminy zastąpiono mniejszymi gromadami. W powiecie utworzono ich dwadzieścia dwie. Gromada Bińcze objęła Bińcze, Biernatkę i Olszanowo. Pięć lat później każda z tych wsi trafiła gdzie indziej. Uchwałami z 30 września 1959 roku Biernatkę włączono do Wyczech, Olszanowo do Rzeczenicy, a samo Bińcze do Barkowa. Uchwały weszły w życie 31 grudnia 1959 roku. Opracowanie historyka podaje 1 stycznia 1960 roku. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2) [60](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [116](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
-
-Jesienią 1954 roku nowej gromadzkiej radzie w Bińczu wyznaczono dziewięciu członków. Tyle samo miały Cierznie, a Przechlewo dwudziestu dwóch. [206](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109765/page/n1/mode/1up) W tym samym czasie przewóz ładunków wagonowych między Szczecinkiem a Bińczem przejęła od kolei Państwowa Komunikacja Samochodowa. Koleją miały nadal jeździć między innymi przesyłki zbyt długie lub zbyt ciężkie na samochód. [208](https://archive.org/details/pbc.gda.pl.Nr_021_114010/page/n2/mode/1up) W grudniu 1957 roku gromadzkiej radzie w Bińczu wyznaczono już piętnaście miejsc. [212](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038477_106109932/page/n1/mode/1up)
-
-W tych samych latach wieś przeszła próbę kolektywizacji. Rolniczy zespół spółdzielczy imienia Zjednoczenia w Bińczu figuruje w marcu 1957 roku na liście spółdzielni postawionych w stan likwidacji. Gorzelnia pozostała państwowa. W 1948 roku informator oznaczył ją skrótem P. P., a w 1961 roku dziennik urzędowy nazwał ją Gorzelnią PGR Bińcze. [115](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106109912) [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS017020_1948_001) [118](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153)
-
-W pierwszej połowie lat sześćdziesiątych do Bińcza przyjeżdżał amatorski teatr z Olszanowa. Prowadziła go nauczycielka Teresa Rosińska. Zespół przygotowywał około trzech premier w roku i grał też w Łoży, Gwieździnie i Wyczechach. Najchętniej jeździł tam, gdzie była świetlica albo klub. [264](https://bibliotekacyfrowa.eu/Content/66133/PDF/72308.pdf#page=7)
-
-We wrześniu 1966 roku podczas orki w Bińczu koń nadepnął na minę. Leżała w polu od wojny, przez 21 lat. Zwierzę zginęło na miejscu. Rolnikowi, który prowadził orkę, nic się nie stało. [265](https://bibliotekacyfrowa.eu/Content/66313/PDF/72441.pdf#page=2)
-
-Tartak w Bińczu działał jeszcze jesienią 1966 roku. Rolnicy z Barkowa skarżyli się wtedy w gazecie, że nie przyjmuje od nich drewna do przetarcia. Kloce musieli wozić do Rzeczenicy albo [Polnicy](https://adamzorib.github.io/polnica/), według nich około 30 kilometrów. [266](https://bibliotekacyfrowa.eu/Content/66346/PDF/72451.pdf#page=3)
-
-W październiku 1966 roku ogłoszono wyniki współzawodnictwa brygad w państwowych gospodarstwach województwa koszalińskiego. Brygada tuczarni z PGR Bińcze zajęła trzecie miejsce, za brygadami ze Słowieńska i Złotowa. Przodujące brygady dostały premie pieniężne. [267](https://bibliotekacyfrowa.eu/Content/66321/PDF/72460-0001.pdf#page=3)
-
-W spisie dróg lokalnych z końca 1966 roku trzy trasy zaczynają się lub kończą w Bińczu: przez Ostrów do Cierzni, przez Rogowo do Uniechowa i do Biskupnicy. Dwie kolejne, z Gwieździna i z Chrząstowa, dochodziły do szosy państwowej pod wsią. [180](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up)
-
-W 1966 roku przedszkole PGR Bińcze wzięło udział w konkursie na najładniejsze przedszkole pegeerowskie w województwie. Znalazło się wśród placówek z dalszych miejsc, tak samo jak przedszkole z Krzemieniewa. Oceniano lokal, wyposażenie, otoczenie i pracę z dziećmi. [268](https://bibliotekacyfrowa.eu/Content/66378/PDF/72495.pdf#page=2)
-
-W tym przedszkolu i w PGR gotowała Helena Dobiszewska. Urodziła się w 1903 roku w Cleveland w Stanach Zjednoczonych. W 1910 roku rodzice wrócili z nią do Polski. W listopadzie 2003 roku mieszkała w Kujankach koło Człuchowa i czekała na setne urodziny. Gazeta zapytała ją, co jeść, żeby długo żyć. Najbardziej lubiła kiszoną kapustę z olejem. Lat pracy w Bińczu nie podano. [302](https://bibliotekacyfrowa.eu/Content/74591/81510.pdf#page=2)
-
-Ziemia w Bińczu była w 1970 roku podzielona prawie na pół. Z 613 hektarów pól rolnicy uprawiali 305. Lepszej ziemi, klasy III, mieli nawet trochę więcej niż połowę, 96 ze 182 hektarów. W sąsiednich Wyczechach wyglądało to zupełnie inaczej. Tam z 658 hektarów do rolników należało 17. [314](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
-
-Rocznik, z którego są te liczby, opisuje też gromadę Barkowo, do której Bińcze wtedy należało. W każdym z trzech sołectw działało kółko rolnicze. Na 425 mieszkań 143 miały bieżącą wodę, a 14 ustęp spłukiwany. Sieć wodociągowa urosła w jednym roku z 4,8 do 7,1 kilometra. [314](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
-
-W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać usługi dla całej okolicy. Bińcze znalazło się na tej liście przy Barkowie, razem z Chrząstowem i Uniechowem. Przewidywano w nich między innymi ośmioklasową szkołę, przedszkole, ośrodek zdrowia, pocztę i wodociąg. Co z tego planu wykonano w Bińczu, uchwała nie mówi. [179](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
-
-Uchwałą z 29 września 1971 roku Bińcze wyłączono z gromady Barkowo i przyłączono do gromady Czarne, ze skutkiem od przełomu roku. Stąd w gminnej historii zdanie „od roku 1972 w gminie Czarne”. Samą gminę powołała uchwała z 9 grudnia 1972 roku. Weszły do niej Biernatka, Bińcze, Domisław, Krzemieniewo, [Nadziejewo](https://adamzorib.github.io/nadziejewo/), Raciniewo, Sierpowo, Sokole i Wyczechy. Olszanowo zostało w gminie Rzeczenica. Te zmiany mają praktyczny skutek. Protokołów dotyczących jednej drogi lub szkoły można szukać w aktach kilku różnych rad. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2) [4](https://czarne.pl/solectwo-bincze.html) [119](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [120](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
-
-W październiku 1971 roku o życiu w PGR Bińcze opowiedział gazecie jego pracownik Marian Adamkiewicz. Po zakończeniu inwestycji gospodarstwo miało trzymać do 900 sztuk bydła, a do tego świnie. Rodziny pracowników prawie w każdą niedzielę kopały pegeerowskie ziemniaki. Załodze wybudowano dwa domy dla ośmiu rodzin każdy, ale bez wodociągu. Wodę nosiło się ze studni. Szkoła wymagała remontu, a zimą trzeba było palić w piecach przez cały dzień. [297](https://bibliotekacyfrowa.eu/Content/71270/PDF/77398-0001.pdf#page=3)
-
-Kilka miesięcy wcześniej ta sama gazeta pisała o Bińczu samymi pochwałami. W czerwcu 1971 roku dyrektor Zdzisław Gawryszczuk ogłosił, że gospodarstwo wyszło ze strat i miało półtora miliona złotych zysku. Powiększyło uprawę ziemniaków i podwoiło liczbę świń. [318](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71034) Dwa tygodnie później przyjechali tu na naradę dyrektorzy i przedstawiciele załóg wszystkich państwowych gospodarstw powiatu. Bińcze wybrano na miejsce spotkania, bo uchodziło za „przodujące”. [317](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71054)
-
-Przed żniwami 1972 roku strażacy i milicja sprawdzali w całym województwie, czy gospodarstwa są zabezpieczone przed ogniem. Gazeta wyróżniła trzy. Jednym z nich był PGR w Bińczu. [319](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71942)
-
-Od 1 stycznia 1972 roku rolnicy indywidualni z Bińcza mieli płacić obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara gruntów ornych, liczonego według urzędowego przelicznika. Obniżkę dostały miejsca, w których wcześniej rolnicy mieli mniejsze obowiązkowe dostawy zboża, ziemniaków i zwierząt rzeźnych. Uchwała trzymała się podziału z 1971 roku, dlatego Bińcze liczono w niej jeszcze do gromady Barkowo. [216](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
-
-W kwietniu 1972 roku gazeta pisała o ludziach, którzy wypalali trawę blisko lasów. Oskarżała też kolejarzy. Dyrekcja pozwoliła im wypalać nasypy, ale za zgodą straży pożarnej i rady narodowej i pod dozorem. Według gazety palili bez pytania. Przykładem było leśnictwo Bińcze. Przy wypalaniu nasypu spłonęło tam pół hektara lasu. Większej szkody nie było, bo straż przyjechała „wyjątkowo szybko”. Odpowiedzi kolei na tej stronie nie ma. [372](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71666)
-
-### Hufiec dziewcząt w PGR
-
-W sierpniu 1971 roku gazeta zapowiedziała ośrodki stażowe w dużych gospodarstwach. Miały powstać między innymi w Bińczu i [Gockowie](https://adamzorib.github.io/gockowo/). Absolwenci szkół rolniczych uczyliby się tam praktycznej pracy przez jedenaście miesięcy. [353](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142) Czy ośrodek w Bińczu ruszył, nie wiemy.
-
-Rok później ogłoszono zapisy do hufca pracy dla dziewcząt w Bińczu. Prowadziły go Ochotnicze Hufce Pracy, państwowa organizacja, w której młodzież pracowała i się uczyła. Przyjmowano dziewczęta od osiemnastu lat, po szkole podstawowej. Przez dwa lata miały pracować w gospodarstwie i uczyć się w zasadniczej szkole rolniczej. Obiecywano od 1200 do 1500 złotych miesięcznie. Z tego dziewczęta miały płacić część kosztów jedzenia, wycenionego na 13,50 złotego dziennie. [354](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71968)
-
-Pod koniec grudnia 1972 roku gazeta napisała, że hufiec rozpoczął pracę. W gospodarstwach w Bińczu i Wendowie było razem 36 dziewcząt. Ile z nich mieszkało w Bińczu, nie podano. Artykuł wyjaśniał, skąd potrzeba. Co roku ponad 1800 dziewcząt w województwie nie miało gdzie się uczyć po podstawówce. [355](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72529) Jak długo hufiec działał, nie ustaliliśmy.
+Z tego samego lata pochodzi wiadomość o dzwonie. Urząd likwidacyjny rozdzielał dwa poniemieckie dzwony z kościoła w Cierzniach. W piśmie z 31 sierpnia 1948 roku zapisano, że jeden z nich znajduje się w kościele filialnym w Bińczu. Co stało się z dwoma dawnymi dzwonami Bińcza, odlanymi w XVII wieku, tego źródła nie mówią. [5](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
 ### Szkoła dla dorosłych w domu zakonnym
 
@@ -927,6 +863,76 @@ Władze obawiały się reakcji wsi. W szkole podstawowej urządzono sztab, drogi
 
 Budynek przekazano szkole. Jeden z donosów notuje rozgoryczenie mieszkańca: gmach dopiero co wyremontowała miejscowa ludność, kosztem 200 tysięcy złotych, a władze zdecydowały o likwidacji po zakończeniu robót. Dwaj gospodarze w proteście posłali synów do szkoły w Szczecinku. W aktach jest też drobiazg z wiosny 1960 roku: wychowawcę alumnów ukarano grzywną 1500 złotych za to, że bez zezwolenia wyświetlił film w kaplicy. [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436)
 
+### Gdy Bińcze było siedzibą gromady
+
+Powiat człuchowski zmieniał w tych latach województwa. Od lipca 1945 roku należał do pomorskiego ze stolicą w Bydgoszczy, od maja 1946 roku do szczecińskiego, od czerwca 1950 roku do koszalińskiego. W marcu 1949 roku rada powiatowa prosiła o powrót do Bydgoszczy. Wniosku nie uwzględniono. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
+
+W 1948 roku Bińcze było jedną z ośmiu gromad gminy Cierznie, obok Cierzni, Domisławia, Krzemieniewa, [Prusinowa](https://adamzorib.github.io/prusinowo/), Rozwor, [Sokola](https://adamzorib.github.io/sokole/) i Sierpowa. Gromada była wtedy częścią gminy, zwykle jedną wsią. Jesienią 1954 roku gminy zastąpiono mniejszymi gromadami. W powiecie utworzono ich dwadzieścia dwie. Gromada Bińcze objęła Bińcze, Biernatkę i Olszanowo. Pięć lat później każda z tych wsi trafiła gdzie indziej. Uchwałami z 30 września 1959 roku Biernatkę włączono do Wyczech, Olszanowo do Rzeczenicy, a samo Bińcze do Barkowa. Uchwały weszły w życie 31 grudnia 1959 roku. Opracowanie historyka podaje 1 stycznia 1960 roku. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2) [60](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [116](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
+
+Jesienią 1954 roku nowej gromadzkiej radzie w Bińczu wyznaczono dziewięciu członków. Tyle samo miały Cierznie, a Przechlewo dwudziestu dwóch. [206](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109765/page/n1/mode/1up) W grudniu 1957 roku gromadzkiej radzie w Bińczu wyznaczono już piętnaście miejsc. [212](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038477_106109932/page/n1/mode/1up)
+
+W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać usługi dla całej okolicy. Bińcze znalazło się na tej liście przy Barkowie, razem z Chrząstowem i Uniechowem. Przewidywano w nich między innymi ośmioklasową szkołę, przedszkole, ośrodek zdrowia, pocztę i wodociąg. Co z tego planu wykonano w Bińczu, uchwała nie mówi. [179](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
+
+Ziemia w Bińczu była w 1970 roku podzielona prawie na pół. Z 613 hektarów pól rolnicy uprawiali 305. Lepszej ziemi, klasy III, mieli nawet trochę więcej niż połowę, 96 ze 182 hektarów. W sąsiednich Wyczechach wyglądało to zupełnie inaczej. Tam z 658 hektarów do rolników należało 17. [314](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+
+Rocznik, z którego są te liczby, opisuje też gromadę Barkowo, do której Bińcze wtedy należało. W każdym z trzech sołectw działało kółko rolnicze. Na 425 mieszkań 143 miały bieżącą wodę, a 14 ustęp spłukiwany. Sieć wodociągowa urosła w jednym roku z 4,8 do 7,1 kilometra. [314](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+
+Uchwałą z 29 września 1971 roku Bińcze wyłączono z gromady Barkowo i przyłączono do gromady Czarne, ze skutkiem od przełomu roku. Stąd w gminnej historii zdanie „od roku 1972 w gminie Czarne”. Samą gminę powołała uchwała z 9 grudnia 1972 roku. Weszły do niej Biernatka, Bińcze, Domisław, Krzemieniewo, [Nadziejewo](https://adamzorib.github.io/nadziejewo/), Raciniewo, Sierpowo, Sokole i Wyczechy. Olszanowo zostało w gminie Rzeczenica. Te zmiany mają praktyczny skutek. Protokołów dotyczących jednej drogi lub szkoły można szukać w aktach kilku różnych rad. [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2) [4](https://czarne.pl/solectwo-bincze.html) [119](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [120](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+Od 1 stycznia 1972 roku rolnicy indywidualni z Bińcza mieli płacić obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara gruntów ornych, liczonego według urzędowego przelicznika. Obniżkę dostały miejsca, w których wcześniej rolnicy mieli mniejsze obowiązkowe dostawy zboża, ziemniaków i zwierząt rzeźnych. Uchwała trzymała się podziału z 1971 roku, dlatego Bińcze liczono w niej jeszcze do gromady Barkowo. [216](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
+
+### PGR, tartak i stacja
+
+W styczniu 1947 roku na liście przedsiębiorstw przechodzących na własność państwa znalazł się parowy tartak przy majątku w Bińczu. W rubryce właściciela jest kreska. Zakładem zarządzał Urząd Ziemski. W lutym wpis powtórzono. [171](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n12/mode/1up)
+
+Poczta działała najpóźniej 1 stycznia 1948 roku. Była to agencja najniższego, trzeciego stopnia, otwarta od ósmej do piętnastej. Listy przywożono pociągiem z linii Chojnice–Szczecinek. [262](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0)
+
+Wiosną 1948 roku Bińcze było najpewniej siedzibą zespołu państwowych majątków. Należała do niego Biskupnica, gdzie zamierzano wyremontować gorzelnię. Gazeta wydrukowała nazwę wsi jako „Binicz”. Powiat i sąsiedztwo Biskupnicy wskazują na Bińcze. [220](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-087718_253791/page/n4/mode/1up)
+
+Znamy nazwisko administratora tego zespołu: Przewoźny. Historyk Zenon Romanow wymienia go wśród ludzi z dawnych rodzin ziemiańskich, którzy po wojnie zarządzali państwowymi majątkami. Imienia nie podaje. [245](https://www.zapiskihistoryczne.pl/files/issues/67d88793d74741273b3da584557a51b4_ZH_2017_3_05_Romanow_N-bd.pdf#page=6)
+
+Stacja w Bińczu służyła też do wywozu cegły. Jan Grugiel z Rzeczenicy wspominał, że rozbierano tam domy zniszczone w czasie wojny. Cegłę zwożono na stacje w [Przechlewie](https://adamzorib.github.io/przechlewo/) i Bińczu, a stamtąd jechała do Gdyni i Warszawy. Było to najpewniej w 1951 roku. [246](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=138)
+
+W maju 1951 roku wagi i odważniki z gminy Cierznie, a więc i z Bińcza, miano sprawdzać w [Lędyczku](https://adamzorib.github.io/ledyczek/). Wyznaczono na to trzy dni, od 15 do 17 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [211](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
+
+W kwietniu 1952 roku gazety drukowały długie listy zakładów, które przysłały Bolesławowi Bierutowi życzenia i zobowiązania na sześćdziesiąte urodziny. Są wśród nich PGR Bińcze i stacja kolejowa w Bińczu. Co zobowiązały się zrobić, lista nie podaje. [205](https://archive.org/details/bc.wbp.lodz.pl.GlosRobotniczy1952nr089_z_111111/page/n1/mode/1up)
+
+Spis telefonów na 1954 rok wymienia w centrali Bińcze dziewięć numerów. Pod nagłówkiem „Państwowe Gospodarstwa Rolne” stoją cztery: kancelaria, gorzelnia, tartak i majątek Stara Huta, czyli dzisiejsza Biernatka. Pozostałe należały do gminnej kasy spółdzielczej, gminnej spółdzielni „Samopomoc Chłopska”, dworca, rolniczego zespołu spółdzielczego „Zjednoczenie” i sołtysa. Centrala działała od ósmej do piętnastej. Szkoły ani domu zakonnego w spisie nie ma. To znaczy tylko tyle, że nie zapisano przy nich telefonu. [207](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n28/mode/1up) [50](https://adamzorib.github.io/biernatka/)
+
+Jesienią 1954 roku przewóz ładunków wagonowych między Szczecinkiem a Bińczem przejęła od kolei Państwowa Komunikacja Samochodowa. Koleją miały nadal jeździć między innymi przesyłki zbyt długie lub zbyt ciężkie na samochód. [208](https://archive.org/details/pbc.gda.pl.Nr_021_114010/page/n2/mode/1up)
+
+W latach pięćdziesiątych wieś przeszła próbę kolektywizacji. Rolniczy zespół spółdzielczy imienia Zjednoczenia w Bińczu figuruje w marcu 1957 roku na liście spółdzielni postawionych w stan likwidacji. Gorzelnia pozostała państwowa. W 1948 roku informator oznaczył ją skrótem P. P., a w 1961 roku dziennik urzędowy nazwał ją Gorzelnią PGR Bińcze. [115](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106109912) [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS017020_1948_001) [118](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153)
+
+W pierwszej połowie lat sześćdziesiątych do Bińcza przyjeżdżał amatorski teatr z Olszanowa. Prowadziła go nauczycielka Teresa Rosińska. Zespół przygotowywał około trzech premier w roku i grał też w Łoży, Gwieździnie i Wyczechach. Najchętniej jeździł tam, gdzie była świetlica albo klub. [264](https://bibliotekacyfrowa.eu/Content/66133/PDF/72308.pdf#page=7)
+
+We wrześniu 1966 roku podczas orki w Bińczu koń nadepnął na minę. Leżała w polu od wojny, przez 21 lat. Zwierzę zginęło na miejscu. Rolnikowi, który prowadził orkę, nic się nie stało. [265](https://bibliotekacyfrowa.eu/Content/66313/PDF/72441.pdf#page=2)
+
+Tartak w Bińczu działał jeszcze jesienią 1966 roku. Rolnicy z Barkowa skarżyli się wtedy w gazecie, że nie przyjmuje od nich drewna do przetarcia. Kloce musieli wozić do Rzeczenicy albo [Polnicy](https://adamzorib.github.io/polnica/), według nich około 30 kilometrów. [266](https://bibliotekacyfrowa.eu/Content/66346/PDF/72451.pdf#page=3)
+
+W październiku 1966 roku ogłoszono wyniki współzawodnictwa brygad w państwowych gospodarstwach województwa koszalińskiego. Brygada tuczarni z PGR Bińcze zajęła trzecie miejsce, za brygadami ze Słowieńska i Złotowa. Przodujące brygady dostały premie pieniężne. [267](https://bibliotekacyfrowa.eu/Content/66321/PDF/72460-0001.pdf#page=3)
+
+W spisie dróg lokalnych z końca 1966 roku trzy trasy zaczynają się lub kończą w Bińczu: przez Ostrów do Cierzni, przez Rogowo do Uniechowa i do Biskupnicy. Dwie kolejne, z Gwieździna i z Chrząstowa, dochodziły do szosy państwowej pod wsią. [180](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up)
+
+W 1966 roku przedszkole PGR Bińcze wzięło udział w konkursie na najładniejsze przedszkole pegeerowskie w województwie. Znalazło się wśród placówek z dalszych miejsc, tak samo jak przedszkole z Krzemieniewa. Oceniano lokal, wyposażenie, otoczenie i pracę z dziećmi. [268](https://bibliotekacyfrowa.eu/Content/66378/PDF/72495.pdf#page=2)
+
+W tym przedszkolu i w PGR gotowała Helena Dobiszewska. Urodziła się w 1903 roku w Cleveland w Stanach Zjednoczonych. W 1910 roku rodzice wrócili z nią do Polski. W listopadzie 2003 roku mieszkała w Kujankach koło Człuchowa i czekała na setne urodziny. Gazeta zapytała ją, co jeść, żeby długo żyć. Najbardziej lubiła kiszoną kapustę z olejem. Lat pracy w Bińczu nie podano. [302](https://bibliotekacyfrowa.eu/Content/74591/81510.pdf#page=2)
+
+W październiku 1971 roku o życiu w PGR Bińcze opowiedział gazecie jego pracownik Marian Adamkiewicz. Po zakończeniu inwestycji gospodarstwo miało trzymać do 900 sztuk bydła, a do tego świnie. Rodziny pracowników prawie w każdą niedzielę kopały pegeerowskie ziemniaki. Załodze wybudowano dwa domy dla ośmiu rodzin każdy, ale bez wodociągu. Wodę nosiło się ze studni. Szkoła wymagała remontu, a zimą trzeba było palić w piecach przez cały dzień. [297](https://bibliotekacyfrowa.eu/Content/71270/PDF/77398-0001.pdf#page=3)
+
+Kilka miesięcy wcześniej ta sama gazeta pisała o Bińczu samymi pochwałami. W czerwcu 1971 roku dyrektor Zdzisław Gawryszczuk ogłosił, że gospodarstwo wyszło ze strat i miało półtora miliona złotych zysku. Powiększyło uprawę ziemniaków i podwoiło liczbę świń. [318](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71034) Dwa tygodnie później przyjechali tu na naradę dyrektorzy i przedstawiciele załóg wszystkich państwowych gospodarstw powiatu. Bińcze wybrano na miejsce spotkania, bo uchodziło za „przodujące”. [317](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71054)
+
+W kwietniu 1972 roku gazeta pisała o ludziach, którzy wypalali trawę blisko lasów. Oskarżała też kolejarzy. Dyrekcja pozwoliła im wypalać nasypy, ale za zgodą straży pożarnej i rady narodowej i pod dozorem. Według gazety palili bez pytania. Przykładem było leśnictwo Bińcze. Przy wypalaniu nasypu spłonęło tam pół hektara lasu. Większej szkody nie było, bo straż przyjechała „wyjątkowo szybko”. Odpowiedzi kolei na tej stronie nie ma. [372](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71666)
+
+Przed żniwami 1972 roku strażacy i milicja sprawdzali w całym województwie, czy gospodarstwa są zabezpieczone przed ogniem. Gazeta wyróżniła trzy. Jednym z nich był PGR w Bińczu. [319](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71942)
+
+### Hufiec dziewcząt w PGR
+
+W sierpniu 1971 roku gazeta zapowiedziała ośrodki stażowe w dużych gospodarstwach. Miały powstać między innymi w Bińczu i [Gockowie](https://adamzorib.github.io/gockowo/). Absolwenci szkół rolniczych uczyliby się tam praktycznej pracy przez jedenaście miesięcy. [353](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142) Czy ośrodek w Bińczu ruszył, nie wiemy.
+
+Rok później ogłoszono zapisy do hufca pracy dla dziewcząt w Bińczu. Prowadziły go Ochotnicze Hufce Pracy, państwowa organizacja, w której młodzież pracowała i się uczyła. Przyjmowano dziewczęta od osiemnastu lat, po szkole podstawowej. Przez dwa lata miały pracować w gospodarstwie i uczyć się w zasadniczej szkole rolniczej. Obiecywano od 1200 do 1500 złotych miesięcznie. Z tego dziewczęta miały płacić część kosztów jedzenia, wycenionego na 13,50 złotego dziennie. [354](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71968)
+
+Pod koniec grudnia 1972 roku gazeta napisała, że hufiec rozpoczął pracę. W gospodarstwach w Bińczu i Wendowie było razem 36 dziewcząt. Ile z nich mieszkało w Bińczu, nie podano. Artykuł wyjaśniał, skąd potrzeba. Co roku ponad 1800 dziewcząt w województwie nie miało gdzie się uczyć po podstawówce. [355](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72529) Jak długo hufiec działał, nie ustaliliśmy.
+
 ### Pałac znika z krajobrazu
 
 Według katalogu dawnych rezydencji budynek użytkowany przez szkołę spłonął w 1973 roku. Pozostałości rozebrano w 1981 roku. Gminny program opieki nad zabytkami z 2015 roku notuje, że z dworu zostały fundamenty, a w dobrym stanie przetrwały park oraz gorzelnia i magazyn zbożowy. Dat pożaru i rozbiórki program nie podaje. Znamy je tylko z katalogu, który nie wskazuje własnego źródła. [19](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-bincze) [15](https://bip.czarne.pl/dokumenty/2671)
@@ -939,17 +945,11 @@ Drzewa Bińcza chroniono już przed wojną. 25 kwietnia 1939 roku landrat w Czł
 
 W kwietniu 1968 roku „Głos Słupski” pisał o 576 parkach województwa koszalińskiego. W powiecie człuchowskim wyróżnił Bińcze. W tutejszym parku rosły dęby szkarłatny, dachówkowaty i czerwony, klony, wiązy, leszczyna i grab amerykański. Z tego spisu można dziś skorzystać podczas spaceru i sprawdzić, co zostało. [270](https://bibliotekacyfrowa.eu/Content/68769/73291-0001.pdf#page=8)
 
-Po wojnie folwark był państwowy. Druki z lat 1952–1961 piszą o PGR Bińcze [205](https://archive.org/details/bc.wbp.lodz.pl.GlosRobotniczy1952nr089_z_111111/page/n1/mode/1up) [118](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153), późniejsze o gospodarstwie w Wyczechach. Gazety pisały jednak o PGR Bińcze jeszcze w 1971 roku. Plan odnowy miejscowości z 2009 roku wylicza, co z niego zostało: budynek mieszkalny, mleczarnię, gorzelnię, magazyny zbożowe, chlewnię i stodołę. Ten sam plan podaje, że w parku postanowiono zbudować nową świetlicę. Dziś stoi tam Międzypokoleniowe Wiejskie Centrum Aktywności, a obok dwa boiska. [122](https://bip.czarne.pl/dokumenty/1609) [15](https://bip.czarne.pl/dokumenty/2671)
+Po wojnie folwark był państwowy. Druki z lat 1952–1961 piszą o PGR Bińcze [205](https://archive.org/details/bc.wbp.lodz.pl.GlosRobotniczy1952nr089_z_111111/page/n1/mode/1up) [118](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153), późniejsze o gospodarstwie w Wyczechach. Gazety pisały jednak o PGR Bińcze jeszcze w 1971 i 1972 roku. Plan odnowy miejscowości z 2009 roku wylicza, co z niego zostało: budynek mieszkalny, mleczarnię, gorzelnię, magazyny zbożowe, chlewnię i stodołę. Ten sam plan podaje, że w parku postanowiono zbudować nową świetlicę. Dziś stoi tam Międzypokoleniowe Wiejskie Centrum Aktywności, a obok dwa boiska. [122](https://bip.czarne.pl/dokumenty/1609) [15](https://bip.czarne.pl/dokumenty/2671)
 
-Gorzelnia w Bińczu pracowała jeszcze pod koniec 2006 roku. Mieszkańcy skarżyli się na sadzę z jej komina. Podobny kłopot mieli ludzie w Domisławiu, gdzie gorzelnia należała do tego samego właściciela. Na wniosek burmistrza powiat chciał skontrolować obie kotłownie. Właściciel mówił, że ma wszystkie zezwolenia. [301](https://bibliotekacyfrowa.eu/Content/81645/89257.pdf#page=6)
+### Kościół dostaje parafię
 
-W lutym 2007 roku mieszkańcy bloków w Bińczu poskarżyli się gazecie na spółdzielnię mieszkaniową „Nadzieja” z [Wyczech](https://adamzorib.github.io/wyczechy/). Mówili o grzybie na ścianach i o przeciekającym dachu. Twierdzili, że spółdzielnia zna kłopot, ale ich lekceważy. Prezeska odpowiedziała, że o grzybie dowiedziała się dopiero z listu lokatorki. Na remonty zbierano 50 groszy od metra kwadratowego, a ocieplenie jednej ściany kosztowało 11 tysięcy złotych. Na wyższe składki, jak mówiła, lokatorzy się nie zgadzali. [362](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039)
-
-Drugi spór dotyczył szamb przy blokach. Ścieki wylewano na pola. Prezeska mówiła, że zostały zbadane, a właściciel ziemi się zgodził. Powiatowe centrum, do którego należało zgłosić taką umowę, odpowiedziało, że zezwolenia nie ma. Sprawą mieli się zająć inspektorzy ochrony środowiska. [362](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039) Jak się skończyła, nie ustaliliśmy.
-
-Centrum aktywności kosztowało 1 050 338,61 zł. Pół miliona złotych pochodziło z unijnego programu dla wsi na lata 2007–2013. [189](https://bip.czarne.pl/dokumenty/2813)
-
-Wiejski kościół przetrwał. 26 marca 1960 roku wpisano go do rejestru zabytków pod numerem A-167. 25 stycznia 1974 roku powstała parafia z siedzibą w Bińczu. Strona diecezji podaje ten dzień przy dzisiejszej parafii Świętej Rodziny. Według atlasu dziedzictwa ewangelickiego parafia nazywała się wtedy Krzemieniewo, a kościół w Bińczu był pomocniczy. 13 września 1980 roku zmieniono jej nazwę na Bińcze i dopiero wtedy tutejszy kościół został parafialny. Samych dekretów nie widzieliśmy. Dziś parafia należy do dekanatu Czarne i ma trzy kościoły, w Bińczu, Raciniewie i Wyczechach. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) [5](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
+26 marca 1960 roku wiejski kościół wpisano do rejestru zabytków pod numerem A-167. 25 stycznia 1974 roku powstała parafia z siedzibą w Bińczu. Strona diecezji podaje ten dzień przy dzisiejszej parafii Świętej Rodziny. Według atlasu dziedzictwa ewangelickiego parafia nazywała się wtedy Krzemieniewo, a kościół w Bińczu był pomocniczy. 13 września 1980 roku zmieniono jej nazwę na Bińcze i dopiero wtedy tutejszy kościół został parafialny. Samych dekretów nie widzieliśmy. Dziś parafia należy do dekanatu Czarne i ma trzy kościoły, w Bińczu, Raciniewie i Wyczechach. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) [5](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
 Ogłoszenie konserwatora wydrukowano w lipcu 1960 roku. Kościół „w Bińczach” był wtedy filią parafii w Uniechowie. Wpis objął budynek z otoczeniem i wystrojem: ołtarz, empory, obrazy i dzwon, w liczbie pojedynczej. Konserwator nazwał go przykładem ryglowej budowli sakralnej z XVIII wieku, z wystrojem współczesnym budowie. To piąty głos w sporze o wiek kościoła. Orzeczenie nosi numer 272, dzisiejszy numer rejestru to A-167, a dawny 6. [117](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106116129) [15](https://bip.czarne.pl/dokumenty/2671)
 
@@ -979,7 +979,7 @@ Były wśród nich ciężarówka GAZ 53 A, kosiarka rotacyjna RŻS 160, dwurzęd
 
 ### Krzesła w rzędach przed telewizorem
 
-Około 1967 roku zmarł poprzedni sołtys i zebranie wiejskie wybrało Badzińskiego. W marcu 1985 roku opowiedział o tym tygodnikowi „Zbliżenia”. Mówił, że nakłaniał sąsiadów do naprawiania płotów i malowania furtek. Mieszkańcy ogrodzili razem cmentarz, zrobili drogę do osiedla PGR i zbudowali przystanek. Kilka lat wcześniej Bińcze dostało tytuł najlepszego sołectwa w województwie słupskim. Tak wspominał to sołtys, dyplomu nie widzieliśmy. [242](http://bibliotekacyfrowa.eu/Content/1902/Image001.pdf#page=9)
+Około 1967 roku zmarł poprzedni sołtys i zebranie wiejskie wybrało Czesława Badzińskiego, osadnika z 1946 roku. W marcu 1985 roku opowiedział o tym tygodnikowi „Zbliżenia”. Mówił, że nakłaniał sąsiadów do naprawiania płotów i malowania furtek. Mieszkańcy ogrodzili razem cmentarz, zrobili drogę do osiedla PGR i zbudowali przystanek. Kilka lat wcześniej Bińcze dostało tytuł najlepszego sołectwa w województwie słupskim. Tak wspominał to sołtys, dyplomu nie widzieliśmy. [242](http://bibliotekacyfrowa.eu/Content/1902/Image001.pdf#page=9)
 
 Jako jeden z pierwszych we wsi kupił telewizor. Sąsiadów przychodziło tylu, że krzesła ustawiał w rzędy, „jak w kinie”. Potem każdy miał własny odbiornik i każdy oglądał u siebie. Badziński uważał, że od tego czasu ludzie rzadziej bywali razem. Pamiętał też ciężką zimę sprzed kilku lat. Do wsi nie dało się dowieźć chleba i drogę odkopywano łopatami. [242](http://bibliotekacyfrowa.eu/Content/1902/Image001.pdf#page=9)
 
@@ -1009,30 +1009,10 @@ W 1988 roku na boisku Skry spotkało się dziewięć wsi. Do gospodarzy przyjech
 
 Sołtysi zaczęli od rzutu lotką. Na koniec zostawiono linę i piłowanie grubych bali. W klasyfikacji ogólnej Bińcze zajęło trzecie miejsce za Krzemieniewem i Wyczechami. Strażacy z Bińcza zajęli drugie miejsce, za OSP Wyczechy. Rok później w Sokolu drużyna z Bińcza wygrała przeciąganie liny, a cały turniej wygrali gospodarze. [133](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8) [134](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
 
-W styczniu 1989 roku „Głos Pomorza” zbierał w Słupsku dary w akcji „Prezent dla dziecka”. Czwarta klasa z Bińcza przysłała pocztą paczkę ze słodyczami, książkami i zabawkami. Na wieczku kartonu wypisano nazwiska dzieci, które zbierały dary. [361](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3893)
-
-We wrześniu 2003 roku dożynki gminne połączono w Bińczu z turniejem sołectw. Drużyny żonglowały piłką, cięły kłodę ręczną piłą, zbierały ziemniaki i biegły w sztafecie rodzinnej. Wygrało Nadziejewo przed Krzemieniewem. Za to wieniec gospodarzy zajął pierwsze miejsce i sołectwo dostało 300 złotych. [282](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=6)
-
-W lutym 2009 roku piłkarze Skry Bińcze wygrali powiatową ligę halową. Zdobyli 22 punkty, o cztery więcej niż drugi Radpol. Puchar wręczał starosta Aleksander Gappa. Powiedział, że zwycięzcy reprezentują jego rodzinną miejscowość. [287](https://bibliotekacyfrowa.eu/Content/82342/89556.pdf#page=15)
-
-### Straż, która pchała wóz z kwiatami w rękach
-
-W lipcu 2001 roku ochotnicy z Bińcza pojechali na powódź do Gdańska. Przez kilka dni prawie nie spali. Razem ze strażakami z Czarnego, Polnicy, Debrzna i Rzeczenicy ułożyli tysiące worków z piaskiem. [280](https://bibliotekacyfrowa.eu/Content/67625/74234.pdf#page=8)
-
-W sierpniu strażacy zbierali dary dla powodzian. Prezes OSP w Bińczu Jarosław Procak mówił, że mieszkańcy już dzień wcześniej pytali, czy mogą coś przynieść. Strażaków zmobilizowały zniszczenia, które widzieli w Gdańsku. [281](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=1)
-
-W grudniu 2003 roku straż w Bińczu dostała forda transita, lekki wóz do ratownictwa ekologicznego i drogowego. Jednostka należała już do Krajowego Systemu Ratowniczo-Gaśniczego. Musiała mieć dwa wozy i dopiero teraz spełniła ten warunek. [283](https://bibliotekacyfrowa.eu/Content/74595/81514.pdf#page=2)
-
-We wrześniu 2006 roku młodzieżowe drużyny pożarnicze z Bińcza i [Mosin](https://adamzorib.github.io/mosiny/) okazały się najlepsze na powiatowych zawodach w Przechlewie. Młodymi strażakami z Bińcza opiekował się Roman Nowakowski. Gazeta wydrukowała zdjęcie drużyny z pucharem. [284](https://bibliotekacyfrowa.eu/Content/81633/89245.pdf#page=15)
-
-We wrześniu 2007 roku straż w Bińczu obchodziła sześćdziesięciolecie. Święto połączono z dożynkami gminy, a przez cały czas padało. Poświęcono nowy wóz bojowy z napędem na wszystkie osie. Wóz ugrzązł w błocie. Strażacy w galowych mundurach pchali go z kwiatami w rękach, a w końcu pomógł ciągnik. Na kiermaszu dziesięciu sołectw najwyżej oceniono stoisko Bińcza. [285](https://bibliotekacyfrowa.eu/Content/82262/89386.pdf#page=8)
-
-W marcu 2008 roku w nocy spłonął dom w Bińczu. Osiemnaście osób z trzech rodzin zostało bez dachu nad głową. Trzydziestu dwóch strażaków walczyło z ogniem dziesięć godzin. Pierwsi byli ochotnicy z Bińcza. Szybko skończyła im się woda w beczce. W najbliższym hydrancie ciśnienie było za małe, drugi nie działał, a trzeci stał 400 metrów dalej. [286](https://bibliotekacyfrowa.eu/Content/82498/89848.pdf#page=4)
-
-Potem ruszyła pomoc. Czytelnicy przynosili do redakcji w Człuchowie rzeczy dla pogorzelców. Jedna z pań oddała pościel, bo to „rzecz, która na pewno się przyda”. [375](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82499) Na początku kwietnia trzy rodziny mieszkały w lokalach zastępczych. Według kierowniczki pomocy społecznej w Czarnem ubrania i jedzenie już miały. Potrzebne były pieniądze i materiały budowlane, bo wszystkie chciały odbudować dom. [376](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82501)
-
 > **Kto stoi przed bramką?**  
 > Na [ósmej stronie gazety z 1 sierpnia 1988 roku](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8) jest zdjęcie zespołu pod napisem LZS „Skra”. Umieszczony obok tytuł o zwycięstwie Krzemieniewa dotyczy wyników turnieju dziewięciu wsi. Przy rozpoznawaniu zawodników warto zapisać osobno oba rzędy, od lewej strony zdjęcia. [133](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
+
+W styczniu 1989 roku „Głos Pomorza” zbierał w Słupsku dary w akcji „Prezent dla dziecka”. Czwarta klasa z Bińcza przysłała pocztą paczkę ze słodyczami, książkami i zabawkami. Na wieczku kartonu wypisano nazwiska dzieci, które zbierały dary. [361](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3893)
 
 ## 1990–2026 · Co pozostało w Bińczu
 
@@ -1058,9 +1038,17 @@ Oba pola z krzyżami widać na mapie z lat trzydziestych, przy drodze wychodząc
 
 W rodzinnej opowieści informacja „pochowany w Bińczu” może więc wskazywać kilka miejsc. Pomagają rok zgonu, wyznanie i zachowany opis drogi. Warto zapisać nawet to, czy krewni wspominali las, wieżę kościoła lub wzniesienie. [41](https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze-gliniana-gora-cmentarz.html) [42](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze-cmentarz-2.html) [51](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze-cmentarz.html)
 
-### Co widać zza szlabanu?
+### Obora, gorzelnia i bloki
 
-Jeszcze w październiku 1990 roku nazwy Bińcze i Wyczechy występują obok siebie w kronice wypadków. Na strychu obory w Bińczu wybuchł pożar. Według gazety spłonęła trzecia część budynku i sto ton siana. Obora należała do Zakładu Rolnego w Wyczechach. [135](https://bibliotekacyfrowa.eu/Content/15985/PDF/5156-0001.pdf#page=2)
+W październiku 1990 roku na strychu obory w Bińczu wybuchł pożar. Według gazety spłonęła trzecia część budynku i sto ton siana. Obora należała do Zakładu Rolnego w Wyczechach. [135](https://bibliotekacyfrowa.eu/Content/15985/PDF/5156-0001.pdf#page=2)
+
+Gorzelnia w Bińczu pracowała jeszcze pod koniec 2006 roku. Mieszkańcy skarżyli się na sadzę z jej komina. Podobny kłopot mieli ludzie w Domisławiu, gdzie gorzelnia należała do tego samego właściciela. Na wniosek burmistrza powiat chciał skontrolować obie kotłownie. Właściciel mówił, że ma wszystkie zezwolenia. [301](https://bibliotekacyfrowa.eu/Content/81645/89257.pdf#page=6)
+
+W lutym 2007 roku mieszkańcy bloków w Bińczu poskarżyli się gazecie na spółdzielnię mieszkaniową „Nadzieja” z [Wyczech](https://adamzorib.github.io/wyczechy/). Mówili o grzybie na ścianach i o przeciekającym dachu. Twierdzili, że spółdzielnia zna kłopot, ale ich lekceważy. Prezeska odpowiedziała, że o grzybie dowiedziała się dopiero z listu lokatorki. Na remonty zbierano 50 groszy od metra kwadratowego, a ocieplenie jednej ściany kosztowało 11 tysięcy złotych. Na wyższe składki, jak mówiła, lokatorzy się nie zgadzali. [362](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039)
+
+Drugi spór dotyczył szamb przy blokach. Ścieki wylewano na pola. Prezeska mówiła, że zostały zbadane, a właściciel ziemi się zgodził. Powiatowe centrum, do którego należało zgłosić taką umowę, odpowiedziało, że zezwolenia nie ma. Sprawą mieli się zająć inspektorzy ochrony środowiska. [362](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039) Jak się skończyła, nie ustaliliśmy.
+
+### Co widać zza szlabanu?
 
 W kwietniu 1999 roku czytelnik jadący codziennie z Czarnego do Człuchowa opisał postój przed przejazdem w Bińczu. Według jego zegarka szlaban opuszczano pięć minut przed nadejściem pociągu, a podnoszono dopiero po odjeździe ze stacji. Razem około dziesięciu minut. Łatwiej zrozumieć jego skargę, gdy zajrzy się na dawną mapę stacji. Droga przecina tory tuż przy zabudowaniach kolejowych. Czasy postoju znamy z relacji kierowcy. [136](https://bibliotekacyfrowa.eu/Content/13616/8182-0001.pdf#page=19) [34](http://igrek.amzp.pl/details.php?id=7233)
 
@@ -1083,6 +1071,22 @@ W grudniu 2001 roku „Dziennik Człuchowski” opisał hodowlę psów w Bińczu
 W 2007 roku gazeta opisała krajowy konkurs gończych polskich w Przechlewku. Psy szły po sztucznym tropie i szukały dzika w dużej zagrodzie. Pies, który go znalazł, szczekaniem dawał znać przewodnikowi. Sędziowie sprawdzali też, jak psy reagują na wystrzał. Waldemar Feculak z Bińcza wyjaśnił, że wcześniej psy i przewodnicy szkolili się przez tydzień. Czy startowały psy z jego hodowli, gazeta nie podała. [374](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82055)
 
 Podczas żniw w 2002 roku na polach w Bińczu odsłoniły się doły głębokie na kilka metrów. Nad jednym z nich zawisł kombajn. Była to pamiątka po poszukiwaniach ropy sprzed piętnastu lat. Badania prowadziła firma geofizyczna z Torunia na zlecenie Naftagazu z Piły. Ropy nie znaleziono. Mniejsze dziury pokazywały się już od pięciu lat i rolnicy zasypywali je kamieniami. [279](https://bibliotekacyfrowa.eu/Content/67417/PDF/74145.pdf#page=3)
+
+### Straż, która pchała wóz z kwiatami w rękach
+
+W lipcu 2001 roku ochotnicy z Bińcza pojechali na powódź do Gdańska. Przez kilka dni prawie nie spali. Razem ze strażakami z Czarnego, Polnicy, Debrzna i Rzeczenicy ułożyli tysiące worków z piaskiem. [280](https://bibliotekacyfrowa.eu/Content/67625/74234.pdf#page=8)
+
+W sierpniu strażacy zbierali dary dla powodzian. Prezes OSP w Bińczu Jarosław Procak mówił, że mieszkańcy już dzień wcześniej pytali, czy mogą coś przynieść. Strażaków zmobilizowały zniszczenia, które widzieli w Gdańsku. [281](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=1)
+
+W grudniu 2003 roku straż w Bińczu dostała forda transita, lekki wóz do ratownictwa ekologicznego i drogowego. Jednostka należała już do Krajowego Systemu Ratowniczo-Gaśniczego. Musiała mieć dwa wozy i dopiero teraz spełniła ten warunek. [283](https://bibliotekacyfrowa.eu/Content/74595/81514.pdf#page=2)
+
+We wrześniu 2006 roku młodzieżowe drużyny pożarnicze z Bińcza i [Mosin](https://adamzorib.github.io/mosiny/) okazały się najlepsze na powiatowych zawodach w Przechlewie. Młodymi strażakami z Bińcza opiekował się Roman Nowakowski. Gazeta wydrukowała zdjęcie drużyny z pucharem. [284](https://bibliotekacyfrowa.eu/Content/81633/89245.pdf#page=15)
+
+We wrześniu 2007 roku straż w Bińczu obchodziła sześćdziesięciolecie. Święto połączono z dożynkami gminy, a przez cały czas padało. Poświęcono nowy wóz bojowy z napędem na wszystkie osie. Wóz ugrzązł w błocie. Strażacy w galowych mundurach pchali go z kwiatami w rękach, a w końcu pomógł ciągnik. Na kiermaszu dziesięciu sołectw najwyżej oceniono stoisko Bińcza. [285](https://bibliotekacyfrowa.eu/Content/82262/89386.pdf#page=8)
+
+W marcu 2008 roku w nocy spłonął dom w Bińczu. Osiemnaście osób z trzech rodzin zostało bez dachu nad głową. Trzydziestu dwóch strażaków walczyło z ogniem dziesięć godzin. Pierwsi byli ochotnicy z Bińcza. Szybko skończyła im się woda w beczce. W najbliższym hydrancie ciśnienie było za małe, drugi nie działał, a trzeci stał 400 metrów dalej. [286](https://bibliotekacyfrowa.eu/Content/82498/89848.pdf#page=4)
+
+Potem ruszyła pomoc. Czytelnicy przynosili do redakcji w Człuchowie rzeczy dla pogorzelców. Jedna z pań oddała pościel, bo to „rzecz, która na pewno się przyda”. [375](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82499) Na początku kwietnia trzy rodziny mieszkały w lokalach zastępczych. Według kierowniczki pomocy społecznej w Czarnem ubrania i jedzenie już miały. Potrzebne były pieniądze i materiały budowlane, bo wszystkie chciały odbudować dom. [376](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82501)
 
 ### Znalezisko przy szkole
 
@@ -1108,7 +1112,7 @@ W kwietniu 2005 roku uczniowie obchodzili Dzień Ziemi. Posadzili drzewka, przy
 
 W strategii gminy z 2005 roku przy szkole w Bińczu zapisano 33 uczniów i pięcioro dzieci w zerówce. Do świetlicy socjoterapeutycznej chodziło tu 24 dzieci. W Czarnem było ich piętnaścioro. W 2015 roku szkoła miała już tylko czworo uczniów, a zerówka ośmioro dzieci. [188](https://bip.czarne.pl/dokumenty/2096) [189](https://bip.czarne.pl/dokumenty/2813)
 
-### Bińcze i Wygonki. Kogo objęła tabela?
+### Ile dzieci miała szkoła w 2009 roku?
 
 Plan odnowy miejscowości z 2009 roku podaje, że do szkoły w Bińczu chodziły dzieci z dwóch miejscowości. Drugą były **Wygonki**, dawny folwark Zehnruthen. Ustalenie liczby dzieci jest trudniejsze. Wystarczy przewrócić stronę, żeby w tym samym dokumencie znaleźć dwa różne zestawienia. [122](https://bip.czarne.pl/dokumenty/1609) [112](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
 
@@ -1122,7 +1126,7 @@ Tabela nr 6 i początek objaśnienia. Szkoła prowadziła klasy I–III oraz odd
 
 Zmienia się również liczba oddziałów z trzech na cztery i pracowników pedagogicznych z czterech do pięciu. Przy obu zestawieniach brakuje daty, na którą policzono dzieci. Nie da się więc powiedzieć, czy różnica pięciorga dzieci odpowiada liczebności oddziału przedszkolnego, czy też liczby pochodzą z różnych okresów. Pomogłyby arkusze organizacyjne szkoły. [122](https://bip.czarne.pl/dokumenty/1609)
 
-### Wieś to też Polska
+### Koniec poczty w Bińczu
 
 W grudniu 2009 roku wieś dowiedziała się, że może stracić pocztę. Filia była otwarta od poniedziałku do piątku, od ósmej do jedenastej. Przychodzili tu też mieszkańcy Biernatki i Olszanowa. Pod protestem podpisało się 160 osób. Bilet do Czarnego kosztował 6,20 złotych w jedną stronę. Kilka lat wcześniej Bińcze już raz obroniło swoją filię. [291](https://bibliotekacyfrowa.eu/Content/82469/89599.pdf#page=6)
 
@@ -1140,9 +1144,11 @@ W czasie sporu o pocztę „Dziennik Człuchowski” opisał Bińcze w cyklu „
 
 W części parku budowano nową świetlicę, na co zgodził się konserwator. Miała być gotowa we wrześniu. Koszt oceniano na około 940 tysięcy złotych. Starą świetlicę, od kilku lat bez remontu, gmina chciała sprzedać. Resztę parku gazeta nazwała niszczejącą. Planowano też kanalizację wspólną z Domisławiem i Krzemieniewem, za ponad sześć milionów złotych. [296](https://bibliotekacyfrowa.eu/Content/82621/89616.pdf#page=9)
 
+Nowa świetlica nazywa się dziś Międzypokoleniowe Wiejskie Centrum Aktywności. Kosztowała 1 050 338,61 zł. Pół miliona złotych pochodziło z unijnego programu dla wsi na lata 2007–2013. [189](https://bip.czarne.pl/dokumenty/2813)
+
 Budowę kanalizacji zaplanowano od lutego 2010 do września 2011 roku. Objęto nią Bińcze, Wyczechy, Nadziejewo, Domisław, Krzemieniewo, Raciniewo i Biernatkę. Sieć miała mieć 27,69 kilometra i prowadzić do oczyszczalni w Wyczechach. Koszt oceniono na prawie 6,9 miliona złotych, z czego ponad 3,9 miliona dawała Unia Europejska. [303](https://bibliotekacyfrowa.eu/Content/82619/89614.pdf#page=9)
 
-### Prawie czterdzieści podpisów
+### Ostatni rok szkoły
 
 W styczniu 2020 roku w szkole było pięcioro uczniów i piętnaścioro przedszkolaków. Na wrzesień przewidywano dwoje uczniów i osiemnaścioro przedszkolaków. W obu rachunkach wychodzi dwadzieścioro dzieci. Prawie czterdzieści osób podpisało petycję, żeby w razie zamknięcia szkoły gmina zachowała w Bińczu przynajmniej oddział przedszkolny jako filię szkoły w Wyczechach. [140](https://weekendfm.pl/?n=82314&slug=gmina_czarne-czy_szkola_w_binczu_w_gminie_czarne_zostanie_zamknieta)
 
@@ -1152,7 +1158,7 @@ Szkołę prowadziło koło Społecznego Towarzystwa Oświatowego. 3 marca jego z
 
 22 grudnia 2024 roku, w ostatnią niedzielę adwentu, biskup senior Edward Dajczak pobłogosławił w Bińczu nową dzwonnicę z dwoma dzwonami. Zastąpiła zniszczoną poprzedniczkę, która według relacji liczyła blisko cztery dekady. Parafia zapłaciła za nią z własnych środków. Tego samego dnia biskup poświęcił odnowiony kościół w Raciniewie. [43](https://koszalin.gosc.pl/doc/9091172.Odnowiony-kosciol-w-Raciniewie-nowa-dzwonnica-w-Binczu)
 
-Dwa dzwony wymieniał już inwentarz ogłoszony w czasie II wojny światowej. Sama zgodność liczby nie pozwala ustalić, czy to te same odlewy. Gminny program opieki nad zabytkami zapisał przy dzwonie z 1610 roku słowo „brak”. Wiemy też, że w 1948 roku w Bińczu wisiał dzwon przywieziony z Cierzni. Skąd pochodzą dzwony z nowej dzwonnicy, relacja nie mówi. [5](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html) [15](https://bip.czarne.pl/dokumenty/2671) [43](https://koszalin.gosc.pl/doc/9091172.Odnowiony-kosciol-w-Raciniewie-nowa-dzwonnica-w-Binczu)
+Dwa dzwony wymieniał już inwentarz ogłoszony w czasie II wojny światowej. Sama zgodność liczby nie pozwala ustalić, czy to te same odlewy. Gminny program opieki nad zabytkami zapisał przy dzwonie z 1610 roku słowo „brak”. W piśmie z 1948 roku zapisano, że w kościele w Bińczu jest jeden z dwóch dzwonów z Cierzni. Skąd pochodzą dzwony z nowej dzwonnicy, relacja nie mówi. [5](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html) [15](https://bip.czarne.pl/dokumenty/2671) [43](https://koszalin.gosc.pl/doc/9091172.Odnowiony-kosciol-w-Raciniewie-nowa-dzwonnica-w-Binczu)
 
 ### Ile osób mieszka we wsi?
 
@@ -1170,13 +1176,15 @@ Jesienią 2025 roku do szkoły w Wyczechach dowożono z Bińcza 22 dzieci. We ws
 
 ### Dożynki, grota i latarnia
 
+We wrześniu 2003 roku dożynki gminne połączono w Bińczu z turniejem sołectw. Drużyny żonglowały piłką, cięły kłodę ręczną piłą, zbierały ziemniaki i biegły w sztafecie rodzinnej. Wygrało Nadziejewo przed Krzemieniewem. Za to wieniec gospodarzy zajął pierwsze miejsce i sołectwo dostało 300 złotych. [282](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=6)
+
+W lutym 2009 roku piłkarze Skry Bińcze wygrali powiatową ligę halową. Zdobyli 22 punkty, o cztery więcej niż drugi Radpol. Puchar wręczał starosta Aleksander Gappa. Powiedział, że zwycięzcy reprezentują jego rodzinną miejscowość. [287](https://bibliotekacyfrowa.eu/Content/82342/89556.pdf#page=15)
+
 30 sierpnia 2025 roku Bińcze gościło [gminne dożynki](https://cckczarne.pl/dozynki-gminy-czarne-bincze-2025%2C770%2Cpl). Dwa miesiące wcześniej, 29 czerwca, w parku przy grocie Matki Bożej z Lourdes odbył się piąty Festiwal Pieśni i Piosenki Maryjnej. Raport gminy nazywa go oddolną inicjatywą mieszkańców. Dawny park dworski występuje w dokumentach jako Park Historyczny. [45](https://bip.czarne.pl/dokumenty/8768) [143](https://cckczarne.pl/dozynki-gminy-czarne-bincze-2025%2C770%2Cpl)
 
-W planie funduszu sołeckiego po zmianach z 4 grudnia 2026 roku dla Bińcza przewidziano łącznie 41 404,48 zł. Ile miała kosztować latarnia hybrydowa w kierunku cmentarza? Jej nazwę wydrukowano dwa razy w dwóch pozycjach budżetowych. Kwoty 7382,70 zł i 2117,30 zł dają razem **9500 zł na jedną latarnię**. Na wyposażenie placu zabaw i dwie ławki przy blokach przeznaczono 2177,10 zł, na remont przy ambonie obok groty 1476 zł. To kwoty planowane. Do ustalenia rzeczywistych wydatków potrzebne będzie sprawozdanie z wykonania budżetu. [46](https://czarne.pl/aktualnosci/gmina-czarne-fundusz-solecki-w-gminie-czarne-w-2026-roku.html) [142](https://bip.czarne.pl/pobierz/14108#page=6)
+W planie funduszu sołeckiego po zmianach z 4 grudnia 2026 roku dla Bińcza przewidziano łącznie 41 404,48 zł. Na latarnię hybrydową w kierunku cmentarza przeznaczono 9500 zł. Na wyposażenie placu zabaw i dwie ławki przy blokach przeznaczono 2177,10 zł, na remont przy ambonie obok groty 1476 zł. To kwoty planowane. [46](https://czarne.pl/aktualnosci/gmina-czarne-fundusz-solecki-w-gminie-czarne-w-2026-roku.html) [142](https://bip.czarne.pl/pobierz/14108#page=6)
 
 W raporcie za 2025 rok wraca Wiśniowa Aleja. Czterdzieści lat wcześniej mieszkańcy utwardzali tam drogę. Teraz nazwa pojawia się obok Glinianej Góry w wykazie zabudowań bez kanalizacji. [45](https://bip.czarne.pl/dokumenty/8768) [131](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8)
-
-Sześć i pół wieku po tym, jak ktoś zanotował Byntsche na drodze wzdłuż granicy Olszanowa, wieś znowu daje się odczytać z opisu drogi. Zamiast wzgórza i jezior punktem odniesienia jest dziś latarnia przy drodze na cmentarz i Wiśniowa Aleja. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [46](https://czarne.pl/aktualnosci/gmina-czarne-fundusz-solecki-w-gminie-czarne-w-2026-roku.html)
 
 ## Kalendarium
 
@@ -1210,7 +1218,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1609** — W Człuchowie ustają nabożeństwa ewangelickie. Luteranie z miasta chodzą odtąd do Bińcza i Jaromierza. [326](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570)
 
-**1610 i 1643** — Carstede i Dubois odlewają dzwony opisane w inwentarzu z 1942 roku. [5](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
+**1610 i 1643** — Carstede i Dubois odlewają dzwony opisane w inwentarzu z 1942 roku. [5](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html) Ks. Frydrychowicz podaje przy starszym rok 1613. [259](https://polona.pl/preview/76fd95dc-aefb-45ca-9b66-db3ebd302dd2)
 
 **VI 1612** — Zasadzka chłopów na zaciężnych nad Kamionką, według gminnej historii. [4](https://czarne.pl/solectwo-bincze.html)
 
@@ -1224,15 +1232,17 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **31 VIII 1716** — W Gdańsku umiera pułkownik Georg Ernst von Weiher. Jego epitafium wisiało później w kościele w Bińczu. [223](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388)
 
-**31 V 1735** — Według gminy w kościele zostaje pochowany starosta Franciszek Teodor Wejher. Data jest wątpliwa, bo żył jeszcze w sierpniu, a zmarł najpewniej w 1746 roku. [4](https://czarne.pl/solectwo-bincze.html)
-
 **14 II 1739** — Starostą w Czarnem jest Ernst Weyher, najpewniej syn Franciszka Teodora. [196](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2025/pages/PL_1_4_3-25_0086.htm) [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
+
+**22 VII 1746** — Umiera Franciszek Teodor Wejher, starosta w Czarnem. Gmina podaje, że pochowano go w Bińczu 31 V 1735, ale w sierpniu tego roku jeszcze żył. [371](https://web.archive.org/web/20160809193254/http://bibliotekawczluchowie.pl/zalaczniki/Starostwoie-czarne%C5%84scy.pdf) [257](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de) [4](https://czarne.pl/solectwo-bincze.html)
 
 **1761** — Na ten rok polska ewidencja datuje kościół. Harnoch podawał 1829, a chorągiewka nosi rok 1592. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [10](https://zabytek.pl/pl/obiekty/bincze-kosciol-par-pw-swietej-rodziny) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
 **9 III 1765** — Pastor Maske zapisuje chrzest swojego syna. [9](https://kpbc.umk.pl/Content/236255/1693_Neustettin_programm_1909_001.pdf#page=18)
 
 **1767–1781** — Siostry von Weiher dzielą dobra. Bińcze przechodzi na Somnitzów, a w 1781 roku na von Brunna. [7](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114)
+
+**1772** — Po pierwszym rozbiorze Bińcze znalazło się pod władzą pruską, w powiecie chojnickim. [8](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/26) [11](https://www.odessa3.org/collections/land/wprussia/)
 
 **1772–1773** — Pruski kataster notuje 38 gospodarzy w Berenwalde. [11](https://www.odessa3.org/collections/land/wprussia/)
 
@@ -1246,8 +1256,6 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **24 V 1813** — W Hammersteinie zbiera się pięć kompanii Landwehry powiatu chojnickiego. [184](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
-**ok. 1816** — Th. von Brunn z Bärenwalde na liście prenumeratorów książki. [194](https://www.digitale-sammlungen.de/de/view/bsb10409618?page=568)
-
 **1818** — Powstaje powiat człuchowski. Przy hucie szkła mieszka 130 osób. [13](https://www.his-data.de/objekt/1/2/8/5/schlochau%2Ckrs%2Crahmen.htm) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
 **26 VII 1821** — Dekret parafialny dla Bińcza, Stołczna i Klausfelde. [173](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n43/mode/1up)
@@ -1260,19 +1268,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **2 VIII 1830** — Pauline von Brunn, urodzona w Bińczu, wychodzi za Ernsta von Zitzewitza. [57](https://archive.org/details/gothaischesgenea1919goth)
 
-**21 III 1838** — Bińcze na trasie inspektora od melioracji łąk. [192](https://www.digitale-sammlungen.de/de/view/bsb10795748?page=209)
-
 **1848** — Von Zitzewitz podpisuje protest przeciw trasie kolei. [178](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
-
-**VIII 1851** — Von Zitzewitz dyrektorem w towarzystwie ubezpieczeń od gradu i ognia. [195](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=285)
-
-**6 X 1852** — Von Zitzewitz na liście wyborców do Pierwszej Izby. [210](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=326)
 
 **1852–1853** — Bińcze przechodzi do parafii w Olszanowie. Źródła różnią się co do roku. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [47](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=600)
 
 **ok. 1856** — Wykaz dóbr rycerskich podaje przy Bińczu panią von Zitzewitz. [186](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
-
-**I 1857** — Nauczyciel Neumann na liście uprawnionych do przygotowywania kandydatów do seminarium. [174](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up)
 
 **1858** — Podręcznik adresowy: dobra von Zitzewitza, fabryka szkła, smolarnia i podleśnictwo. [55](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n343/mode/1up)
 
@@ -1312,17 +1312,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **VII–VIII 1888** — Botanik Taubert widzi pniaki po wyciętych lasach bukowych na północ od wsi. [247](https://archive.org/details/schriftender718881889natu/page/n504/mode/2up)
 
-**1888** — Aresztowany szewc z Czarnego ucieka konwojentom na stacji w Bińczu. [369](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84937)
-
-**V 1889** — W jeziorze koło Skowarnek znaleziono ciało Bösego, robotnika z lasu koło Bińcza. [166](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72208823/page/n1/mode/1up)
-
 **VII 1889** — Max Grütter bada rośliny w lesie w Bińczu. [370](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178)
 
 **6 V 1890** — Ulewa uszkadza nasyp kolejowy między Bińczem a Czarnem. [251](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392032/page/n1/mode/2up)
 
 **23 V 1891** — Umiera Hans Wilckens, właściciel dóbr. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_120_155452)
-
-**18 I 1893** — Robotnik Nitz ginie na szosie z Barkowa, uderzony dyszlem. [164](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77411268/page/n0/mode/1up)
 
 **26 III 1893** — Wdowa po Wilckensie wychodzi za barona Paula von der Goltza. [104](https://archive.org/details/gothaischesgenea481unse)
 
@@ -1331,8 +1325,6 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **2 XII 1895** — Spis: 330 osób w 28 domach, z tego 95 na folwarkach Neubergen i Zehnruthen. [311](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176)
 
 **19 II 1896** — Sikawka z Bińcza jedzie do pożaru stodoły w Biskupnicy. [167](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up)
-
-**1896** — Przewodnik dla rowerzystów prowadzi trasę z Czarnego do Koronowa przez Bińcze. [255](https://www.digitale-sammlungen.de/de/view/bsb11809197?page=334)
 
 **30 IX 1898** — Gazeta: z Bińcza można już zadzwonić do Człuchowa. [340](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
@@ -1380,8 +1372,6 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1 I 1931** — Obszar dworski Bińcze staje się gminą wiejską. [53](http://www.territorial.de/pommern/schlocha/loosen.htm)
 
-**VII 1935** — Członkowie rozwiązują płatkarnię ziemniaczaną. [365](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6WRKH5RJKGH7JLFR3IE7XD23JCXHUNCM?issuepage=14)
-
 **1938** — Według gminy i atlasu dziedzictwa ewangelickiego w pałacu otwarto dom Misjonarzy Świętej Rodziny. Pałac mieli od 1930 roku. [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6SKPQZ4K52NXO6QAIJVL2SDV2WWNET6?issuepage=7) [4](https://czarne.pl/solectwo-bincze.html) [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
 **25 IV 1939** — Plac kościelny i dwie lipy z Bińcza trafiają na listę pomników przyrody. [254](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=167)
@@ -1414,7 +1404,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1954** — Dziewięć numerów w centrali telefonicznej Bińcze. [207](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n28/mode/1up)
 
-**1954–1959** — Bińcze jest siedzibą gromady z Biernatką i Olszanowem. [60](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [116](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
+**1954–1959** — Bińcze jest siedzibą gromady z Biernatką i Olszanowem. Od 31 XII 1959 należy do gromady Barkowo. [60](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [116](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
 
 **1958–1961** — W domu zakonnym działa niższe seminarium duchowne dla dorosłych. [35](https://czasopisma.uksw.edu.pl/s/article/download/10922/9436)
 
@@ -1440,8 +1430,6 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **9 X 1971** — Pracownik PGR Bińcze opowiada gazecie o nowych domach bez wody i o zimnej szkole. [297](https://bibliotekacyfrowa.eu/Content/71270/PDF/77398-0001.pdf#page=3)
 
-**IV 1972** — Gazeta pisze, że przy wypalaniu nasypu kolejowego koło Bińcza spłonęło pół hektara lasu. [372](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71666)
-
 **9 XII 1972** — Uchwała tworzy gminę Czarne z Bińczem jako jednym z sołectw. [120](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
 
 **27 XII 1972** — Gazeta pisze, że w PGR zaczął pracę hufiec dziewcząt. [355](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72529)
@@ -1450,13 +1438,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **25 I 1974** — Powstaje parafia z siedzibą w Bińczu. Do 1980 roku nosi nazwę Krzemieniewo. [38](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) [5](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
-**1974** — Studnia PGR na 65 metrów. [323](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0200objasnienia.pdf)
-
 **1978** — Według gazety z 1982 roku trener ze Słupska znajduje w Bińczu Henryka Wardacha, późniejszego reprezentanta Polski w koszykówce. [356](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3691)
 
 **V 1981** — Tygodnik „Zbliżenia” pisze, że pałacyk w Bińczu zniknął. [243](http://bibliotekacyfrowa.eu/Content/2174/Image001.pdf#page=9)
-
-**IV 1983** — Wyprzedaż części w warsztacie PGR. Telefon Bińcze 96. [130](https://bibliotekacyfrowa.eu/Content/3801/Image001.pdf#page=7)
 
 **1984** — Młodzież pomaga budować stadion na gruntach PGR i sadzi wokół niego drzewa. [298](https://bibliotekacyfrowa.eu/Content/3434/Image001.pdf#page=11)
 
@@ -1464,15 +1448,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1985–1986** — Mieszkańcy utwardzają Wiśniową Aleję. Pierwsze roztopy niszczą nawierzchnię. [131](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8)
 
-**1986** — Korowód dożynkowy wyrusza sprzed świetlicy. [132](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
-
 **1988** — Dziewięć wsi na boisku Skry. Powstaje szatnia. [133](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
 
-**1989** — W Sokolu drużyna Bińcza wygrywa przeciąganie liny. [134](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
-
 **X 1990** — Pożar obory w Bińczu, należącej do Zakładu Rolnego w Wyczechach. [135](https://bibliotekacyfrowa.eu/Content/15985/PDF/5156-0001.pdf#page=2)
-
-**IV 1999** — Gazeta opisuje oczekiwanie kierowcy przed szlabanem. [136](https://bibliotekacyfrowa.eu/Content/13616/8182-0001.pdf#page=19)
 
 **IV 2000** — Relacja prasowa o odkopaniu kamienia z datą 30 I 1933. [137](https://www.bibliotekacyfrowa.eu/Content/15469/PDF/8577-0001.pdf#page=1)
 
@@ -1484,11 +1462,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **VII 2003** — Podpisy w Bińczu przeciw likwidacji pociągów między Człuchowem a Szczecinkiem. [273](https://bibliotekacyfrowa.eu/Content/74564/81491.pdf#page=5)
 
-**XI 2003** — Dawna kucharka z przedszkola w Bińczu opowiada gazecie o stu latach życia. [302](https://bibliotekacyfrowa.eu/Content/74591/81510.pdf#page=2)
-
 **2005** — W szkole uczy się 33 dzieci. [188](https://bip.czarne.pl/dokumenty/2096)
-
-**IV 2005** — Uczniowie sadzą drzewka i ślubują dbać o czystość. [373](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81780)
 
 **II 2007** — Mieszkańcy bloków spierają się ze spółdzielnią o grzyb i ścieki. [362](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039)
 
@@ -1501,8 +1475,6 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **2009** — Gminny plan wymienia dzieci z Bińcza i Wygonek. Opis szkoły i tabela podają różne liczby. [122](https://bip.czarne.pl/dokumenty/1609)
 
 **XII 2009** — 160 osób podpisuje protest przeciw likwidacji poczty w Bińczu. [291](https://bibliotekacyfrowa.eu/Content/82469/89599.pdf#page=6)
-
-**I 2010** — Parafia w Bińczu ma 1798 wiernych. [272](https://bibliotekacyfrowa.eu/Content/82605/89606.pdf#page=6)
 
 **9 IV 2010** — Bińcze w cyklu „Sołectwo pod lupą”: 519 mieszkańców i budowa nowej świetlicy. [296](https://bibliotekacyfrowa.eu/Content/82621/89616.pdf#page=9)
 
@@ -1517,8 +1489,6 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **22 XII 2024** — Poświęcenie nowej dzwonnicy w Bińczu. [43](https://koszalin.gosc.pl/doc/9091172.Odnowiony-kosciol-w-Raciniewie-nowa-dzwonnica-w-Binczu)
 
 **30 VIII 2025** — Gminne dożynki goszczą w Bińczu. [45](https://bip.czarne.pl/dokumenty/8768)
-
-**2026** — Fundusz sołecki: latarnia w kierunku cmentarza, plac zabaw, skwer przy przystanku i grota. [46](https://czarne.pl/aktualnosci/gmina-czarne-fundusz-solecki-w-gminie-czarne-w-2026-roku.html)
 
 ## Liczby, nazwy, osoby
 
@@ -1598,7 +1568,7 @@ Spis z 2 grudnia 1895 roku pokazuje, gdzie ci ludzie mieszkali. Było ich 330 w 
 
 **Brunn, Pauline von (1812–1899)** — Urodzona w Bińczu, od 1830 roku żona Ernsta von Zitzewitza.
 
-**Carstede, Jochim** — Odlał dzwon z napisem dolnoniemieckim, 1610.
+**Carstede, Jochim** — Odlał dzwon z napisem dolnoniemieckim, 1610 albo 1613.
 
 **Caspary, Robert (1818–1887)** — Botanik z Królewca, gość w Bińczu w sierpniu 1887 roku.
 
@@ -1612,9 +1582,7 @@ Spis z 2 grudnia 1895 roku pokazuje, gdzie ci ludzie mieszkali. Było ich 330 w 
 
 **Goltz, Emmy von der, z domu Langner** — W październiku 1883 roku narzeczona, potem żona Hansa Wilckensa. Od 1893 roku baronowa. W 1899 roku sprzedała dobra.
 
-**Goltz, Paul Freiherr von der** — Naczelnik obwodu od 1894 roku, członek sejmiku powiatowego w 1897 roku.
-
-**Goltz, von der** — Baron. Zapis z grudnia 1899 roku: „sprzedał swój majątek”. Zob. Goltz, Paul.
+**Goltz, Paul Freiherr von der** — Baron. Naczelnik obwodu od 1894 roku, członek sejmiku powiatowego w 1897 roku. Po sprzedaży majątku stracił to miejsce w grudniu 1899 roku.
 
 **Gotzendorff, Steffan von** — Odbiorca nadania z 1397 roku.
 
@@ -1678,9 +1646,7 @@ Spis z 2 grudnia 1895 roku pokazuje, gdzie ci ludzie mieszkali. Było ich 330 w 
 
 **Wejher, Franciszek Teodor** — Starosta czarneński, wymieniony w 1714 roku. Według gminy pochowany w Bińczu w 1735 roku. Najpewniej zmarł jednak dopiero 22 lipca 1746 roku.
 
-**Wilckens / Wilkens** — Właściciel dóbr w 1887 roku, naczelnik obwodu Łoża. Najpewniej Hans Wilkens. Z jego rodziną wiąże się budowę pałacu.
-
-**Wilkens, Hans** — Podporucznik rezerwy, pan na Bińczu. Zmarł 23 maja 1891 roku. W drukach także Wilckens.
+**Wilkens (Wilckens), Hans** — Podporucznik rezerwy, właściciel dóbr, od 1887 roku naczelnik obwodu Łoża. Zmarł 23 maja 1891 roku. Z jego rodziną wiąże się budowę pałacu.
 
 **Willissen, von** — Rotmistrz, nabywca dóbr w 1899 roku, właściciel w 1903 roku. W księdze z 1906 roku Max Freiherr von Willisen.
 
@@ -2990,6 +2956,12 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 376. [Polska Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 IV 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82501) · PL  
    S. 3: „Serca dla pogorzelców”, rozmowa z kierowniczką pomocy społecznej w Czarnem. — Tekst rozpoznany maszynowo · XII 2026
+
+377. [„Konitzer Tageblatt”, 2 III 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84939) · DE  
+   S. 3: proces szewca Böhma, zeznanie gospodarza z Gellina. — Tekst rozpoznany maszynowo · XII 2026
+
+378. [„Konitzer Tageblatt”, 3 III 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84940) · DE  
+   S. 2: wyrok w sprawie Böhma z 1 marca. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
