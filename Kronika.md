@@ -117,7 +117,7 @@ Gmina pisze, że po reformacji szlachta i chłopi przyjęli naukę Lutra, a pier
 
 O następnym półwieczu druki prawie milczą. Atlas przytacza pierwszą wzmiankę o kościele z akt synodu w 1628 roku i wizytację z 1653 roku, według której świątynię mieli „innowiercy”. Obie wiadomości pochodzą z książki księdza Jakuba Fankidejskiego z 1880 roku. Synod zapisał, że kościół został „zbezczeszczony przez heretyków”. [256](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) W 1654 roku pastorem został Johann Fabricius z Chojnic. W latach 1656–1660 pastor Schmidt z Bińcza odprawiał nabożeństwa w kaplicy zamkowej w Człuchowie. Nie zgadza się to z wykazem duchownych, w którym na te lata przypada Fabricius. Od 1660 roku aż do śmierci w 1697 roku urzędował tu Jacob Stephani z Białogardu, a po nim, do 1730 roku, Joachim Gottfried Hoffmann. Wszystkie te dane atlas bierze z dawnych wykazów duchownych, których sami nie czytaliśmy. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html)
 
-Więcej o Schmidcie napisał w 1830 roku Benwitz. Pastor miał na imię Johann i pochodził z Chojnic. W 1656 roku powołała go szwedzka załoga zamku w Człuchowie. Nabożeństwa odprawiał nie w kaplicy, ale w domu jednego z adiutantów. Podpisywał się jako kaznodzieja Bińcza, Jaromierza i Człuchowa. Po pokoju z 1660 roku Szwedzi odeszli i to się skończyło. [326](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570)
+Więcej o Schmidcie napisał w 1830 roku Benwitz. Pastor miał na imię Johann i pochodził z Chojnic. W 1656 roku powołała go szwedzka załoga zamku w Człuchowie. Nabożeństwa odprawiał nie w kaplicy, ale w domu jednego z adiutantów. Podpisywał się jako kaznodzieja Bińcza, Jaromierza i Człuchowa. Według Benwitza skończyło się to po pokoju z 1660 roku, gdy Szwedzi odeszli. Zamek opuścili jednak najpewniej już w 1657 roku. Pisze o tym stary rękopis z Debrzna, który Benwitz sam przytacza. [326](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570)
 
 Skąd ta niezgodność? Podpowiada to lista pastorów Tarnówki, wsi za Jastrowiem. Według niej kaznodzieją w Bińczu był od 1654 roku właśnie Schmidt. Fabriciusa powołano do Tarnówki 13 lutego 1660 roku. Schmidt był tam jego następcą i zmarł w 1703 roku. Obaj służyli więc w tej samej parafii, jeden po drugim. Może dlatego pomylono ich także w Bińczu. To jednak tylko nasze przypuszczenie. [329](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=347)
 
@@ -2807,7 +2807,7 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
    „Preußische Provinzial-Blätter”, t. 3, Królewiec 1830, s. 5–39. Przywilej dla Bärenwalde z 1342 roku na s. 19, Hogenwald na s. 20, los archiwum zamkowego na s. 18. — Odczyt ze skanu · XII 2026
 
 326. [N. G. Benwitz, Geschichte der Schlösser des Deutschen Ordens Schlochau und Tuchel](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) · DE  
-   „Preußische Provinzial-Blätter”, t. 4, Królewiec 1830, s. 441 i następne. O Bińczu na s. 458–460. — Odczyt ze skanu · XII 2026
+   „Preußische Provinzial-Blätter”, t. 4, Królewiec 1830, s. 441 i następne. O Bińczu na s. 458–460, o odebraniu zamku Szwedom na s. 455. — Odczyt ze skanu · XII 2026
 
 327. [Günther Maas, Ueber Endmoränen in Westpreussen und angrenzenden Gebieten](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n266/mode/1up) · DE  
    „Jahrbuch der Königlich Preussischen Geologischen Landesanstalt”, t. 21 za 1900 rok, druk 1901, s. 109–111. — Odczyt ze skanu · XII 2026
