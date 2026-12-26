@@ -584,6 +584,8 @@ Miejscowość na listach to z reguły miejsce urodzenia, nie zamieszkania. Data
 
 Paul Birkholz był na listach trzy razy. W styczniu i w czerwcu 1918 roku zapisano go jako lekko rannego, w grudniu jako poległego. August Komischke w czerwcu 1918 roku był lekko ranny, we wrześniu trafił na listę poległych. [160](https://des.genealogy.net/eingabe-verlustlisten/search)
 
+Otto Sachs był w kwietniu 1918 roku na liście rannych z naszej wsi. We wrześniu człowiek o tym nazwisku jest na liście zabitych, ale przy samej nazwie Bärenwalde, bez powiatu i pułku. To może być on. Znamy ten wpis tylko z indeksu. [160](https://des.genealogy.net/eingabe-verlustlisten/search)
+
 Cztery wpisane osoby nosiły nazwisko Priebe, tak jak nauczyciel z Bińcza. Wicefeldfebel rezerwy Paul i Fritz byli ranni w 1915 roku. Podporucznik rezerwy Ernst był ranny według listy ze stycznia 1918 roku, a w maju uznano go za zaginionego. W czerwcu podano, że jest w niewoli. Podoficer Georg poległ. Możliwe, że to ten sam nauczyciel „Georg Priede-Bärenwalde”, o którym gazeta pisała w 1916 roku przy Krzyżu Żelaznym. Lista nie podaje jednak zawodu. Czy byli to krewni nauczyciela Paula Priebego, nie wiemy. [160](https://des.genealogy.net/eingabe-verlustlisten/search) [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_075_169684)
 
 ![Podoficer Georg Priebe na liście strat](assets/listystrat.webp)
