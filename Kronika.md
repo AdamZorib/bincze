@@ -402,6 +402,8 @@ W połowie marca 1889 roku pociągi zatrzymał śnieg. Zaspy zamknęły tory z B
 
 Co powódź z 1888 roku znaczyła dla podróżnych, opisał jeden z nich w gdańskiej gazecie. 27 maja jechał przez Szczecinek do Gdańska. Kupując bilet, nie dowiedział się, że linia jest przerwana. Dopiero w drodze powiedział mu o tym konduktor. Z Hammersteinu do Bińcza przewieziono go omnibusem, czyli dużym wozem konnym. Do Chojnic dotarł o dziewiątej wieczorem i musiał tam nocować. Kolej oddała mu 50 fenigów. [250](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690229/page/n2/mode/2up)
 
+W tym samym 1888 roku na stacji w Bińczu uciekł konwojentom szewc Louis Böhm z [Czarnego](https://adamzorib.github.io/czarne/miasto/). Podejrzewano, że oszukał swoich wierzycieli. Złapano go w stodole w Szczecinku i wieziono do Chojnic. Dopiero jesienią jego kryjówkę w Berlinie odkrył tamtejszy dorożkarz. W lutym 1889 roku sprawę opisała gazeta z Chojnic. [369](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84937)
+
 6 maja 1890 roku woda uszkodziła nasyp między Bińczem a Czarnem. Po trzygodzinnej ulewie z gradem wieczorny pociąg spóźnił się o godzinę. [251](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392032/page/n1/mode/2up)
 
 Dojechać tu można było także rowerem. Przewodnik niemieckiego związku rowerzystów z 1896 roku opisuje trasę z Czarnego przez Bińcze i Debrzno do Koronowa, razem 91 kilometrów. Z Czarnego do Bińcza było 15,2 kilometra, z Bińcza do Debrzna 14,6. [255](https://www.digitale-sammlungen.de/de/view/bsb11809197?page=334)
@@ -427,6 +429,8 @@ Latem 1887 roku profesor Robert Caspary z Królewca badał roślinność jezior 
 Była to jedna z jego ostatnich wypraw. Caspary zmarł 18 września 1887 roku i nie zdążył opracować notatek. Sprawozdanie ułożył z nich dr Abromeit i przedstawił na zjeździe pruskiego towarzystwa botanicznego. W druku z 1888 roku gospodarz z Bińcza jest już gospodarzem „zmarłego”. Kronika Biernatki podaje, że profesor zmarł w Iłowie w powiecie złotowskim. Z Iłowa pochodziła żona Wilkensa. Być może to rodzinne znajomości gospodarzy wyznaczyły trasę ostatniej podróży uczonego. [20](https://archive.org/details/schriftenderphys29phys/page/n102/mode/1up) [50](https://adamzorib.github.io/biernatka/) [70](https://archive.org/details/pbc.gda.pl.Nr_52_72952)
 
 Rok później rośliny powiatu badał Taubert. Zapisał, że jeszcze kilka lat wcześniej na północ od Bińcza rosły piękne lasy bukowe. Właściciel kazał je wyciąć z chciwości i niczego nie posadził. Na dużym obszarze zostały setki potężnych pniaków. Taubert chciał, żeby rząd zakazał takiej gospodarki, bo wysusza i jałowi ziemię. Nazwiska właściciela nie podał. [247](https://archive.org/details/schriftender718881889natu/page/n504/mode/2up)
+
+W lipcu 1889 roku do lasu w Bińczu zajrzał jeszcze jeden badacz roślin, Max Grütter. Mieszkał wtedy w [Biskupnicy](https://adamzorib.github.io/biskupnica/). W bińczańskim lesie zapisał żarnowiec, krzew, który kwitnie na żółto. [370](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178)
 
 Tamtego lata w samym Bińczu też coś znaleziono. 18 lipca 1887 roku, miesiąc przed przyjazdem profesora, z czyszczonego stawu wydobyto beczkę pełną starych rzeczy. Na dnie ołowianych dzbanów i od środka na wieczkach widać było jeszcze bardzo dobrze Ukrzyżowanie. Tygle, najpewniej z brązu, miały od 10 do 20 centymetrów średnicy. [304](https://bibliotekacyfrowa.eu/Content/84161/90129.pdf#page=3) Całą zawartość beczki wylicza ramka poniżej.
 
@@ -1300,7 +1304,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **VII–VIII 1888** — Botanik Taubert widzi pniaki po wyciętych lasach bukowych na północ od wsi. [247](https://archive.org/details/schriftender718881889natu/page/n504/mode/2up)
 
+**1888** — Aresztowany szewc z Czarnego ucieka konwojentom na stacji w Bińczu. [369](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84937)
+
 **V 1889** — W jeziorze koło Skowarnek znaleziono ciało Bösego, robotnika z lasu koło Bińcza. [166](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72208823/page/n1/mode/1up)
+
+**VII 1889** — Max Grütter bada rośliny w lesie w Bińczu. [370](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178)
 
 **6 V 1890** — Ulewa uszkadza nasyp kolejowy między Bińczem a Czarnem. [251](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392032/page/n1/mode/2up)
 
@@ -1338,9 +1346,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **11 II 1914** — Gazeta ogłasza odznaczenie emerytowanego nauczyciela Priebego. [26](https://kpbc.umk.pl/Content/168587/PDF/KM_01427_1914_035.pdf#page=6)
 
-**1914–1919** — Na listach strat jest 58 wpisów o urodzonych w Bińczu, w tym czternaście o śmierci. [160](https://des.genealogy.net/eingabe-verlustlisten/search)
+**7 IV 1914** — Muzeum w Gdańsku pokazuje urnę ze sceną polowania, dar von Kocha. [263](https://archive.org/details/schriftende1419151918natu/page/n51/mode/1up)
 
-**7 IV 1914** — Muzeum w Gdańsku pokazuje urnę ze sceną polowania, dar von Kocha. [263](https://archive.org/details/schriftende1419151918natu/page/n51/mode/1up)
+**1914–1919** — Na listach strat jest 58 wpisów o urodzonych w Bińczu, w tym czternaście o śmierci. [160](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 **1924–1928** — E. Behling z Bärenwalde ogłasza się w „Molkerei-Zeitung”. Mleczarnia sprzedaje masło i ser z kminkiem. [148](https://archive.org/details/molkereizeitung381unse/page/n184/mode/1up) [150](https://archive.org/details/molkereizeitung402unse/page/n1293/mode/1up) [152](https://archive.org/details/molkereizeitung421unse/page/n626/mode/1up)
 
@@ -1418,7 +1426,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1970** — Rolnicy uprawiają w Bińczu 305 z 613 hektarów ziemi ornej. [314](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
-**12 VII 1971** — PGR Bińcze gości naradę wszystkich państwowych gospodarstw powiatu człuchowskiego. [318](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71034)
+**12 VII 1971** — PGR Bińcze gości naradę wszystkich państwowych gospodarstw powiatu człuchowskiego. [317](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71054)
 
 **29 IX 1971** — Bińcze przechodzi z gromady Barkowo do gromady Czarne. [119](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
@@ -1588,7 +1596,7 @@ Spis z 2 grudnia 1895 roku pokazuje, gdzie ci ludzie mieszkali. Było ich 330 w 
 
 **Gause, dr** — Asesor sądowy, w 1899 roku wybrany do sejmiku powiatowego.
 
-**Goltz, Emmy von der, z domu Langner** — Od 1883 roku żona Hansa Wilckensa, od 1893 roku baronowa. W 1899 roku sprzedała dobra.
+**Goltz, Emmy von der, z domu Langner** — W październiku 1883 roku narzeczona, potem żona Hansa Wilckensa. Od 1893 roku baronowa. W 1899 roku sprzedała dobra.
 
 **Goltz, Paul Freiherr von der** — Naczelnik obwodu od 1894 roku, członek sejmiku powiatowego w 1897 roku.
 
@@ -2944,6 +2952,12 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 368. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n13/mode/1up) · PL  
    Poz. 35, s. 186, nr 4812, wykaz niemieckich przedsiębiorstw: „Henryków, gm. Strzeczona, przy głównej szosie”. — Odczyt ze skanu · XII 2026
+
+369. [„Konitzer Tageblatt”, Ucieczka na stacji w Bińczu](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84937) · DE  
+   28 II 1889, nr 50, s. 3. Sprawozdanie z procesu szewca Böhma przed sądem w Chojnicach. — Tekst rozpoznany maszynowo · XII 2026
+
+370. [Schriften der Physikalisch-Ökonomischen Gesellschaft zu Königsberg, 1890](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178) · DE  
+   Sprawozdanie Maxa Grüttera z badań roślin powiatu człuchowskiego latem 1889 roku. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
