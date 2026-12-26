@@ -895,6 +895,8 @@ Przed żniwami 1972 roku strażacy i milicja sprawdzali w całym województwie, 
 
 Od 1 stycznia 1972 roku rolnicy indywidualni z Bińcza mieli płacić obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara gruntów ornych, liczonego według urzędowego przelicznika. Obniżkę dostały miejsca, w których wcześniej rolnicy mieli mniejsze obowiązkowe dostawy zboża, ziemniaków i zwierząt rzeźnych. Uchwała trzymała się podziału z 1971 roku, dlatego Bińcze liczono w niej jeszcze do gromady Barkowo. [216](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
+W kwietniu 1972 roku gazeta pisała o ludziach, którzy wypalali trawę blisko lasów. Oskarżała też kolejarzy. Dyrekcja pozwoliła im wypalać nasypy, ale za zgodą straży pożarnej i rady narodowej i pod dozorem. Według gazety palili bez pytania. Przykładem było leśnictwo Bińcze. Przy wypalaniu nasypu spłonęło tam pół hektara lasu. Większej szkody nie było, bo straż przyjechała „wyjątkowo szybko”. Odpowiedzi kolei na tej stronie nie ma. [372](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71666)
+
 ### Hufiec dziewcząt w PGR
 
 W sierpniu 1971 roku gazeta zapowiedziała ośrodki stażowe w dużych gospodarstwach. Miały powstać między innymi w Bińczu i [Gockowie](https://adamzorib.github.io/gockowo/). Absolwenci szkół rolniczych uczyliby się tam praktycznej pracy przez jedenaście miesięcy. [353](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142) Czy ośrodek w Bińczu ruszył, nie wiemy.
@@ -1027,6 +1029,8 @@ We wrześniu 2007 roku straż w Bińczu obchodziła sześćdziesięciolecie. Św
 
 W marcu 2008 roku w nocy spłonął dom w Bińczu. Osiemnaście osób z trzech rodzin zostało bez dachu nad głową. Trzydziestu dwóch strażaków walczyło z ogniem dziesięć godzin. Pierwsi byli ochotnicy z Bińcza. Szybko skończyła im się woda w beczce. W najbliższym hydrancie ciśnienie było za małe, drugi nie działał, a trzeci stał 400 metrów dalej. [286](https://bibliotekacyfrowa.eu/Content/82498/89848.pdf#page=4)
 
+Potem ruszyła pomoc. Czytelnicy przynosili do redakcji w Człuchowie rzeczy dla pogorzelców. Jedna z pań oddała pościel, bo to „rzecz, która na pewno się przyda”. [375](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82499) Na początku kwietnia trzy rodziny mieszkały w lokalach zastępczych. Według kierowniczki pomocy społecznej w Czarnem ubrania i jedzenie już miały. Potrzebne były pieniądze i materiały budowlane, bo wszystkie chciały odbudować dom. [376](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82501)
+
 > **Kto stoi przed bramką?**  
 > Na [ósmej stronie gazety z 1 sierpnia 1988 roku](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8) jest zdjęcie zespołu pod napisem LZS „Skra”. Umieszczony obok tytuł o zwycięstwie Krzemieniewa dotyczy wyników turnieju dziewięciu wsi. Przy rozpoznawaniu zawodników warto zapisać osobno oba rzędy, od lewej strony zdjęcia. [133](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
 
@@ -1076,7 +1080,9 @@ W sierpniu 2001 roku mieszkaniec Bińcza znalazł na pastwisku wielką purchawk�
 
 W grudniu 2001 roku „Dziennik Człuchowski” opisał hodowlę psów w Bińczu. Leśniczy Waldemar Feculak hodował gończe polskie. Psy z jego hodowli nosiły przydomek Goniec Pomorski. Miał cztery dorosłe, a ze szczeniętami bywało ich osiemnaście. Na wystawie w Łodzi jego hodowla została uznana za najlepszą. Rok wcześniej w Poznaniu dwa psy z Bińcza, Acanka i Basta, zdobyły tytuły zwycięzców Europy. W tej rasie nikt wcześniej ich nie miał. [278](https://bibliotekacyfrowa.eu/Content/67625/74234.pdf#page=6)
 
-Podczas żniw w 2002 roku na polach w Bińczu odsłoniły się doły głębokie na kilka metrów. Nad jednym z nich zawisł kombajn. Była to pamiątka po poszukiwaniach ropy sprzed piętnastu lat. Badania prowadziła firma geofizyczna z Torunia na zlecenie Naftagazu z Piły. Ropy nie znaleziono. Mniejsze dziury pokazywały się już od pięciu lat i rolnicy zasypywali je kamieniami. [279](https://bibliotekacyfrowa.eu/Content/67417/PDF/74145.pdf#page=3)
+W 2007 roku gazeta opisała krajowy konkurs gończych polskich w Przechlewku. Psy szły po sztucznym tropie i szukały dzika w dużej zagrodzie. Pies, który go znalazł, szczekaniem dawał znać przewodnikowi. Sędziowie sprawdzali też, jak psy reagują na wystrzał. Waldemar Feculak z Bińcza wyjaśnił, że wcześniej psy i przewodnicy szkolili się przez tydzień. Czy startowały psy z jego hodowli, gazeta nie podała. [374](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82055)
+
+Podczas żniw w 2002 roku na polach w Bińczu odsłoniły się doły głębokie na kilka metrów. Nad jednym z nich zawisł kombajn. Była to pamiątka po poszukiwaniach ropy sprzed piętnastu lat. Badania prowadziła firma geofizyczna z Torunia na zlecenie Naftagazu z Piły. Ropy nie znaleziono. Mniejsze dziury pokazywały się już od pięciu lat i rolnicy zasypywali je kamieniami. [279](https://bibliotekacyfrowa.eu/Content/67417/PDF/74145.pdf#page=3)
 
 ### Znalezisko przy szkole
 
@@ -1097,6 +1103,8 @@ We wrześniu w „Dzienniku Człuchowskim” ukazał się reportaż [„Szkoła 
 W szkole w Bińczu uczyło się 26 dzieci. Zerówka uczyła się z klasą pierwszą, druga z trzecią. Liczba pracowników zmalała z siedmiu do trzech, a dwie nauczycielki były tuż po studiach. Na zdjęciu Piotra Furtaka widać najmłodszych przy wspólnych stołach. W planach były dwa lub trzy komputery i lekcje języka niemieckiego. [139](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2)
 
 W listopadzie 2001 roku patronat nad szkołą objęły Rejonowe Warsztaty Techniczne z jednostki wojskowej w Czarnem. Na początek żołnierze przywieźli dzieciom słodycze. Dzięki małej szkole uczniowie z klas 0–3 nie musieli dojeżdżać do Wyczech. [290](https://bibliotekacyfrowa.eu/Content/67619/74228.pdf#page=2)
+
+W kwietniu 2005 roku uczniowie obchodzili Dzień Ziemi. Posadzili drzewka, przygotowali plakaty i uroczyście ślubowali, że będą dbać o czystość. W szkole powstała też makieta czystego świata, w jakim chcieliby żyć. [373](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81780)
 
 W strategii gminy z 2005 roku przy szkole w Bińczu zapisano 33 uczniów i pięcioro dzieci w zerówce. Do świetlicy socjoterapeutycznej chodziło tu 24 dzieci. W Czarnem było ich piętnaścioro. W 2015 roku szkoła miała już tylko czworo uczniów, a zerówka ośmioro dzieci. [188](https://bip.czarne.pl/dokumenty/2096) [189](https://bip.czarne.pl/dokumenty/2813)
 
@@ -1432,6 +1440,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **9 X 1971** — Pracownik PGR Bińcze opowiada gazecie o nowych domach bez wody i o zimnej szkole. [297](https://bibliotekacyfrowa.eu/Content/71270/PDF/77398-0001.pdf#page=3)
 
+**IV 1972** — Gazeta pisze, że przy wypalaniu nasypu kolejowego koło Bińcza spłonęło pół hektara lasu. [372](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71666)
+
 **9 XII 1972** — Uchwała tworzy gminę Czarne z Bińczem jako jednym z sołectw. [120](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) [39](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=2)
 
 **27 XII 1972** — Gazeta pisze, że w PGR zaczął pracę hufiec dziewcząt. [355](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72529)
@@ -1478,11 +1488,15 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **2005** — W szkole uczy się 33 dzieci. [188](https://bip.czarne.pl/dokumenty/2096)
 
+**IV 2005** — Uczniowie sadzą drzewka i ślubują dbać o czystość. [373](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81780)
+
 **II 2007** — Mieszkańcy bloków spierają się ze spółdzielnią o grzyb i ścieki. [362](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039)
 
 **IX 2007** — Straż pożarna w Bińczu obchodzi sześćdziesięciolecie i dostaje nowy wóz bojowy. [285](https://bibliotekacyfrowa.eu/Content/82262/89386.pdf#page=8)
 
 **XII 2007** — Antoni Słowikowski, pierwszy powojenny naczelnik poczty, zostaje zasłużonym dla gminy. [288](https://bibliotekacyfrowa.eu/Content/82275/89399.pdf#page=2)
+
+**III–IV 2008** — Zbiórka dla trzech rodzin, którym spłonął dom. [375](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82499) [376](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82501)
 
 **2009** — Gminny plan wymienia dzieci z Bińcza i Wygonek. Opis szkoły i tabela podają różne liczby. [122](https://bip.czarne.pl/dokumenty/1609)
 
@@ -2961,6 +2975,21 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 371. [Arkadiusz Kamiński, Starostowie czarneńscy (1466–1772)](https://web.archive.org/web/20160809193254/http://bibliotekawczluchowie.pl/zalaczniki/Starostwoie-czarne%C5%84scy.pdf) · PL  
    Szkic o rodzinach starostów, wersja bez przypisów. Weyherowie: Franciszek Teodor, jego brat Jerzy Ernst i synowie, z datami życia. — Opracowanie wtórne · odczyt XII 2026
+
+372. [„Głos Koszaliński”, o wypalaniu traw przy lasach](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71666) · PL  
+   5 IV 1972, nr 96 (6217), s. 6. Między innymi o wypalaniu nasypu kolejowego w leśnictwie Bińcze. — Tekst rozpoznany maszynowo · XII 2026
+
+373. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 29 IV 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81780) · PL  
+   S. 6: „Przysięga czystości”, Dzień Ziemi w szkole w Bińczu. — Tekst rozpoznany maszynowo · XII 2026
+
+374. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 1 VI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82055) · PL  
+   S. 18: „Konkurs na cztery łapy”, zawody gończych polskich w Przechlewku. — Tekst rozpoznany maszynowo · XII 2026
+
+375. [Polska Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 III 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82499) · PL  
+   S. 2: „Dla pogorzelców z Bińcza. Pierwsze dary”. — Tekst rozpoznany maszynowo · XII 2026
+
+376. [Polska Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 IV 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82501) · PL  
+   S. 3: „Serca dla pogorzelców”, rozmowa z kierowniczką pomocy społecznej w Czarnem. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
