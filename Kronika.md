@@ -811,7 +811,7 @@ Stacja w Bińczu przydała się wysiedlonym jeszcze raz. W latach pięćdziesią
 
 ### Barwice czy Bińcze?
 
-Gmina podaje, że w pierwszym okresie używano przejściowej nazwy Barwice, a od 1946 roku Bińcze. W dziennikach urzędowych Barwic przy Bińczu nie ma. Jedyny znany nam druk to informator przemysłowy z 1948 roku, w którym gorzelnia rolnicza ma adres „Barwice Bincze, tel. 1, p. Henryków, pow. Człuchów”. Henryków to zapewne przejściowa nazwa Uniechowa, po niemiecku Heinrichswalde. Barwice są urzędową nazwą miasta Bärwalde w powiecie szczecineckim. Dwa niemieckie Bärwalde i Bärenwalde łatwo było pomylić. [4](https://czarne.pl/solectwo-bincze.html) [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS017020_1948_001) [113](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf)
+Gmina podaje, że w pierwszym okresie używano przejściowej nazwy Barwice, a od 1946 roku Bińcze. W dziennikach urzędowych Barwic przy Bińczu nie ma. Jedyny znany nam druk to informator przemysłowy z 1948 roku, w którym gorzelnia rolnicza ma adres „Barwice Bincze, tel. 1, p. Henryków, pow. Człuchów”. Henryków to przejściowa nazwa [Uniechowa](https://adamzorib.github.io/uniechow/#nazwa), po niemiecku Heinrichswalde. Pod tą nazwą wieś jest też w dzienniku urzędowym z marca 1947 roku. [368](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n13/mode/1up) Barwice są urzędową nazwą miasta Bärwalde w powiecie szczecineckim. Dwa niemieckie Bärwalde i Bärenwalde łatwo było pomylić. [4](https://czarne.pl/solectwo-bincze.html) [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS017020_1948_001) [113](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf)
 
 Urzędowy ślad znajdujemy w rozporządzeniu z 15 marca 1947 roku. W „Monitorze Polskim” naprzeciw niemieckiego Bärenwalde podano polską nazwę, końcówkę dopełniacza i przymiotnik: Bińcze, -cza, binecki. Trzy wiersze niżej stoi sąsiednie Barkowo. Dzisiejszy wykaz urzędowy podaje przymiotnik bińczeński. [37](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=1) [125](https://dziennikustaw.gov.pl/D2013000020001.pdf)
 
@@ -2941,6 +2941,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 367. [Deutscher Reichsanzeiger, 4 VIII 1941](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQ33274GMZZPVGSPYCZCNWBWRHIBY34C?issuepage=18) · DE  
    S. 18: rejestr handlowy sądu w Czarnem, 26 VII 1941, mleczarnię odziedziczyła wdowa Eva Kathrina Feuerbach. — Odczyt ze skanu · XII 2026
+
+368. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n13/mode/1up) · PL  
+   Poz. 35, s. 186, nr 4812, wykaz niemieckich przedsiębiorstw: „Henryków, gm. Strzeczona, przy głównej szosie”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
