@@ -691,7 +691,7 @@ Po polsku: jak założyć gospodarstwo. Gazeta z Büren koło Paderborn zachęca
 
 Ile to kosztowało? Ziemię w Bińczu i Domisławiu dzieliła spółka „Grenzmark-Siedlung”. Jedna gazeta podaje jej adres w Berlinie, inna w Pile. [341](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GW4RY67V3ECHTF6UTEJ3Z3MMJZ2VRFLF?issuepage=1) [343](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H22HKZCYVCJFV6LKKLMUL2BATP5ANBRH?issuepage=15) W listopadzie 1928 roku gazeta ze Stuttgartu podała jej warunki. Gospodarstwo miało średnio 80 mórg, czyli około 20 hektarów. Najpierw płaciło się 6000 marek, a za inwentarz jeszcze 4000. Przez trzy lata nie było żadnych opłat. Później osadnik miał płacić co roku 13 marek od morgi. [341](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GW4RY67V3ECHTF6UTEJ3Z3MMJZ2VRFLF?issuepage=1) W sierpniu 1929 roku ogłoszenie w innej gazecie wymieniało gospodarstwa po 60 do 70 mórg. Budowa była prawie skończona, a zboże na polu kupowało się razem z ziemią. [343](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H22HKZCYVCJFV6LKKLMUL2BATP5ANBRH?issuepage=15)
 
-Latem 1930 roku następna wycieczka jechała pociągiem dwanaście godzin. Wysiadła w [Wierzchowie](https://adamzorib.github.io/wierzchowo/) i jeszcze tego samego dnia chodziła po Bińczu. Osadnicy byli z okolic Münsteru i Oldenburga, a jeden znad dolnego Renu. Mówili, że są zadowoleni, choć początek jest trudny. Domy wyglądały jeszcze goło. Osadnicy prosili, żeby przyjechać za trzy lata, bo wtedy będzie tu wyglądać inaczej. Autor relacji chwalił gościnność i ziemię. Sam też postanowił się osiedlić, ale najpewniej w innym miejscu. Czekał dopiero na budowę domów, a w Bińczu osadnicy już mieszkali. [346](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3K2PSEND6UVKKLDMD4ECHOD6XJFKTJH?issuepage=14)
+Zimą 1930 roku następna wycieczka jechała pociągiem dwanaście godzin. Wysiadła w [Wierzchowie](https://adamzorib.github.io/wierzchowo/) i jeszcze tego samego dnia chodziła po Bińczu. Osadnicy byli z okolic Münsteru i Oldenburga, a jeden znad dolnego Renu. Mówili, że są zadowoleni, choć początek jest trudny. Domy wyglądały jeszcze goło. Osadnicy prosili, żeby przyjechać za trzy lata, bo wtedy będzie tu wyglądać inaczej. Autor relacji chwalił gościnność i ziemię. Sam też postanowił się osiedlić, ale najpewniej w innym miejscu. Czekał dopiero na budowę domów, a w Bińczu osadnicy już mieszkali. Gazety wydrukowały jego relację w lutym, a jedna powtórzyła ją w lipcu. [350](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZE6RFPAG6HKA7SZFEQ4XYP7JIKTE6XA?issuepage=5) [346](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3K2PSEND6UVKKLDMD4ECHOD6XJFKTJH?issuepage=14)
 
 W czerwcu 1930 roku, w tygodniu Zielonych Świątek, nowe osiedla objeżdżało także ośmiu księży. Siedmiu było z Westfalii, jeden znad dolnego Renu. Towarzyszył im prałat Kaller z Piły, zwierzchnik tutejszych katolików. Byli w [Barkowie](https://adamzorib.github.io/barkowo/), w Bińczu i w [Sąpolnie](https://adamzorib.github.io/sapolno/). [345](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3IY5K7M673QAELYK5DXCIUOTSKQ7KEM7?issuepage=5) Pamiętajmy, kto to pisał. Gazety drukowały relacje, które miały zachęcić następnych. Urzędy popierały też osiedlanie Niemców blisko polskiej granicy. [341](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GW4RY67V3ECHTF6UTEJ3Z3MMJZ2VRFLF?issuepage=1) Przeciwnik rządu widział tę samą wieś inaczej.
 
@@ -713,7 +713,7 @@ Ten sam arkusz w powiększeniu. Po wschodniej stronie głównej drogi park i pod
 
 ### Zakonnicy kupują pałac
 
-4 lutego 1930 roku gazeta z Saksonii podała, że pałac w Bińczu przeszedł na własność zgromadzenia Świętej Rodziny z Wanne-Eickel w Westfalii. Zakonnicy chcieli tu otworzyć szkołę dla przyszłych misjonarzy. Pierwsi mieli przyjechać w najbliższych tygodniach. [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6SKPQZ4K52NXO6QAIJVL2SDV2WWNET6?issuepage=7) Uczestnik letniej wycieczki pisał już o szkole misyjnej w dawnym pałacu. Dzięki niej osadnicy mieli swój kościół w środku wsi. Dotychczasowy kościół w Bińczu był ewangelicki. Pomylił tylko zakony, bo napisał o „białych ojcach”. [346](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3K2PSEND6UVKKLDMD4ECHOD6XJFKTJH?issuepage=14)
+4 lutego 1930 roku gazeta z Saksonii podała, że pałac w Bińczu przeszedł na własność zgromadzenia Świętej Rodziny z Wanne-Eickel w Westfalii. Zakonnicy chcieli tu otworzyć szkołę dla przyszłych misjonarzy. Pierwsi mieli przyjechać w najbliższych tygodniach. [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6SKPQZ4K52NXO6QAIJVL2SDV2WWNET6?issuepage=7) W lutym uczestnik zimowej wycieczki pisał, że w dawnym pałacu wkrótce będzie szkoła misyjna. [350](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZE6RFPAG6HKA7SZFEQ4XYP7JIKTE6XA?issuepage=5) W lipcu, kiedy tekst wydrukowano drugi raz, szkoła miała już tam być. Dzięki niej osadnicy mieli swój kościół w środku wsi. Dotychczasowy kościół w Bińczu był ewangelicki. Pomylił tylko zakony, bo napisał o „białych ojcach”. [346](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3K2PSEND6UVKKLDMD4ECHOD6XJFKTJH?issuepage=14)
 
 ![Pałac zmienia właściciela](assets/misja1930.webp)
 
@@ -2837,7 +2837,7 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
    S. 5: relacja duchownego znad dolnego Renu z wyjazdu do nowych osiedli. Prałat Kaller, Barkenfelde, Bärenwalde („Westfalczycy i Oldenburczycy”) i Sampohl. — Odczyt ze skanu · XII 2026
 
 346. [Marienbote, Telgte, 27 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3K2PSEND6UVKKLDMD4ECHOD6XJFKTJH?issuepage=14) · DE  
-   S. 14: relacja członka związku osadników, podpisana W. G., datowana w Münsterze 16 lipca. — Odczyt ze skanu · XII 2026
+   S. 14: relacja członka związku osadników, podpisana W. G., datowana w Münsterze 16 lipca. To zmieniony przedruk relacji z lutego. — Odczyt ze skanu · XII 2026
 
 347. [Kinderlandverschickung, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Kinderlandverschickung) · DE  
    Wysyłanie dzieci z miast na wieś w czasie wojny i obozy dla starszych uczniów. — Opracowanie wtórne · odczyt XII 2026
@@ -2846,7 +2846,10 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
    S. 6: list trzech chłopców w wieku 12 i 13 lat z obozu w Bärenwalde, podpisany też przez opiekuna z Hitlerjugend („Lagermannschaftsführer”). — Tekst rozpoznany maszynowo · XII 2026
 
 349. [Heldengedenktag, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Heldengedenktag) · DE  
-   Państwowy dzień pamięci poległych i jego daty. W 1941 roku była to niedziela 16 marca. — Opracowanie wtórne · odczyt XII 2026
+   Państwowy dzień pamięci poległych i jego daty. W 1941 roku była to niedziela 16 marca. — Opracowanie wtórne · odczyt XII 2026
+
+350. [Wittener Tageblatt, 18 II 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZE6RFPAG6HKA7SZFEQ4XYP7JIKTE6XA?issuepage=5) · DE  
+   S. 5: relacja uczestnika wyjazdu, „Ostsiedlerfahrt durch die Ostmark”. Ten sam tekst: Hörder Volksblatt, 17 II, i Oldenburgische Volkszeitung, 18 II 1930. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
