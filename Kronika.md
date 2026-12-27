@@ -1074,7 +1074,7 @@ Podczas żniw w 2002 roku na polach w Bińczu odsłoniły się doły głęboki
 
 ### Straż, która pchała wóz z kwiatami w rękach
 
-W lipcu 2001 roku ochotnicy z Bińcza pojechali na powódź do Gdańska. Przez kilka dni prawie nie spali. Razem ze strażakami z Czarnego, Polnicy, Debrzna i Rzeczenicy ułożyli tysiące worków z piaskiem. [280](https://bibliotekacyfrowa.eu/Content/67625/74234.pdf#page=8)
+W lipcu 2001 roku ochotnicy z Bińcza pojechali na powódź do Gdańska. Przez kilka dni prawie nie spali. Razem ze strażakami z Czarnego, Polnicy, Debrzna i Rzeczenicy ułożyli tysiące worków z piaskiem. [280](https://bibliotekacyfrowa.eu/Content/67625/74234.pdf#page=8) Ze wszystkich pięciu miejscowości pojechało dwudziestu sześciu strażaków. Pierwszą przerwę mieli po dwudziestu czterech godzinach pracy. [379](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600) Więcej opowiada [kronika Rzeczenicy](https://adamzorib.github.io/rzeczenica/#gdansk2001).
 
 W sierpniu strażacy zbierali dary dla powodzian. Prezes OSP w Bińczu Jarosław Procak mówił, że mieszkańcy już dzień wcześniej pytali, czy mogą coś przynieść. Strażaków zmobilizowały zniszczenia, które widzieli w Gdańsku. [281](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=1)
 
@@ -2962,6 +2962,9 @@ Jeżeli nie otwiera się skan gazety z pozycji 130–139, wyszukaj tytuł i dat�
 
 378. [„Konitzer Tageblatt”, 3 III 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84940) · DE  
    S. 2: wyrok w sprawie Böhma z 1 marca. — Tekst rozpoznany maszynowo · XII 2026
+
+379. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 VII 2001, nr 29 (142)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600) · PL  
+   S. 5: „Oko w oko z wielką wodą”, strażacy z powiatu na powodzi w Gdańsku. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
