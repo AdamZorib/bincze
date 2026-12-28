@@ -100,3 +100,4 @@ dialog{background:var(--paper);width:min(620px,93vw);max-height:88dvh;max-width:
 #doc-plan-s15 .scan span,#doc-plan-s16 .scan span{inset:5px 5px auto auto}
 #doc-plan-s15 .scan,#doc-plan-s16 .scan{padding-right:52px}
 @media(max-width:735px){#doc-plan-s15 .scan,#doc-plan-s16 .scan{padding-right:38px}}
+/* waskie ekrany (28 XII 2026): zadna tresc nie rozpycha strony */main{overflow-wrap:break-word}@media(max-width:735px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery .thumb{min-width:0;overflow-wrap:anywhere;hyphens:auto}.gallery .thumb img{max-width:100%}.cal>div>*{min-width:0}.cal>div>span{overflow-wrap:anywhere}}@media(max-width:420px){header .brand{min-width:0;white-space:normal;line-height:1.05}header .tools{flex-shrink:0}}
